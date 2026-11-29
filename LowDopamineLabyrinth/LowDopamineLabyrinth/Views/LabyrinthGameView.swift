@@ -26,7 +26,7 @@ struct LabyrinthGameView: View {
                 if isPrintable {
                     VStack(alignment: .leading, spacing: isCompact ? 2 : 5) {
                         HStack(spacing: 8) {
-                            Image("denny_thanksgiving")
+                            Image("denny_christmas")
                                 .resizable().scaledToFit()
                                 .frame(width: isCompact ? 28 : 38, height: isCompact ? 28 : 38)
                             Text(viewModel.labyrinth.title)
@@ -43,7 +43,7 @@ struct LabyrinthGameView: View {
                                 Text(viewModel.itemHUDText)
                                     .font(.system(size: isCompact ? 12 : 16, weight: .bold))
                             }
-                            Image("tilly_thanksgiving")
+                            Image("twinkle_christmas")
                                 .resizable().scaledToFit()
                                 .frame(width: isCompact ? 28 : 38, height: isCompact ? 28 : 38)
                         }
@@ -119,16 +119,13 @@ struct LabyrinthGameView: View {
                         // Background pattern — theme-aware
                         if viewModel.labyrinth.pathData.backgroundImage != nil {
                             EmptyView()
-                        } else if viewModel.labyrinth.theme == "thanksgiving" && viewModel.labyrinth.storyNumber == 68 {
-                            OceanPatternView()
-                                .opacity(0.12)
                         } else if viewModel.labyrinth.theme == "space" {
                             SpacePatternView()
                                 .opacity(viewModel.hasItems ? 0.55 : 0.18)
                         } else if viewModel.labyrinth.theme == "forest" {
                             ForestPatternView()
                                 .opacity(0.18)
-                        } else if viewModel.labyrinth.theme == "fall" || viewModel.labyrinth.theme == "thanksgiving" {
+                        } else if viewModel.labyrinth.theme == "fall" {
                             FallPatternView()
                                 .opacity(0.16)
                         } else {

@@ -12,7 +12,7 @@ enum PaywallSource: String {
 
     private static let seasonalPackIDs: Set<String> = [
         "fall_adventures",
-        "thanksgiving_adventures"
+        "christmas_adventures"
     ]
 
     static func lockedLevel(in packID: String) -> PaywallSource {

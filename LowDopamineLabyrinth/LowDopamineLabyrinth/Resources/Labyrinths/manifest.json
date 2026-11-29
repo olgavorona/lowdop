@@ -82,17 +82,18 @@
       ]
     },
     {
-      "id": "thanksgiving_adventures",
-      "title": "Denny's Thanksgiving",
+      "id": "christmas_adventures",
+      "title": "Denny's Christmas",
       "free_stories": 3,
       "stories": [
-        67,
-        68,
-        69,
-        70,
-        71,
-        72,
-        73
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81
       ],
       "fixed_difficulty": true
     }
@@ -1539,61 +1540,69 @@
       "title": "The Leaf Lantern Path"
     },
     {
-      "id": "denny_067_easy",
+      "id": "denny_074_easy",
       "difficulty": "easy",
-      "story": 67,
-      "theme": "thanksgiving",
-      "location": "harvest_forest",
-      "title": "The Golden Leaf"
+      "story": 74,
+      "theme": "christmas",
+      "location": "christmas_village",
+      "title": "Twinkle's Christmas Wish"
     },
     {
-      "id": "denny_068_easy",
+      "id": "denny_075_easy",
       "difficulty": "easy",
-      "story": 68,
-      "theme": "thanksgiving",
-      "location": "harvest_forest",
-      "title": "The Mayflower Voyage"
+      "story": 75,
+      "theme": "christmas",
+      "location": "christmas_village",
+      "title": "Bells for the Tree"
     },
     {
-      "id": "denny_069_medium",
+      "id": "denny_076_medium",
       "difficulty": "medium",
-      "story": 69,
-      "theme": "thanksgiving",
-      "location": "harvest_forest",
-      "title": "A Wampanoag Home"
+      "story": 76,
+      "theme": "christmas",
+      "location": "christmas_village",
+      "title": "Twinkle's Cozy Scarf"
     },
     {
-      "id": "denny_070_medium",
+      "id": "denny_077_medium",
       "difficulty": "medium",
-      "story": 70,
-      "theme": "thanksgiving",
-      "location": "harvest_forest",
-      "title": "The Three Sisters"
+      "story": 77,
+      "theme": "christmas",
+      "location": "christmas_village",
+      "title": "Across the Frozen Pond"
     },
     {
-      "id": "denny_071_hard",
+      "id": "denny_078_hard",
       "difficulty": "hard",
-      "story": 71,
-      "theme": "thanksgiving",
-      "location": "harvest_forest",
-      "title": "The Harvest Plate"
+      "story": 78,
+      "theme": "christmas",
+      "location": "christmas_village",
+      "title": "Candy Cane Lane"
     },
     {
-      "id": "denny_072_hard",
+      "id": "denny_079_hard",
       "difficulty": "hard",
-      "story": 72,
-      "theme": "thanksgiving",
-      "location": "harvest_forest",
-      "title": "A Letter for Thanksgiving"
+      "story": 79,
+      "theme": "christmas",
+      "location": "christmas_village",
+      "title": "The Gingerbread Shortcut"
     },
     {
-      "id": "denny_073_hard",
+      "id": "denny_080_hard",
       "difficulty": "hard",
-      "story": 73,
-      "theme": "thanksgiving",
-      "location": "harvest_forest",
-      "title": "Tilly's Family Feast"
+      "story": 80,
+      "theme": "christmas",
+      "location": "christmas_village",
+      "title": "A Little Christmas Glow"
+    },
+    {
+      "id": "denny_081_hard",
+      "difficulty": "hard",
+      "story": 81,
+      "theme": "christmas",
+      "location": "christmas_village",
+      "title": "Twinkle on the Treetop"
     }
   ],
-  "total": 187
+  "total": 188
 }

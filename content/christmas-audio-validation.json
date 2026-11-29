@@ -1,0 +1,82 @@
+[
+  {
+    "locale": "en",
+    "tracks": 24,
+    "seconds": 154.32,
+    "full_decoding_passed": true,
+    "sample_rate": 44100,
+    "channels": 1
+  },
+  {
+    "locale": "de",
+    "tracks": 24,
+    "seconds": 174.335,
+    "full_decoding_passed": true,
+    "sample_rate": 44100,
+    "channels": 1
+  },
+  {
+    "locale": "es",
+    "tracks": 24,
+    "seconds": 179.769,
+    "full_decoding_passed": true,
+    "sample_rate": 44100,
+    "channels": 1
+  },
+  {
+    "locale": "ja",
+    "tracks": 24,
+    "seconds": 183.809,
+    "full_decoding_passed": true,
+    "sample_rate": 44100,
+    "channels": 1
+  },
+  {
+    "locale": "zh-Hans",
+    "tracks": 24,
+    "seconds": 178.004,
+    "full_decoding_passed": true,
+    "sample_rate": 44100,
+    "channels": 1
+  },
+  {
+    "locale": "ko",
+    "tracks": 24,
+    "seconds": 182.137,
+    "full_decoding_passed": true,
+    "sample_rate": 44100,
+    "channels": 1
+  },
+  {
+    "locale": "ar",
+    "tracks": 24,
+    "seconds": 224.212,
+    "full_decoding_passed": true,
+    "sample_rate": 44100,
+    "channels": 1
+  },
+  {
+    "locale": "sv",
+    "tracks": 24,
+    "seconds": 168.298,
+    "full_decoding_passed": true,
+    "sample_rate": 44100,
+    "channels": 1
+  },
+  {
+    "locale": "fi",
+    "tracks": 24,
+    "seconds": 168.995,
+    "full_decoding_passed": true,
+    "sample_rate": 44100,
+    "channels": 1
+  },
+  {
+    "locale": "nl",
+    "tracks": 24,
+    "seconds": 166.441,
+    "full_decoding_passed": true,
+    "sample_rate": 44100,
+    "channels": 1
+  }
+]

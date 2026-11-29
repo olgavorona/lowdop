@@ -1,1 +1,7 @@
-Added Arabic letter tracing with stroke order guides. Available only when the app language is set to Arabic.
+Celebrate Christmas with Denny and Twinkle!
+
+- Explore 8 Christmas mazes, from a cozy stocking to the top of the Christmas tree.
+- Enjoy Christmas stories and narration in all 10 supported languages.
+- Play the first 3 Christmas mazes for free.
+
+The Christmas collection replaces Thanksgiving. Your saved progress is preserved.

@@ -306,9 +306,9 @@ final class OnboardingTests: IsolatedPreferencesTestCase {
         XCTAssertNil(AppDeepLink.packID(for: url))
     }
 
-    func testThanksgivingDeepLinkRoutesToThanksgivingAdventures() throws {
-        let url = try XCTUnwrap(URL(string: "dennysmazes://thanksgiving"))
-        XCTAssertEqual(AppDeepLink.packID(for: url), "thanksgiving_adventures")
+    func testChristmasDeepLinkRoutesToChristmasAdventures() throws {
+        let url = try XCTUnwrap(URL(string: "dennysmazes://christmas"))
+        XCTAssertEqual(AppDeepLink.packID(for: url), "christmas_adventures")
     }
 
     func testUnsupportedDeepLinkIsIgnored() throws {
@@ -356,7 +356,7 @@ final class OnboardingTests: IsolatedPreferencesTestCase {
             preferences: preferences, subscriptionManager: SubscriptionManager(),
             progressTracker: progress
         )
-        game.loadLabyrinths(packId: "thanksgiving_adventures")
+        game.loadLabyrinths(packId: "christmas_adventures")
         game.reloadForLanguageChange()
 
         XCTAssertTrue(preferences.hasCompletedOnboarding)

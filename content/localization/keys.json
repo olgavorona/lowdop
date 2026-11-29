@@ -2,24 +2,24 @@
   "schema_version": 1,
   "source_language": "en",
   "coverage": {
-    "total_keys": 750,
+    "total_keys": 754,
     "categories": {
       "shared.narration": 2,
-      "story.character_name": 21,
-      "story.instruction": 67,
+      "story.character_name": 18,
+      "story.instruction": 68,
       "story.item_rule": 2,
       "story.location": 37,
-      "story.narration_answer": 67,
-      "story.narration_completion": 67,
-      "story.narration_instruction": 67,
-      "story.question": 67,
-      "story.setup": 67,
-      "story.title": 67,
+      "story.narration_answer": 68,
+      "story.narration_completion": 68,
+      "story.narration_instruction": 68,
+      "story.question": 68,
+      "story.setup": 68,
+      "story.title": 68,
       "ui": 219
     },
-    "active_stories": 67,
-    "active_levels": 187,
-    "narration_tracks": 203,
+    "active_stories": 68,
+    "active_levels": 188,
+    "narration_tracks": 206,
     "placeholders": {
       "ui.lld.lld": [
         "%lld",
@@ -79,9 +79,9 @@
       ]
     },
     "reused_historical_keys": 661,
-    "new_keys": 89,
-    "thanksgiving_keys": 60,
-    "thanksgiving_narration_tracks": 21,
+    "new_keys": 93,
+    "christmas_keys": 64,
+    "christmas_narration_tracks": 24,
     "story_numbers": [
       1,
       2,
@@ -143,19 +143,20 @@
       58,
       59,
       60,
-      67,
-      68,
-      69,
-      70,
-      71,
-      72,
-      73
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81
     ],
     "packs": [
       "ocean_adventures",
       "space_adventures",
       "forest_adventures",
-      "thanksgiving_adventures"
+      "christmas_adventures"
     ]
   },
   "keys": [
@@ -475,9 +476,9 @@
       "audio_filename": ""
     },
     {
-      "key": "ui.denny.s.thanksgiving",
+      "key": "ui.denny.s.christmas",
       "category": "ui",
-      "source": "Denny's Thanksgiving",
+      "source": "Denny's Christmas",
       "context": "Views/BookshelfView.swift:66",
       "audio_filename": ""
     },
@@ -590,7 +591,7 @@
       "key": "ui.find.all.remaining.emoji.first",
       "category": "ui",
       "source": "Find all \\(remaining) \\(emoji) first!",
-      "context": "Views/LabyrinthGameView.swift:287",
+      "context": "Views/LabyrinthGameView.swift:284",
       "audio_filename": ""
     },
     {
@@ -1752,7 +1753,7 @@
       "key": "story.character_name.0009",
       "category": "story.character_name",
       "source": "Denny",
-      "context": "denny_001_easy character_start; denny_001_hard character_start; denny_001_medium character_start; denny_002_easy character_start; denny_002_hard character_start; denny_002_medium character_start; denny_003_easy character_start; denny_003_hard character_start; denny_003_medium character_start; denny_004_easy character_start; denny_004_hard character_start; denny_004_medium character_start; denny_005_easy character_start; denny_005_hard character_start; denny_005_medium character_start; denny_006_easy character_start; denny_006_hard character_start; denny_006_medium character_start; denny_007_easy character_start; denny_007_hard character_start; denny_007_medium character_start; denny_008_easy character_start; denny_008_hard character_start; denny_008_medium character_start; denny_009_easy character_start; denny_009_hard character_start; denny_009_medium character_start; denny_010_easy character_start; denny_010_hard character_start; denny_010_medium character_start; denny_011_easy character_start; denny_011_hard character_start; denny_011_medium character_start; denny_012_easy character_start; denny_012_hard character_start; denny_012_medium character_start; denny_013_easy character_start; denny_013_hard character_start; denny_013_medium character_start; denny_014_easy character_start; denny_014_hard character_start; denny_014_medium character_start; denny_015_easy character_start; denny_015_hard character_start; denny_015_medium character_start; denny_016_easy character_start; denny_016_hard character_start; denny_016_medium character_start; denny_017_easy character_start; denny_017_hard character_start; denny_017_medium character_start; denny_018_easy character_start; denny_018_hard character_start; denny_018_medium character_start; denny_019_easy character_start; denny_019_hard character_start; denny_019_medium character_start; denny_020_easy character_start; denny_020_hard character_start; denny_020_medium character_start; denny_021_easy character_start; denny_021_hard character_start; denny_021_medium character_start; denny_022_easy character_start; denny_022_hard character_start; denny_022_medium character_start; denny_023_easy character_start; denny_023_hard character_start; denny_023_medium character_start; denny_024_easy character_start; denny_024_hard character_start; denny_024_medium character_start; denny_025_easy character_start; denny_025_hard character_start; denny_025_medium character_start; denny_026_easy character_start; denny_026_hard character_start; denny_026_medium character_start; denny_027_easy character_start; denny_027_hard character_start; denny_027_medium character_start; denny_028_easy character_start; denny_028_hard character_start; denny_028_medium character_start; denny_029_easy character_start; denny_029_hard character_start; denny_029_medium character_start; denny_030_easy character_start; denny_030_hard character_start; denny_030_medium character_start; denny_031_easy character_start; denny_031_hard character_start; denny_031_medium character_start; denny_032_easy character_start; denny_032_hard character_start; denny_032_medium character_start; denny_033_easy character_start; denny_033_hard character_start; denny_033_medium character_start; denny_034_easy character_start; denny_034_hard character_start; denny_034_medium character_start; denny_035_easy character_start; denny_035_hard character_start; denny_035_medium character_start; denny_036_easy character_start; denny_036_hard character_start; denny_036_medium character_start; denny_037_easy character_start; denny_037_hard character_start; denny_037_medium character_start; denny_038_easy character_start; denny_038_hard character_start; denny_038_medium character_start; denny_039_easy character_start; denny_039_hard character_start; denny_039_medium character_start; denny_040_easy character_start; denny_040_hard character_start; denny_040_medium character_start; denny_041_easy character_start; denny_041_hard character_start; denny_041_medium character_start; denny_042_easy character_start; denny_042_hard character_start; denny_042_medium character_start; denny_043_easy character_start; denny_043_hard character_start; denny_043_medium character_start; denny_044_easy character_start; denny_044_hard character_start; denny_044_medium character_start; denny_045_easy character_start; denny_045_hard character_start; denny_045_medium character_start; denny_046_easy character_start; denny_046_hard character_start; denny_046_medium character_start; denny_047_easy character_start; denny_047_hard character_start; denny_047_medium character_start; denny_048_easy character_start; denny_048_hard character_start; denny_048_medium character_start; denny_049_easy character_start; denny_049_hard character_start; denny_049_medium character_start; denny_050_easy character_start; denny_050_hard character_start; denny_050_medium character_start; denny_051_easy character_start; denny_051_hard character_start; denny_051_medium character_start; denny_052_easy character_start; denny_052_hard character_start; denny_052_medium character_start; denny_053_easy character_start; denny_053_hard character_start; denny_053_medium character_start; denny_054_easy character_start; denny_054_hard character_start; denny_054_medium character_start; denny_055_easy character_start; denny_055_hard character_start; denny_055_medium character_start; denny_056_easy character_start; denny_056_hard character_start; denny_056_medium character_start; denny_057_easy character_start; denny_057_hard character_start; denny_057_medium character_start; denny_058_easy character_start; denny_058_hard character_start; denny_058_medium character_start; denny_059_easy character_start; denny_059_hard character_start; denny_059_medium character_start; denny_060_easy character_start; denny_060_hard character_start; denny_060_medium character_start; denny_067_easy character_start; denny_068_easy character_start; denny_069_medium character_start; denny_070_medium character_start; denny_071_hard character_start; denny_072_hard character_start; denny_073_hard character_start",
+      "context": "denny_001_easy character_start; denny_001_hard character_start; denny_001_medium character_start; denny_002_easy character_start; denny_002_hard character_start; denny_002_medium character_start; denny_003_easy character_start; denny_003_hard character_start; denny_003_medium character_start; denny_004_easy character_start; denny_004_hard character_start; denny_004_medium character_start; denny_005_easy character_start; denny_005_hard character_start; denny_005_medium character_start; denny_006_easy character_start; denny_006_hard character_start; denny_006_medium character_start; denny_007_easy character_start; denny_007_hard character_start; denny_007_medium character_start; denny_008_easy character_start; denny_008_hard character_start; denny_008_medium character_start; denny_009_easy character_start; denny_009_hard character_start; denny_009_medium character_start; denny_010_easy character_start; denny_010_hard character_start; denny_010_medium character_start; denny_011_easy character_start; denny_011_hard character_start; denny_011_medium character_start; denny_012_easy character_start; denny_012_hard character_start; denny_012_medium character_start; denny_013_easy character_start; denny_013_hard character_start; denny_013_medium character_start; denny_014_easy character_start; denny_014_hard character_start; denny_014_medium character_start; denny_015_easy character_start; denny_015_hard character_start; denny_015_medium character_start; denny_016_easy character_start; denny_016_hard character_start; denny_016_medium character_start; denny_017_easy character_start; denny_017_hard character_start; denny_017_medium character_start; denny_018_easy character_start; denny_018_hard character_start; denny_018_medium character_start; denny_019_easy character_start; denny_019_hard character_start; denny_019_medium character_start; denny_020_easy character_start; denny_020_hard character_start; denny_020_medium character_start; denny_021_easy character_start; denny_021_hard character_start; denny_021_medium character_start; denny_022_easy character_start; denny_022_hard character_start; denny_022_medium character_start; denny_023_easy character_start; denny_023_hard character_start; denny_023_medium character_start; denny_024_easy character_start; denny_024_hard character_start; denny_024_medium character_start; denny_025_easy character_start; denny_025_hard character_start; denny_025_medium character_start; denny_026_easy character_start; denny_026_hard character_start; denny_026_medium character_start; denny_027_easy character_start; denny_027_hard character_start; denny_027_medium character_start; denny_028_easy character_start; denny_028_hard character_start; denny_028_medium character_start; denny_029_easy character_start; denny_029_hard character_start; denny_029_medium character_start; denny_030_easy character_start; denny_030_hard character_start; denny_030_medium character_start; denny_031_easy character_start; denny_031_hard character_start; denny_031_medium character_start; denny_032_easy character_start; denny_032_hard character_start; denny_032_medium character_start; denny_033_easy character_start; denny_033_hard character_start; denny_033_medium character_start; denny_034_easy character_start; denny_034_hard character_start; denny_034_medium character_start; denny_035_easy character_start; denny_035_hard character_start; denny_035_medium character_start; denny_036_easy character_start; denny_036_hard character_start; denny_036_medium character_start; denny_037_easy character_start; denny_037_hard character_start; denny_037_medium character_start; denny_038_easy character_start; denny_038_hard character_start; denny_038_medium character_start; denny_039_easy character_start; denny_039_hard character_start; denny_039_medium character_start; denny_040_easy character_start; denny_040_hard character_start; denny_040_medium character_start; denny_041_easy character_start; denny_041_hard character_start; denny_041_medium character_start; denny_042_easy character_start; denny_042_hard character_start; denny_042_medium character_start; denny_043_easy character_start; denny_043_hard character_start; denny_043_medium character_start; denny_044_easy character_start; denny_044_hard character_start; denny_044_medium character_start; denny_045_easy character_start; denny_045_hard character_start; denny_045_medium character_start; denny_046_easy character_start; denny_046_hard character_start; denny_046_medium character_start; denny_047_easy character_start; denny_047_hard character_start; denny_047_medium character_start; denny_048_easy character_start; denny_048_hard character_start; denny_048_medium character_start; denny_049_easy character_start; denny_049_hard character_start; denny_049_medium character_start; denny_050_easy character_start; denny_050_hard character_start; denny_050_medium character_start; denny_051_easy character_start; denny_051_hard character_start; denny_051_medium character_start; denny_052_easy character_start; denny_052_hard character_start; denny_052_medium character_start; denny_053_easy character_start; denny_053_hard character_start; denny_053_medium character_start; denny_054_easy character_start; denny_054_hard character_start; denny_054_medium character_start; denny_055_easy character_start; denny_055_hard character_start; denny_055_medium character_start; denny_056_easy character_start; denny_056_hard character_start; denny_056_medium character_start; denny_057_easy character_start; denny_057_hard character_start; denny_057_medium character_start; denny_058_easy character_start; denny_058_hard character_start; denny_058_medium character_start; denny_059_easy character_start; denny_059_hard character_start; denny_059_medium character_start; denny_060_easy character_start; denny_060_hard character_start; denny_060_medium character_start; denny_074_easy character_start; denny_075_easy character_start; denny_076_medium character_start; denny_077_medium character_start; denny_078_hard character_start; denny_079_hard character_start; denny_080_hard character_start; denny_081_hard character_start",
       "audio_filename": ""
     },
     {
@@ -1815,7 +1816,7 @@
       "key": "story.item_rule.0018",
       "category": "story.item_rule",
       "source": "avoid",
-      "context": "denny_002_easy; denny_002_hard; denny_002_medium; denny_014_easy; denny_014_hard; denny_014_medium; denny_017_easy; denny_017_hard; denny_017_medium; denny_020_easy; denny_020_hard; denny_020_medium; denny_044_easy; denny_044_hard; denny_044_medium; denny_047_easy; denny_047_hard; denny_047_medium; denny_050_easy; denny_050_hard; denny_050_medium; denny_053_easy; denny_053_hard; denny_053_medium; denny_056_easy; denny_056_hard; denny_056_medium; denny_059_easy; denny_059_hard; denny_059_medium; denny_069_medium; denny_072_hard",
+      "context": "denny_002_easy; denny_002_hard; denny_002_medium; denny_014_easy; denny_014_hard; denny_014_medium; denny_017_easy; denny_017_hard; denny_017_medium; denny_020_easy; denny_020_hard; denny_020_medium; denny_044_easy; denny_044_hard; denny_044_medium; denny_047_easy; denny_047_hard; denny_047_medium; denny_050_easy; denny_050_hard; denny_050_medium; denny_053_easy; denny_053_hard; denny_053_medium; denny_056_easy; denny_056_hard; denny_056_medium; denny_059_easy; denny_059_hard; denny_059_medium; denny_077_medium; denny_079_hard",
       "audio_filename": ""
     },
     {
@@ -2354,7 +2355,7 @@
       "key": "story.item_rule.0095",
       "category": "story.item_rule",
       "source": "collect",
-      "context": "denny_011_easy; denny_011_hard; denny_011_medium; denny_012_easy; denny_012_hard; denny_012_medium; denny_013_easy; denny_013_hard; denny_013_medium; denny_015_easy; denny_015_hard; denny_015_medium; denny_016_easy; denny_016_hard; denny_016_medium; denny_018_easy; denny_018_hard; denny_018_medium; denny_019_easy; denny_019_hard; denny_019_medium; denny_021_easy; denny_021_hard; denny_021_medium; denny_022_easy; denny_022_hard; denny_022_medium; denny_023_easy; denny_023_hard; denny_023_medium; denny_024_easy; denny_024_hard; denny_024_medium; denny_025_easy; denny_025_hard; denny_025_medium; denny_026_easy; denny_026_hard; denny_026_medium; denny_027_easy; denny_027_hard; denny_027_medium; denny_028_easy; denny_028_hard; denny_028_medium; denny_029_easy; denny_029_hard; denny_029_medium; denny_030_easy; denny_030_hard; denny_030_medium; denny_043_easy; denny_043_hard; denny_043_medium; denny_046_easy; denny_046_hard; denny_046_medium; denny_049_easy; denny_049_hard; denny_049_medium; denny_052_easy; denny_052_hard; denny_052_medium; denny_055_easy; denny_055_hard; denny_055_medium; denny_058_easy; denny_058_hard; denny_058_medium; denny_060_easy; denny_060_hard; denny_060_medium; denny_067_easy; denny_068_easy; denny_070_medium; denny_071_hard; denny_073_hard",
+      "context": "denny_011_easy; denny_011_hard; denny_011_medium; denny_012_easy; denny_012_hard; denny_012_medium; denny_013_easy; denny_013_hard; denny_013_medium; denny_015_easy; denny_015_hard; denny_015_medium; denny_016_easy; denny_016_hard; denny_016_medium; denny_018_easy; denny_018_hard; denny_018_medium; denny_019_easy; denny_019_hard; denny_019_medium; denny_021_easy; denny_021_hard; denny_021_medium; denny_022_easy; denny_022_hard; denny_022_medium; denny_023_easy; denny_023_hard; denny_023_medium; denny_024_easy; denny_024_hard; denny_024_medium; denny_025_easy; denny_025_hard; denny_025_medium; denny_026_easy; denny_026_hard; denny_026_medium; denny_027_easy; denny_027_hard; denny_027_medium; denny_028_easy; denny_028_hard; denny_028_medium; denny_029_easy; denny_029_hard; denny_029_medium; denny_030_easy; denny_030_hard; denny_030_medium; denny_043_easy; denny_043_hard; denny_043_medium; denny_046_easy; denny_046_hard; denny_046_medium; denny_049_easy; denny_049_hard; denny_049_medium; denny_052_easy; denny_052_hard; denny_052_medium; denny_055_easy; denny_055_hard; denny_055_medium; denny_058_easy; denny_058_hard; denny_058_medium; denny_060_easy; denny_060_hard; denny_060_medium; denny_075_easy; denny_078_hard; denny_080_hard",
       "audio_filename": ""
     },
     {
@@ -5004,396 +5005,424 @@
       "audio_filename": "denny_060_completion.mp3"
     },
     {
-      "key": "story.title.96b1ea37c26f",
+      "key": "story.title.5f88a986f5b1",
       "category": "story.title",
-      "source": "The Golden Leaf",
-      "context": "denny_067_easy",
+      "source": "Twinkle's Christmas Wish",
+      "context": "denny_074_easy",
       "audio_filename": ""
     },
     {
-      "key": "story.setup.cacbfb11fbec",
+      "key": "story.setup.656217a04392",
       "category": "story.setup",
-      "source": "Denny meets Tilly the turkey in a golden autumn forest. 'Come to my Thanksgiving dinner!' she says. Help Denny find the way through the big autumn leaf.",
-      "context": "denny_067_easy",
+      "source": "On Christmas Eve, Denny visits his best friend Twinkle. She dreams of being the star on the big Christmas tree! Help Denny find the way through the stocking to Twinkle.",
+      "context": "denny_074_easy",
       "audio_filename": ""
     },
     {
-      "key": "story.instruction.cacbfb11fbec",
+      "key": "story.instruction.656217a04392",
       "category": "story.instruction",
-      "source": "Denny meets Tilly the turkey in a golden autumn forest. 'Come to my Thanksgiving dinner!' she says. Help Denny find the way through the big autumn leaf.",
-      "context": "denny_067_easy",
+      "source": "On Christmas Eve, Denny visits his best friend Twinkle. She dreams of being the star on the big Christmas tree! Help Denny find the way through the stocking to Twinkle.",
+      "context": "denny_074_easy",
       "audio_filename": ""
     },
     {
-      "key": "story.narration_instruction.cacbfb11fbec",
+      "key": "story.narration_instruction.656217a04392",
       "category": "story.narration_instruction",
-      "source": "Denny meets Tilly the turkey in a golden autumn forest. 'Come to my Thanksgiving dinner!' she says. Help Denny find the way through the big autumn leaf.",
-      "context": "denny_067_easy",
-      "audio_filename": "denny_067_instruction.mp3"
+      "source": "On Christmas Eve, Denny visits his best friend Twinkle. She dreams of being the star on the big Christmas tree! Help Denny find the way through the stocking to Twinkle.",
+      "context": "denny_074_easy",
+      "audio_filename": "denny_074_instruction.mp3"
     },
     {
-      "key": "story.question.b7f5740c144c",
+      "key": "story.question.ae01fb824704",
       "category": "story.question",
-      "source": "What can we share at Thanksgiving?",
-      "context": "denny_067_easy",
+      "source": "Why do people hang Christmas stockings?",
+      "context": "denny_074_easy",
       "audio_filename": ""
     },
     {
-      "key": "story.narration_answer.833fbf587b28",
+      "key": "story.narration_answer.874e14b4b86a",
       "category": "story.narration_answer",
-      "source": "Families and friends share a special meal and say thank you for the good things in their lives.",
-      "context": "denny_067_easy",
-      "audio_filename": "denny_067_answer.mp3"
+      "source": "Some families hang stockings on Christmas Eve and fill them with little gifts and treats.",
+      "context": "denny_074_easy",
+      "audio_filename": "denny_074_answer.mp3"
     },
     {
-      "key": "story.narration_completion.f5e3d693ac33",
+      "key": "story.narration_completion.7e75fab17539",
       "category": "story.narration_completion",
-      "source": "You found Tilly! She has invited Denny to dinner.",
-      "context": "denny_067_easy",
-      "audio_filename": "denny_067_completion.mp3"
+      "source": "Denny found Twinkle! Their Christmas adventure can begin.",
+      "context": "denny_074_easy",
+      "audio_filename": "denny_074_completion.mp3"
     },
     {
-      "key": "story.location.49a545f7c99a",
+      "key": "story.location.92e495d47628",
       "category": "story.location",
-      "source": "harvest_forest",
-      "context": "denny_067_easy; denny_068_easy; denny_069_medium; denny_070_medium; denny_071_hard; denny_072_hard; denny_073_hard",
+      "source": "christmas_village",
+      "context": "denny_074_easy; denny_075_easy; denny_076_medium; denny_077_medium; denny_078_hard; denny_079_hard; denny_080_hard; denny_081_hard",
       "audio_filename": ""
     },
     {
-      "key": "story.character_name.dc46f4294cb3",
+      "key": "story.character_name.114fcc557a78",
       "category": "story.character_name",
-      "source": "Tilly",
-      "context": "denny_067_easy character_end; denny_073_hard character_end",
+      "source": "Twinkle",
+      "context": "denny_074_easy character_end; denny_076_medium character_end; denny_081_hard character_end",
       "audio_filename": ""
     },
     {
-      "key": "story.title.6b6f01784828",
+      "key": "story.title.4f747ed12bd4",
       "category": "story.title",
-      "source": "The Mayflower Voyage",
-      "context": "denny_068_easy",
+      "source": "Bells for the Tree",
+      "context": "denny_075_easy",
       "audio_filename": ""
     },
     {
-      "key": "story.setup.b36cf3b7b969",
+      "key": "story.setup.105fac0f0471",
       "category": "story.setup",
-      "source": "Long ago, the Mayflower carried families across the ocean. Tilly says every ship needs a lookout. Help Denny find the way up to the top of the sails.",
-      "context": "denny_068_easy",
+      "source": "Denny and Twinkle need decorations for the tree. Help them find the way through the shiny ornament and collect three jingle bells along the way.",
+      "context": "denny_075_easy",
       "audio_filename": ""
     },
     {
-      "key": "story.instruction.b36cf3b7b969",
+      "key": "story.instruction.105fac0f0471",
       "category": "story.instruction",
-      "source": "Long ago, the Mayflower carried families across the ocean. Tilly says every ship needs a lookout. Help Denny find the way up to the top of the sails.",
-      "context": "denny_068_easy",
+      "source": "Denny and Twinkle need decorations for the tree. Help them find the way through the shiny ornament and collect three jingle bells along the way.",
+      "context": "denny_075_easy",
       "audio_filename": ""
     },
     {
-      "key": "story.narration_instruction.b36cf3b7b969",
+      "key": "story.narration_instruction.105fac0f0471",
       "category": "story.narration_instruction",
-      "source": "Long ago, the Mayflower carried families across the ocean. Tilly says every ship needs a lookout. Help Denny find the way up to the top of the sails.",
-      "context": "denny_068_easy",
-      "audio_filename": "denny_068_instruction.mp3"
+      "source": "Denny and Twinkle need decorations for the tree. Help them find the way through the shiny ornament and collect three jingle bells along the way.",
+      "context": "denny_075_easy",
+      "audio_filename": "denny_075_instruction.mp3"
     },
     {
-      "key": "story.question.4662578b2cec",
+      "key": "story.question.5556d12bccb6",
       "category": "story.question",
-      "source": "How long was the Mayflower's ocean trip?",
-      "context": "denny_068_easy",
+      "source": "What did people use to decorate Christmas trees long ago?",
+      "context": "denny_075_easy",
       "audio_filename": ""
     },
     {
-      "key": "story.narration_answer.ae467fcc50d4",
+      "key": "story.narration_answer.7f4d0d0a89d6",
       "category": "story.narration_answer",
-      "source": "About two months! The passengers ate, slept and lived on the ship while it crossed the ocean.",
-      "context": "denny_068_easy",
-      "audio_filename": "denny_068_answer.mp3"
+      "source": "Long ago, some people hung real apples and nuts on their Christmas trees.",
+      "context": "denny_075_easy",
+      "audio_filename": "denny_075_answer.mp3"
     },
     {
-      "key": "story.narration_completion.20c026f16d0f",
+      "key": "story.narration_completion.c2a2938a28ed",
       "category": "story.narration_completion",
-      "source": "Denny reached the lookout. He can see a long way!",
-      "context": "denny_068_easy",
-      "audio_filename": "denny_068_completion.mp3"
-    },
-    {
-      "key": "story.character_name.2338ca8b87d2",
-      "category": "story.character_name",
-      "source": "Lookout",
-      "context": "denny_068_easy character_end",
-      "audio_filename": ""
-    },
-    {
-      "key": "story.title.9e8841a9b6ab",
-      "category": "story.title",
-      "source": "A Wampanoag Home",
-      "context": "denny_069_medium",
-      "audio_filename": ""
-    },
-    {
-      "key": "story.setup.149525c214b3",
-      "category": "story.setup",
-      "source": "The Wampanoag have lived in New England for a long, long time. Their round homes are called wetus. Help Denny go around the puddles and find the door.",
-      "context": "denny_069_medium",
-      "audio_filename": ""
-    },
-    {
-      "key": "story.instruction.149525c214b3",
-      "category": "story.instruction",
-      "source": "The Wampanoag have lived in New England for a long, long time. Their round homes are called wetus. Help Denny go around the puddles and find the door.",
-      "context": "denny_069_medium",
-      "audio_filename": ""
-    },
-    {
-      "key": "story.narration_instruction.149525c214b3",
-      "category": "story.narration_instruction",
-      "source": "The Wampanoag have lived in New England for a long, long time. Their round homes are called wetus. Help Denny go around the puddles and find the door.",
-      "context": "denny_069_medium",
-      "audio_filename": "denny_069_instruction.mp3"
-    },
-    {
-      "key": "story.question.8fccc202b64c",
-      "category": "story.question",
-      "source": "What shape is a wetu?",
-      "context": "denny_069_medium",
-      "audio_filename": ""
-    },
-    {
-      "key": "story.narration_answer.2fe170b69f5d",
-      "category": "story.narration_answer",
-      "source": "A wetu is a dome-shaped home, round like half a ball. Wampanoag communities still live in New England today.",
-      "context": "denny_069_medium",
-      "audio_filename": "denny_069_answer.mp3"
-    },
-    {
-      "key": "story.narration_completion.22073f623b51",
-      "category": "story.narration_completion",
-      "source": "Denny found the door!",
-      "context": "denny_069_medium",
-      "audio_filename": "denny_069_completion.mp3"
-    },
-    {
-      "key": "story.character_name.fb7dd4caba6e",
-      "category": "story.character_name",
-      "source": "Wetu Door",
-      "context": "denny_069_medium character_end",
-      "audio_filename": ""
-    },
-    {
-      "key": "story.title.46d974307376",
-      "category": "story.title",
-      "source": "The Three Sisters",
-      "context": "denny_070_medium",
-      "audio_filename": ""
-    },
-    {
-      "key": "story.setup.f87e6cc0fb45",
-      "category": "story.setup",
-      "source": "The Wampanoag grew corn, beans and squash together: the Three Sisters. Help Denny find a way through the corn cob, with all three crops along the way.",
-      "context": "denny_070_medium",
-      "audio_filename": ""
-    },
-    {
-      "key": "story.instruction.f87e6cc0fb45",
-      "category": "story.instruction",
-      "source": "The Wampanoag grew corn, beans and squash together: the Three Sisters. Help Denny find a way through the corn cob, with all three crops along the way.",
-      "context": "denny_070_medium",
-      "audio_filename": ""
-    },
-    {
-      "key": "story.narration_instruction.f87e6cc0fb45",
-      "category": "story.narration_instruction",
-      "source": "The Wampanoag grew corn, beans and squash together: the Three Sisters. Help Denny find a way through the corn cob, with all three crops along the way.",
-      "context": "denny_070_medium",
-      "audio_filename": "denny_070_instruction.mp3"
-    },
-    {
-      "key": "story.question.6c44bfe8851e",
-      "category": "story.question",
-      "source": "How do the Three Sisters help each other?",
-      "context": "denny_070_medium",
-      "audio_filename": ""
-    },
-    {
-      "key": "story.narration_answer.86f4c8e5222b",
-      "category": "story.narration_answer",
-      "source": "Beans climb up the corn, and big squash leaves shade the soil. Growing together helps the garden.",
-      "context": "denny_070_medium",
-      "audio_filename": "denny_070_answer.mp3"
-    },
-    {
-      "key": "story.narration_completion.90c255422cd0",
-      "category": "story.narration_completion",
-      "source": "Denny found the way through the corn!",
-      "context": "denny_070_medium",
-      "audio_filename": "denny_070_completion.mp3"
+      "source": "Three jingle bells! The tree will sound lovely.",
+      "context": "denny_075_easy",
+      "audio_filename": "denny_075_completion.mp3"
     },
     {
       "key": "story.character_name.0498",
       "category": "story.character_name",
       "source": "Maze Exit",
-      "context": "denny_070_medium character_end",
+      "context": "denny_075_easy character_end; denny_077_medium character_end; denny_078_hard character_end; denny_080_hard character_end",
       "audio_filename": ""
     },
     {
-      "key": "story.title.775b416444a5",
+      "key": "story.title.9ba72b2361a9",
       "category": "story.title",
-      "source": "The Harvest Plate",
-      "context": "denny_071_hard",
+      "source": "Twinkle's Cozy Scarf",
+      "context": "denny_076_medium",
       "audio_filename": ""
     },
     {
-      "key": "story.setup.5c3f1d2a1cd0",
+      "key": "story.setup.bd6f58cc0e9d",
       "category": "story.setup",
-      "source": "Long ago, the Pilgrims and the Wampanoag shared a harvest feast. Help Denny spiral through the big feast plate to the yummy center.",
-      "context": "denny_071_hard",
+      "source": "Snow covers the ground, and Denny's toes feel chilly. Twinkle shares her long striped scarf. Help Denny find the way along Twinkle's cozy scarf.",
+      "context": "denny_076_medium",
       "audio_filename": ""
     },
     {
-      "key": "story.instruction.5c3f1d2a1cd0",
+      "key": "story.instruction.bd6f58cc0e9d",
       "category": "story.instruction",
-      "source": "Long ago, the Pilgrims and the Wampanoag shared a harvest feast. Help Denny spiral through the big feast plate to the yummy center.",
-      "context": "denny_071_hard",
+      "source": "Snow covers the ground, and Denny's toes feel chilly. Twinkle shares her long striped scarf. Help Denny find the way along Twinkle's cozy scarf.",
+      "context": "denny_076_medium",
       "audio_filename": ""
     },
     {
-      "key": "story.narration_instruction.5c3f1d2a1cd0",
+      "key": "story.narration_instruction.bd6f58cc0e9d",
       "category": "story.narration_instruction",
-      "source": "Long ago, the Pilgrims and the Wampanoag shared a harvest feast. Help Denny spiral through the big feast plate to the yummy center.",
-      "context": "denny_071_hard",
-      "audio_filename": "denny_071_instruction.mp3"
+      "source": "Snow covers the ground, and Denny's toes feel chilly. Twinkle shares her long striped scarf. Help Denny find the way along Twinkle's cozy scarf.",
+      "context": "denny_076_medium",
+      "audio_filename": "denny_076_instruction.mp3"
     },
     {
-      "key": "story.question.692d212ffc21",
+      "key": "story.question.3be81e03baae",
       "category": "story.question",
-      "source": "How long did that harvest feast last?",
-      "context": "denny_071_hard",
+      "source": "How many arms does a snowflake usually have?",
+      "context": "denny_076_medium",
       "audio_filename": ""
     },
     {
-      "key": "story.narration_answer.5c2bcf6f9000",
+      "key": "story.narration_answer.9f64bf358c02",
       "category": "story.narration_answer",
-      "source": "Three days! The Wampanoag brought deer, and the meal also included corn and wild birds.",
-      "context": "denny_071_hard",
-      "audio_filename": "denny_071_answer.mp3"
+      "source": "Snowflakes usually have six arms. Their tiny ice crystals grow in a six-sided pattern.",
+      "context": "denny_076_medium",
+      "audio_filename": "denny_076_answer.mp3"
     },
     {
-      "key": "story.narration_completion.2ae0c387964e",
+      "key": "story.narration_completion.b0777ee79dfd",
       "category": "story.narration_completion",
-      "source": "Denny reached the middle. Time to share a meal!",
-      "context": "denny_071_hard",
-      "audio_filename": "denny_071_completion.mp3"
+      "source": "Denny reached the end of the scarf. Warm and cozy!",
+      "context": "denny_076_medium",
+      "audio_filename": "denny_076_completion.mp3"
     },
     {
-      "key": "story.character_name.9085b05af739",
+      "key": "story.title.ea70c57ed7b6",
+      "category": "story.title",
+      "source": "Across the Frozen Pond",
+      "context": "denny_077_medium",
+      "audio_filename": ""
+    },
+    {
+      "key": "story.setup.bc7a56016d65",
+      "category": "story.setup",
+      "source": "A frozen pond lies ahead! Help Denny and Twinkle follow the maze around the cracked ice to the other side.",
+      "context": "denny_077_medium",
+      "audio_filename": ""
+    },
+    {
+      "key": "story.instruction.bc7a56016d65",
+      "category": "story.instruction",
+      "source": "A frozen pond lies ahead! Help Denny and Twinkle follow the maze around the cracked ice to the other side.",
+      "context": "denny_077_medium",
+      "audio_filename": ""
+    },
+    {
+      "key": "story.narration_instruction.bc7a56016d65",
+      "category": "story.narration_instruction",
+      "source": "A frozen pond lies ahead! Help Denny and Twinkle follow the maze around the cracked ice to the other side.",
+      "context": "denny_077_medium",
+      "audio_filename": "denny_077_instruction.mp3"
+    },
+    {
+      "key": "story.question.cb7049d9c38f",
+      "category": "story.question",
+      "source": "Why does ice float on water?",
+      "context": "denny_077_medium",
+      "audio_filename": ""
+    },
+    {
+      "key": "story.narration_answer.b3b9ac7bf066",
+      "category": "story.narration_answer",
+      "source": "Ice takes up more space than the same amount of liquid water. That makes it less dense, so it floats.",
+      "context": "denny_077_medium",
+      "audio_filename": "denny_077_answer.mp3"
+    },
+    {
+      "key": "story.narration_completion.78cfe6daa835",
+      "category": "story.narration_completion",
+      "source": "Denny and Twinkle reached the other side!",
+      "context": "denny_077_medium",
+      "audio_filename": "denny_077_completion.mp3"
+    },
+    {
+      "key": "story.title.caa382e19722",
+      "category": "story.title",
+      "source": "Candy Cane Lane",
+      "context": "denny_078_hard",
+      "audio_filename": ""
+    },
+    {
+      "key": "story.setup.27d4e1ee3f33",
+      "category": "story.setup",
+      "source": "A sweet peppermint smell fills Candy Cane Lane. Help Denny follow the giant candy cane and collect five peppermints to share at the tree.",
+      "context": "denny_078_hard",
+      "audio_filename": ""
+    },
+    {
+      "key": "story.instruction.27d4e1ee3f33",
+      "category": "story.instruction",
+      "source": "A sweet peppermint smell fills Candy Cane Lane. Help Denny follow the giant candy cane and collect five peppermints to share at the tree.",
+      "context": "denny_078_hard",
+      "audio_filename": ""
+    },
+    {
+      "key": "story.narration_instruction.27d4e1ee3f33",
+      "category": "story.narration_instruction",
+      "source": "A sweet peppermint smell fills Candy Cane Lane. Help Denny follow the giant candy cane and collect five peppermints to share at the tree.",
+      "context": "denny_078_hard",
+      "audio_filename": "denny_078_instruction.mp3"
+    },
+    {
+      "key": "story.question.5ec78bc1b50f",
+      "category": "story.question",
+      "source": "Were candy canes always red and white?",
+      "context": "denny_078_hard",
+      "audio_filename": ""
+    },
+    {
+      "key": "story.narration_answer.c1c3f35864a2",
+      "category": "story.narration_answer",
+      "source": "No! Early candy canes were plain white. The red stripes came later.",
+      "context": "denny_078_hard",
+      "audio_filename": "denny_078_answer.mp3"
+    },
+    {
+      "key": "story.narration_completion.117302ff61e0",
+      "category": "story.narration_completion",
+      "source": "Five peppermints, ready to share!",
+      "context": "denny_078_hard",
+      "audio_filename": "denny_078_completion.mp3"
+    },
+    {
+      "key": "story.title.6dd601ce3af9",
+      "category": "story.title",
+      "source": "The Gingerbread Shortcut",
+      "context": "denny_079_hard",
+      "audio_filename": ""
+    },
+    {
+      "key": "story.setup.75fd64be43e8",
+      "category": "story.setup",
+      "source": "Gingerbread houses line the street. Help Denny climb in through the chimney and find the front door. Go around the sticky pink icing!",
+      "context": "denny_079_hard",
+      "audio_filename": ""
+    },
+    {
+      "key": "story.instruction.75fd64be43e8",
+      "category": "story.instruction",
+      "source": "Gingerbread houses line the street. Help Denny climb in through the chimney and find the front door. Go around the sticky pink icing!",
+      "context": "denny_079_hard",
+      "audio_filename": ""
+    },
+    {
+      "key": "story.narration_instruction.75fd64be43e8",
+      "category": "story.narration_instruction",
+      "source": "Gingerbread houses line the street. Help Denny climb in through the chimney and find the front door. Go around the sticky pink icing!",
+      "context": "denny_079_hard",
+      "audio_filename": "denny_079_instruction.mp3"
+    },
+    {
+      "key": "story.question.971cebe63b36",
+      "category": "story.question",
+      "source": "What gives gingerbread its spicy taste?",
+      "context": "denny_079_hard",
+      "audio_filename": ""
+    },
+    {
+      "key": "story.narration_answer.846c9a906ff3",
+      "category": "story.narration_answer",
+      "source": "Ginger gives gingerbread its spicy taste. The part we use grows underground.",
+      "context": "denny_079_hard",
+      "audio_filename": "denny_079_answer.mp3"
+    },
+    {
+      "key": "story.narration_completion.bf5684eb3f8e",
+      "category": "story.narration_completion",
+      "source": "Denny found the front door without getting sticky!",
+      "context": "denny_079_hard",
+      "audio_filename": "denny_079_completion.mp3"
+    },
+    {
+      "key": "story.character_name.15b2f1832650",
       "category": "story.character_name",
-      "source": "Feast Center",
-      "context": "denny_071_hard character_end",
+      "source": "Front Door",
+      "context": "denny_079_hard character_end",
       "audio_filename": ""
     },
     {
-      "key": "story.title.cb3e1ca63175",
+      "key": "story.title.2e7898be49d1",
       "category": "story.title",
-      "source": "A Letter for Thanksgiving",
-      "context": "denny_072_hard",
+      "source": "A Little Christmas Glow",
+      "context": "denny_080_hard",
       "audio_filename": ""
     },
     {
-      "key": "story.setup.c8644624fcf0",
+      "key": "story.setup.b34ef66645ce",
       "category": "story.setup",
-      "source": "Sarah Josepha Hale wrote many letters asking for one Thanksgiving holiday for everyone. Help Denny carry her letter through the paper maze and go around the ink drops.",
-      "context": "denny_072_hard",
+      "source": "It is getting dark, and Twinkle wonders if she can shine like a star. Help Denny follow the glowing bulb and collect six little lights for her.",
+      "context": "denny_080_hard",
       "audio_filename": ""
     },
     {
-      "key": "story.instruction.c8644624fcf0",
+      "key": "story.instruction.b34ef66645ce",
       "category": "story.instruction",
-      "source": "Sarah Josepha Hale wrote many letters asking for one Thanksgiving holiday for everyone. Help Denny carry her letter through the paper maze and go around the ink drops.",
-      "context": "denny_072_hard",
+      "source": "It is getting dark, and Twinkle wonders if she can shine like a star. Help Denny follow the glowing bulb and collect six little lights for her.",
+      "context": "denny_080_hard",
       "audio_filename": ""
     },
     {
-      "key": "story.narration_instruction.c8644624fcf0",
+      "key": "story.narration_instruction.b34ef66645ce",
       "category": "story.narration_instruction",
-      "source": "Sarah Josepha Hale wrote many letters asking for one Thanksgiving holiday for everyone. Help Denny carry her letter through the paper maze and go around the ink drops.",
-      "context": "denny_072_hard",
-      "audio_filename": "denny_072_instruction.mp3"
+      "source": "It is getting dark, and Twinkle wonders if she can shine like a star. Help Denny follow the glowing bulb and collect six little lights for her.",
+      "context": "denny_080_hard",
+      "audio_filename": "denny_080_instruction.mp3"
     },
     {
-      "key": "story.question.e6870b349d67",
+      "key": "story.question.4f6fd09b4b11",
       "category": "story.question",
-      "source": "Did Sarah give up after one letter?",
-      "context": "denny_072_hard",
+      "source": "Can some trees live for thousands of years?",
+      "context": "denny_080_hard",
       "audio_filename": ""
     },
     {
-      "key": "story.narration_answer.183b89dd8242",
+      "key": "story.narration_answer.b58af105b24e",
       "category": "story.narration_answer",
-      "source": "No, she wrote for years! At last, President Lincoln agreed that the country should have one Thanksgiving day.",
-      "context": "denny_072_hard",
-      "audio_filename": "denny_072_answer.mp3"
+      "source": "Yes! Some kinds of pine trees can live for thousands of years, much longer than a person.",
+      "context": "denny_080_hard",
+      "audio_filename": "denny_080_answer.mp3"
     },
     {
-      "key": "story.narration_completion.c35dec9c7b7d",
+      "key": "story.narration_completion.7d4377168865",
       "category": "story.narration_completion",
-      "source": "Denny delivered the letter!",
-      "context": "denny_072_hard",
-      "audio_filename": "denny_072_completion.mp3"
+      "source": "Six little lights! Twinkle is ready to shine.",
+      "context": "denny_080_hard",
+      "audio_filename": "denny_080_completion.mp3"
     },
     {
-      "key": "story.character_name.1bf163f269ae",
-      "category": "story.character_name",
-      "source": "Letter",
-      "context": "denny_072_hard character_end",
-      "audio_filename": ""
-    },
-    {
-      "key": "story.title.942cf89bdf5a",
+      "key": "story.title.e9a36f6061b5",
       "category": "story.title",
-      "source": "Tilly's Family Feast",
-      "context": "denny_073_hard",
+      "source": "Twinkle on the Treetop",
+      "context": "denny_081_hard",
       "audio_filename": ""
     },
     {
-      "key": "story.setup.cb93014282f2",
+      "key": "story.setup.87dd72bf5ebd",
       "category": "story.setup",
-      "source": "Tilly's family dinner is ready! Follow the paths inside her tail feathers, find the yummy foods, and meet Tilly in the middle.",
-      "context": "denny_073_hard",
+      "source": "The big Christmas tree is ready for its star! Help Denny climb through the branches and bring Twinkle to the very top.",
+      "context": "denny_081_hard",
       "audio_filename": ""
     },
     {
-      "key": "story.instruction.cb93014282f2",
+      "key": "story.instruction.87dd72bf5ebd",
       "category": "story.instruction",
-      "source": "Tilly's family dinner is ready! Follow the paths inside her tail feathers, find the yummy foods, and meet Tilly in the middle.",
-      "context": "denny_073_hard",
+      "source": "The big Christmas tree is ready for its star! Help Denny climb through the branches and bring Twinkle to the very top.",
+      "context": "denny_081_hard",
       "audio_filename": ""
     },
     {
-      "key": "story.narration_instruction.cb93014282f2",
+      "key": "story.narration_instruction.87dd72bf5ebd",
       "category": "story.narration_instruction",
-      "source": "Tilly's family dinner is ready! Follow the paths inside her tail feathers, find the yummy foods, and meet Tilly in the middle.",
-      "context": "denny_073_hard",
-      "audio_filename": "denny_073_instruction.mp3"
+      "source": "The big Christmas tree is ready for its star! Help Denny climb through the branches and bring Twinkle to the very top.",
+      "context": "denny_081_hard",
+      "audio_filename": "denny_081_instruction.mp3"
     },
     {
-      "key": "story.question.20915240d917",
+      "key": "story.question.8a7ea6ce85c2",
       "category": "story.question",
-      "source": "What are three things you are thankful for?",
-      "context": "denny_073_hard",
+      "source": "What are the real stars in the night sky?",
+      "context": "denny_081_hard",
       "audio_filename": ""
     },
     {
-      "key": "story.narration_answer.b5be5a84243c",
+      "key": "story.narration_answer.adfdf099aa59",
       "category": "story.narration_answer",
-      "source": "There is no one right answer! Tell Tilly about three people, places or things that make you happy.",
-      "context": "denny_073_hard",
-      "audio_filename": "denny_073_answer.mp3"
+      "source": "Real stars are enormous balls of hot, glowing gas, very far away in space. Twinkle is a starfish, and she shines in her own special way!",
+      "context": "denny_081_hard",
+      "audio_filename": "denny_081_answer.mp3"
     },
     {
-      "key": "story.narration_completion.f1cc197d2084",
+      "key": "story.narration_completion.32e884cb8679",
       "category": "story.narration_completion",
-      "source": "Denny found Tilly. Happy Thanksgiving!",
-      "context": "denny_073_hard",
-      "audio_filename": "denny_073_completion.mp3"
+      "source": "Twinkle made it to the top! Merry Christmas, Denny and Twinkle!",
+      "context": "denny_081_hard",
+      "audio_filename": "denny_081_completion.mp3"
     },
     {
       "key": "audio.onboarding_trace_intro",
@@ -5411,67 +5440,71 @@
     }
   ],
   "groups": {
-    "thanksgiving_adventures": [
-      "ui.denny.s.thanksgiving",
+    "christmas_adventures": [
+      "ui.denny.s.christmas",
       "story.character_name.0009",
       "story.item_rule.0018",
       "story.item_rule.0095",
-      "story.title.96b1ea37c26f",
-      "story.setup.cacbfb11fbec",
-      "story.instruction.cacbfb11fbec",
-      "story.narration_instruction.cacbfb11fbec",
-      "story.question.b7f5740c144c",
-      "story.narration_answer.833fbf587b28",
-      "story.narration_completion.f5e3d693ac33",
-      "story.location.49a545f7c99a",
-      "story.character_name.dc46f4294cb3",
-      "story.title.6b6f01784828",
-      "story.setup.b36cf3b7b969",
-      "story.instruction.b36cf3b7b969",
-      "story.narration_instruction.b36cf3b7b969",
-      "story.question.4662578b2cec",
-      "story.narration_answer.ae467fcc50d4",
-      "story.narration_completion.20c026f16d0f",
-      "story.character_name.2338ca8b87d2",
-      "story.title.9e8841a9b6ab",
-      "story.setup.149525c214b3",
-      "story.instruction.149525c214b3",
-      "story.narration_instruction.149525c214b3",
-      "story.question.8fccc202b64c",
-      "story.narration_answer.2fe170b69f5d",
-      "story.narration_completion.22073f623b51",
-      "story.character_name.fb7dd4caba6e",
-      "story.title.46d974307376",
-      "story.setup.f87e6cc0fb45",
-      "story.instruction.f87e6cc0fb45",
-      "story.narration_instruction.f87e6cc0fb45",
-      "story.question.6c44bfe8851e",
-      "story.narration_answer.86f4c8e5222b",
-      "story.narration_completion.90c255422cd0",
+      "story.title.5f88a986f5b1",
+      "story.setup.656217a04392",
+      "story.instruction.656217a04392",
+      "story.narration_instruction.656217a04392",
+      "story.question.ae01fb824704",
+      "story.narration_answer.874e14b4b86a",
+      "story.narration_completion.7e75fab17539",
+      "story.location.92e495d47628",
+      "story.character_name.114fcc557a78",
+      "story.title.4f747ed12bd4",
+      "story.setup.105fac0f0471",
+      "story.instruction.105fac0f0471",
+      "story.narration_instruction.105fac0f0471",
+      "story.question.5556d12bccb6",
+      "story.narration_answer.7f4d0d0a89d6",
+      "story.narration_completion.c2a2938a28ed",
       "story.character_name.0498",
-      "story.title.775b416444a5",
-      "story.setup.5c3f1d2a1cd0",
-      "story.instruction.5c3f1d2a1cd0",
-      "story.narration_instruction.5c3f1d2a1cd0",
-      "story.question.692d212ffc21",
-      "story.narration_answer.5c2bcf6f9000",
-      "story.narration_completion.2ae0c387964e",
-      "story.character_name.9085b05af739",
-      "story.title.cb3e1ca63175",
-      "story.setup.c8644624fcf0",
-      "story.instruction.c8644624fcf0",
-      "story.narration_instruction.c8644624fcf0",
-      "story.question.e6870b349d67",
-      "story.narration_answer.183b89dd8242",
-      "story.narration_completion.c35dec9c7b7d",
-      "story.character_name.1bf163f269ae",
-      "story.title.942cf89bdf5a",
-      "story.setup.cb93014282f2",
-      "story.instruction.cb93014282f2",
-      "story.narration_instruction.cb93014282f2",
-      "story.question.20915240d917",
-      "story.narration_answer.b5be5a84243c",
-      "story.narration_completion.f1cc197d2084"
+      "story.title.9ba72b2361a9",
+      "story.setup.bd6f58cc0e9d",
+      "story.instruction.bd6f58cc0e9d",
+      "story.narration_instruction.bd6f58cc0e9d",
+      "story.question.3be81e03baae",
+      "story.narration_answer.9f64bf358c02",
+      "story.narration_completion.b0777ee79dfd",
+      "story.title.ea70c57ed7b6",
+      "story.setup.bc7a56016d65",
+      "story.instruction.bc7a56016d65",
+      "story.narration_instruction.bc7a56016d65",
+      "story.question.cb7049d9c38f",
+      "story.narration_answer.b3b9ac7bf066",
+      "story.narration_completion.78cfe6daa835",
+      "story.title.caa382e19722",
+      "story.setup.27d4e1ee3f33",
+      "story.instruction.27d4e1ee3f33",
+      "story.narration_instruction.27d4e1ee3f33",
+      "story.question.5ec78bc1b50f",
+      "story.narration_answer.c1c3f35864a2",
+      "story.narration_completion.117302ff61e0",
+      "story.title.6dd601ce3af9",
+      "story.setup.75fd64be43e8",
+      "story.instruction.75fd64be43e8",
+      "story.narration_instruction.75fd64be43e8",
+      "story.question.971cebe63b36",
+      "story.narration_answer.846c9a906ff3",
+      "story.narration_completion.bf5684eb3f8e",
+      "story.character_name.15b2f1832650",
+      "story.title.2e7898be49d1",
+      "story.setup.b34ef66645ce",
+      "story.instruction.b34ef66645ce",
+      "story.narration_instruction.b34ef66645ce",
+      "story.question.4f6fd09b4b11",
+      "story.narration_answer.b58af105b24e",
+      "story.narration_completion.7d4377168865",
+      "story.title.e9a36f6061b5",
+      "story.setup.87dd72bf5ebd",
+      "story.instruction.87dd72bf5ebd",
+      "story.narration_instruction.87dd72bf5ebd",
+      "story.question.8a7ea6ce85c2",
+      "story.narration_answer.adfdf099aa59",
+      "story.narration_completion.32e884cb8679"
     ]
   },
   "historical_key_ids": [
@@ -6263,6 +6296,31 @@
       "source": "Umbrella"
     },
     {
+      "key": "story.character_name.1bf163f269ae",
+      "category": "story.character_name",
+      "source": "Letter"
+    },
+    {
+      "key": "story.character_name.2338ca8b87d2",
+      "category": "story.character_name",
+      "source": "Lookout"
+    },
+    {
+      "key": "story.character_name.9085b05af739",
+      "category": "story.character_name",
+      "source": "Feast Center"
+    },
+    {
+      "key": "story.character_name.dc46f4294cb3",
+      "category": "story.character_name",
+      "source": "Tilly"
+    },
+    {
+      "key": "story.character_name.fb7dd4caba6e",
+      "category": "story.character_name",
+      "source": "Wetu Door"
+    },
+    {
       "key": "story.instruction.0476",
       "category": "story.instruction",
       "source": "Help Denny follow the winding path and discover what is rustling in the leaves."
@@ -6293,9 +6351,49 @@
       "source": "Help Denny avoid the puddles and reach the umbrella before the rain gets heavier."
     },
     {
+      "key": "story.instruction.149525c214b3",
+      "category": "story.instruction",
+      "source": "The Wampanoag have lived in New England for a long, long time. Their round homes are called wetus. Help Denny go around the puddles and find the door."
+    },
+    {
+      "key": "story.instruction.5c3f1d2a1cd0",
+      "category": "story.instruction",
+      "source": "Long ago, the Pilgrims and the Wampanoag shared a harvest feast. Help Denny spiral through the big feast plate to the yummy center."
+    },
+    {
+      "key": "story.instruction.b36cf3b7b969",
+      "category": "story.instruction",
+      "source": "Long ago, the Mayflower carried families across the ocean. Tilly says every ship needs a lookout. Help Denny find the way up to the top of the sails."
+    },
+    {
+      "key": "story.instruction.c8644624fcf0",
+      "category": "story.instruction",
+      "source": "Sarah Josepha Hale wrote many letters asking for one Thanksgiving holiday for everyone. Help Denny carry her letter through the paper maze and go around the ink drops."
+    },
+    {
+      "key": "story.instruction.cacbfb11fbec",
+      "category": "story.instruction",
+      "source": "Denny meets Tilly the turkey in a golden autumn forest. 'Come to my Thanksgiving dinner!' she says. Help Denny find the way through the big autumn leaf."
+    },
+    {
+      "key": "story.instruction.cb93014282f2",
+      "category": "story.instruction",
+      "source": "Tilly's family dinner is ready! Follow the paths inside her tail feathers, find the yummy foods, and meet Tilly in the middle."
+    },
+    {
+      "key": "story.instruction.f87e6cc0fb45",
+      "category": "story.instruction",
+      "source": "The Wampanoag grew corn, beans and squash together: the Three Sisters. Help Denny find a way through the corn cob, with all three crops along the way."
+    },
+    {
       "key": "story.location.0481",
       "category": "story.location",
       "source": "autumn_night"
+    },
+    {
+      "key": "story.location.49a545f7c99a",
+      "category": "story.location",
+      "source": "harvest_forest"
     },
     {
       "key": "story.narration_answer.0479",
@@ -6328,6 +6426,41 @@
       "source": "Puddles form when rainwater gathers in low places faster than the ground can soak it up. Sunlight, wind, and warmer air later help the water evaporate."
     },
     {
+      "key": "story.narration_answer.183b89dd8242",
+      "category": "story.narration_answer",
+      "source": "No, she wrote for years! At last, President Lincoln agreed that the country should have one Thanksgiving day."
+    },
+    {
+      "key": "story.narration_answer.2fe170b69f5d",
+      "category": "story.narration_answer",
+      "source": "A wetu is a dome-shaped home, round like half a ball. Wampanoag communities still live in New England today."
+    },
+    {
+      "key": "story.narration_answer.5c2bcf6f9000",
+      "category": "story.narration_answer",
+      "source": "Three days! The Wampanoag brought deer, and the meal also included corn and wild birds."
+    },
+    {
+      "key": "story.narration_answer.833fbf587b28",
+      "category": "story.narration_answer",
+      "source": "Families and friends share a special meal and say thank you for the good things in their lives."
+    },
+    {
+      "key": "story.narration_answer.86f4c8e5222b",
+      "category": "story.narration_answer",
+      "source": "Beans climb up the corn, and big squash leaves shade the soil. Growing together helps the garden."
+    },
+    {
+      "key": "story.narration_answer.ae467fcc50d4",
+      "category": "story.narration_answer",
+      "source": "About two months! The passengers ate, slept and lived on the ship while it crossed the ocean."
+    },
+    {
+      "key": "story.narration_answer.b5be5a84243c",
+      "category": "story.narration_answer",
+      "source": "There is no one right answer! Tell Tilly about three people, places or things that make you happy."
+    },
+    {
       "key": "story.narration_completion.0480",
       "category": "story.narration_completion",
       "source": "It was only the wind tossing the crunchy leaves into the air. Denny laughed and jumped into the soft golden pile!"
@@ -6356,6 +6489,41 @@
       "key": "story.narration_completion.0521",
       "category": "story.narration_completion",
       "source": "Denny tiptoed around every puddle and reached the umbrella warm and dry!"
+    },
+    {
+      "key": "story.narration_completion.20c026f16d0f",
+      "category": "story.narration_completion",
+      "source": "Denny reached the lookout. He can see a long way!"
+    },
+    {
+      "key": "story.narration_completion.22073f623b51",
+      "category": "story.narration_completion",
+      "source": "Denny found the door!"
+    },
+    {
+      "key": "story.narration_completion.2ae0c387964e",
+      "category": "story.narration_completion",
+      "source": "Denny reached the middle. Time to share a meal!"
+    },
+    {
+      "key": "story.narration_completion.90c255422cd0",
+      "category": "story.narration_completion",
+      "source": "Denny found the way through the corn!"
+    },
+    {
+      "key": "story.narration_completion.c35dec9c7b7d",
+      "category": "story.narration_completion",
+      "source": "Denny delivered the letter!"
+    },
+    {
+      "key": "story.narration_completion.f1cc197d2084",
+      "category": "story.narration_completion",
+      "source": "Denny found Tilly. Happy Thanksgiving!"
+    },
+    {
+      "key": "story.narration_completion.f5e3d693ac33",
+      "category": "story.narration_completion",
+      "source": "You found Tilly! She has invited Denny to dinner."
     },
     {
       "key": "story.narration_instruction.0477",
@@ -6388,6 +6556,41 @@
       "source": "The autumn rain is starting. Help Denny avoid the puddles and reach the umbrella."
     },
     {
+      "key": "story.narration_instruction.149525c214b3",
+      "category": "story.narration_instruction",
+      "source": "The Wampanoag have lived in New England for a long, long time. Their round homes are called wetus. Help Denny go around the puddles and find the door."
+    },
+    {
+      "key": "story.narration_instruction.5c3f1d2a1cd0",
+      "category": "story.narration_instruction",
+      "source": "Long ago, the Pilgrims and the Wampanoag shared a harvest feast. Help Denny spiral through the big feast plate to the yummy center."
+    },
+    {
+      "key": "story.narration_instruction.b36cf3b7b969",
+      "category": "story.narration_instruction",
+      "source": "Long ago, the Mayflower carried families across the ocean. Tilly says every ship needs a lookout. Help Denny find the way up to the top of the sails."
+    },
+    {
+      "key": "story.narration_instruction.c8644624fcf0",
+      "category": "story.narration_instruction",
+      "source": "Sarah Josepha Hale wrote many letters asking for one Thanksgiving holiday for everyone. Help Denny carry her letter through the paper maze and go around the ink drops."
+    },
+    {
+      "key": "story.narration_instruction.cacbfb11fbec",
+      "category": "story.narration_instruction",
+      "source": "Denny meets Tilly the turkey in a golden autumn forest. 'Come to my Thanksgiving dinner!' she says. Help Denny find the way through the big autumn leaf."
+    },
+    {
+      "key": "story.narration_instruction.cb93014282f2",
+      "category": "story.narration_instruction",
+      "source": "Tilly's family dinner is ready! Follow the paths inside her tail feathers, find the yummy foods, and meet Tilly in the middle."
+    },
+    {
+      "key": "story.narration_instruction.f87e6cc0fb45",
+      "category": "story.narration_instruction",
+      "source": "The Wampanoag grew corn, beans and squash together: the Three Sisters. Help Denny find a way through the corn cob, with all three crops along the way."
+    },
+    {
       "key": "story.question.0478",
       "category": "story.question",
       "source": "What happens to fallen leaves after they land on the ground?"
@@ -6416,6 +6619,41 @@
       "key": "story.question.0519",
       "category": "story.question",
       "source": "Why do puddles form after it rains?"
+    },
+    {
+      "key": "story.question.20915240d917",
+      "category": "story.question",
+      "source": "What are three things you are thankful for?"
+    },
+    {
+      "key": "story.question.4662578b2cec",
+      "category": "story.question",
+      "source": "How long was the Mayflower's ocean trip?"
+    },
+    {
+      "key": "story.question.692d212ffc21",
+      "category": "story.question",
+      "source": "How long did that harvest feast last?"
+    },
+    {
+      "key": "story.question.6c44bfe8851e",
+      "category": "story.question",
+      "source": "How do the Three Sisters help each other?"
+    },
+    {
+      "key": "story.question.8fccc202b64c",
+      "category": "story.question",
+      "source": "What shape is a wetu?"
+    },
+    {
+      "key": "story.question.b7f5740c144c",
+      "category": "story.question",
+      "source": "What can we share at Thanksgiving?"
+    },
+    {
+      "key": "story.question.e6870b349d67",
+      "category": "story.question",
+      "source": "Did Sarah give up after one letter?"
     },
     {
       "key": "story.setup.0475",
@@ -6448,6 +6686,41 @@
       "source": "Plip, plop! A dark cloud drifts over the garden, and puddles begin to form. Denny spots an umbrella on the other side."
     },
     {
+      "key": "story.setup.149525c214b3",
+      "category": "story.setup",
+      "source": "The Wampanoag have lived in New England for a long, long time. Their round homes are called wetus. Help Denny go around the puddles and find the door."
+    },
+    {
+      "key": "story.setup.5c3f1d2a1cd0",
+      "category": "story.setup",
+      "source": "Long ago, the Pilgrims and the Wampanoag shared a harvest feast. Help Denny spiral through the big feast plate to the yummy center."
+    },
+    {
+      "key": "story.setup.b36cf3b7b969",
+      "category": "story.setup",
+      "source": "Long ago, the Mayflower carried families across the ocean. Tilly says every ship needs a lookout. Help Denny find the way up to the top of the sails."
+    },
+    {
+      "key": "story.setup.c8644624fcf0",
+      "category": "story.setup",
+      "source": "Sarah Josepha Hale wrote many letters asking for one Thanksgiving holiday for everyone. Help Denny carry her letter through the paper maze and go around the ink drops."
+    },
+    {
+      "key": "story.setup.cacbfb11fbec",
+      "category": "story.setup",
+      "source": "Denny meets Tilly the turkey in a golden autumn forest. 'Come to my Thanksgiving dinner!' she says. Help Denny find the way through the big autumn leaf."
+    },
+    {
+      "key": "story.setup.cb93014282f2",
+      "category": "story.setup",
+      "source": "Tilly's family dinner is ready! Follow the paths inside her tail feathers, find the yummy foods, and meet Tilly in the middle."
+    },
+    {
+      "key": "story.setup.f87e6cc0fb45",
+      "category": "story.setup",
+      "source": "The Wampanoag grew corn, beans and squash together: the Three Sisters. Help Denny find a way through the corn cob, with all three crops along the way."
+    },
+    {
       "key": "story.title.0474",
       "category": "story.title",
       "source": "Leaf Pile Maze"
@@ -6476,6 +6749,41 @@
       "key": "story.title.0515",
       "category": "story.title",
       "source": "Rainy Puddle Maze"
+    },
+    {
+      "key": "story.title.46d974307376",
+      "category": "story.title",
+      "source": "The Three Sisters"
+    },
+    {
+      "key": "story.title.6b6f01784828",
+      "category": "story.title",
+      "source": "The Mayflower Voyage"
+    },
+    {
+      "key": "story.title.775b416444a5",
+      "category": "story.title",
+      "source": "The Harvest Plate"
+    },
+    {
+      "key": "story.title.942cf89bdf5a",
+      "category": "story.title",
+      "source": "Tilly's Family Feast"
+    },
+    {
+      "key": "story.title.96b1ea37c26f",
+      "category": "story.title",
+      "source": "The Golden Leaf"
+    },
+    {
+      "key": "story.title.9e8841a9b6ab",
+      "category": "story.title",
+      "source": "A Wampanoag Home"
+    },
+    {
+      "key": "story.title.cb3e1ca63175",
+      "category": "story.title",
+      "source": "A Letter for Thanksgiving"
     },
     {
       "key": "ui.",
@@ -6531,6 +6839,11 @@
       "key": "ui.d",
       "category": "ui",
       "source": "D"
+    },
+    {
+      "key": "ui.denny.s.thanksgiving",
+      "category": "ui",
+      "source": "Denny's Thanksgiving"
     },
     {
       "key": "ui.download.preferences.applanguage.displayname.narration",

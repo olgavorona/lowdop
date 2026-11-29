@@ -1,0 +1,682 @@
+{
+  "de": {
+    "pack_title": "Dennys Weihnachten",
+    "location": "Weihnachtsdorf",
+    "character_names": {
+      "Denny": "Denny",
+      "Twinkle": "Twinkle",
+      "Maze Exit": "Ausgang",
+      "Front Door": "Haustür"
+    },
+    "stories": {
+      "74": {
+        "title": "Twinkles Weihnachtswunsch",
+        "task": "An Heiligabend besucht Denny seine beste Freundin Twinkle. Sie träumt davon, der Stern auf dem großen Weihnachtsbaum zu sein! Hilf Denny, durch den Weihnachtsstrumpf zu Twinkle zu finden.",
+        "question": "Warum hängen manche Menschen Weihnachtsstrümpfe auf?",
+        "answer": "Manche Familien hängen an Heiligabend Strümpfe auf und füllen sie mit kleinen Geschenken und Leckereien.",
+        "completion": "Denny hat Twinkle gefunden! Ihr Weihnachtsabenteuer kann beginnen."
+      },
+      "75": {
+        "title": "Glöckchen für den Baum",
+        "task": "Denny und Twinkle brauchen Schmuck für den Baum. Hilf ihnen, durch die glänzende Weihnachtskugel zu finden und unterwegs drei Glöckchen einzusammeln.",
+        "question": "Womit schmückten manche Menschen früher ihre Weihnachtsbäume?",
+        "answer": "Früher hängten manche Menschen echte Äpfel und Nüsse an ihre Weihnachtsbäume.",
+        "completion": "Drei Glöckchen! Der Baum wird wunderschön klingen."
+      },
+      "76": {
+        "title": "Twinkles kuscheliger Schal",
+        "task": "Schnee bedeckt den Boden, und Denny hat kalte Zehen. Twinkle teilt ihren langen gestreiften Schal mit ihm. Hilf Denny, den Weg durch Twinkles kuscheligen Schal zu finden.",
+        "question": "Wie viele Arme hat eine Schneeflocke meistens?",
+        "answer": "Schneeflocken haben meistens sechs Arme. Ihre winzigen Eiskristalle wachsen in einem sechseckigen Muster.",
+        "completion": "Denny hat das Ende des Schals erreicht. Schön warm und kuschelig!"
+      },
+      "77": {
+        "title": "Über den gefrorenen Teich",
+        "task": "Ein gefrorener Teich liegt vor ihnen! Hilf Denny und Twinkle, im Labyrinth um die rissigen Eisstellen herum auf die andere Seite zu gelangen.",
+        "question": "Warum schwimmt Eis auf Wasser?",
+        "answer": "Eis braucht mehr Platz als die gleiche Menge flüssiges Wasser. Deshalb ist es weniger dicht und schwimmt oben.",
+        "completion": "Denny und Twinkle haben die andere Seite erreicht!"
+      },
+      "78": {
+        "title": "Die Zuckerstangenstraße",
+        "task": "In der Zuckerstangenstraße duftet es süß nach Pfefferminze. Hilf Denny, den Weg durch die riesige Zuckerstange zu finden und fünf Pfefferminzbonbons für die Feier am Baum zu sammeln.",
+        "question": "Waren Zuckerstangen schon immer rot und weiß?",
+        "answer": "Nein! Frühe Zuckerstangen waren ganz weiß. Die roten Streifen kamen erst später dazu.",
+        "completion": "Fünf Pfefferminzbonbons, bereit zum Teilen!"
+      },
+      "79": {
+        "title": "Die Abkürzung durchs Lebkuchenhaus",
+        "task": "Lebkuchenhäuser stehen an der Straße. Hilf Denny, durch den Schornstein hinein und zur Haustür hinaus zu finden. Geh um den klebrigen rosa Zuckerguss herum!",
+        "question": "Was gibt Lebkuchen seinen würzigen Geschmack?",
+        "answer": "Ingwer gibt Lebkuchen seinen würzigen Geschmack. Der Teil, den wir verwenden, wächst unter der Erde.",
+        "completion": "Denny hat die Haustür gefunden, ohne klebrig zu werden!"
+      },
+      "80": {
+        "title": "Ein kleines Weihnachtsleuchten",
+        "task": "Es wird dunkel, und Twinkle fragt sich, ob sie wie ein Stern leuchten kann. Hilf Denny, den Weg durch die leuchtende Glühbirne zu finden und sechs kleine Lichter für sie zu sammeln.",
+        "question": "Können manche Bäume Tausende von Jahren alt werden?",
+        "answer": "Ja! Manche Kiefernarten können Tausende von Jahren alt werden, viel älter als ein Mensch.",
+        "completion": "Sechs kleine Lichter! Twinkle ist bereit zu leuchten."
+      },
+      "81": {
+        "title": "Twinkle auf der Baumspitze",
+        "task": "Der große Weihnachtsbaum wartet auf seinen Stern! Hilf Denny, durch die Zweige zu klettern und Twinkle ganz nach oben zu bringen.",
+        "question": "Was sind die echten Sterne am Nachthimmel?",
+        "answer": "Echte Sterne sind riesige Kugeln aus heißem, leuchtendem Gas, weit draußen im Weltall. Twinkle ist ein Seestern und leuchtet auf ihre ganz eigene Weise!",
+        "completion": "Twinkle hat die Spitze erreicht! Frohe Weihnachten, Denny und Twinkle!"
+      }
+    },
+    "ui": {
+      "28 letters": "28 Buchstaben",
+      "Arabic Letters": "Arabische Buchstaben",
+      "Free · 28 letters": "Kostenlos · 28 Buchstaben",
+      "Trace Arabic Letters": "Arabische Buchstaben nachspuren",
+      "Letter %@": "Buchstabe %@",
+      "Next labyrinth": "Nächstes Labyrinth",
+      "feast plate": "Festmahl-Teller",
+      "letter delivery": "Briefzustellung",
+      "ship lookout": "Schiffsausguck"
+    }
+  },
+  "es": {
+    "pack_title": "La Navidad de Denny",
+    "location": "Pueblo navideño",
+    "character_names": {
+      "Denny": "Denny",
+      "Twinkle": "Twinkle",
+      "Maze Exit": "Salida",
+      "Front Door": "Puerta principal"
+    },
+    "stories": {
+      "74": {
+        "title": "El deseo navideño de Twinkle",
+        "task": "En Nochebuena, Denny visita a su mejor amiga Twinkle. ¡Ella sueña con ser la estrella del gran árbol de Navidad! Ayuda a Denny a encontrar el camino por el calcetín hasta Twinkle.",
+        "question": "¿Por qué se cuelgan calcetines en Navidad?",
+        "answer": "Algunas familias cuelgan calcetines en Nochebuena y los llenan de regalitos y dulces.",
+        "completion": "¡Denny encontró a Twinkle! Su aventura navideña puede empezar."
+      },
+      "75": {
+        "title": "Cascabeles para el árbol",
+        "task": "Denny y Twinkle necesitan adornos para el árbol. Ayúdalos a recorrer la brillante bola navideña y recoger tres cascabeles por el camino.",
+        "question": "¿Con qué decoraban algunas personas los árboles de Navidad hace mucho tiempo?",
+        "answer": "Hace mucho tiempo, algunas personas colgaban manzanas de verdad y frutos secos en sus árboles de Navidad.",
+        "completion": "¡Tres cascabeles! El árbol sonará de maravilla."
+      },
+      "76": {
+        "title": "La bufanda calentita de Twinkle",
+        "task": "La nieve cubre el suelo y Denny tiene frío en los dedos de los pies. Twinkle comparte su larga bufanda de rayas. Ayuda a Denny a encontrar el camino por la bufanda calentita de Twinkle.",
+        "question": "¿Cuántos brazos suele tener un copo de nieve?",
+        "answer": "Los copos de nieve suelen tener seis brazos. Sus diminutos cristales de hielo crecen siguiendo un patrón de seis lados.",
+        "completion": "Denny llegó al final de la bufanda. ¡Qué calentito!"
+      },
+      "77": {
+        "title": "El estanque helado",
+        "task": "¡Hay un estanque helado delante! Ayuda a Denny y Twinkle a seguir el laberinto hasta el otro lado, evitando las zonas de hielo agrietado.",
+        "question": "¿Por qué flota el hielo en el agua?",
+        "answer": "El hielo ocupa más espacio que la misma cantidad de agua líquida. Por eso es menos denso y flota.",
+        "completion": "¡Denny y Twinkle llegaron al otro lado!"
+      },
+      "78": {
+        "title": "La calle del bastón de caramelo",
+        "task": "Un dulce olor a menta llena la calle del bastón de caramelo. Ayuda a Denny a recorrer el bastón gigante y recoger cinco caramelos de menta para compartir junto al árbol.",
+        "question": "¿Los bastones de caramelo siempre fueron rojos y blancos?",
+        "answer": "¡No! Los primeros bastones de caramelo eran blancos. Las rayas rojas llegaron después.",
+        "completion": "¡Cinco caramelos de menta, listos para compartir!"
+      },
+      "79": {
+        "title": "El atajo de la casa de jengibre",
+        "task": "Hay casas de jengibre a lo largo de la calle. Ayuda a Denny a entrar por la chimenea y encontrar la puerta principal. ¡Evita el pegajoso glaseado rosa!",
+        "question": "¿Qué le da su sabor especiado al pan de jengibre?",
+        "answer": "El jengibre le da su sabor especiado. La parte que usamos crece bajo tierra.",
+        "completion": "¡Denny encontró la puerta sin mancharse de glaseado!"
+      },
+      "80": {
+        "title": "Un pequeño brillo navideño",
+        "task": "Está oscureciendo y Twinkle se pregunta si podrá brillar como una estrella. Ayuda a Denny a recorrer la bombilla luminosa y recoger seis lucecitas para ella.",
+        "question": "¿Pueden algunos árboles vivir miles de años?",
+        "answer": "¡Sí! Algunos tipos de pino pueden vivir miles de años, mucho más que una persona.",
+        "completion": "¡Seis lucecitas! Twinkle está lista para brillar."
+      },
+      "81": {
+        "title": "Twinkle en la copa del árbol",
+        "task": "¡El gran árbol de Navidad está listo para su estrella! Ayuda a Denny a subir por las ramas y llevar a Twinkle hasta lo más alto.",
+        "question": "¿Qué son las estrellas de verdad del cielo nocturno?",
+        "answer": "Las estrellas de verdad son enormes bolas de gas caliente y brillante, muy lejos en el espacio. ¡Twinkle es una estrella de mar y brilla a su manera!",
+        "completion": "¡Twinkle llegó a la copa! ¡Feliz Navidad, Denny y Twinkle!"
+      }
+    },
+    "ui": {
+      "28 letters": "28 letras",
+      "Arabic Letters": "Letras árabes",
+      "Free · 28 letters": "Gratis · 28 letras",
+      "Trace Arabic Letters": "Traza letras árabes",
+      "Letter %@": "Letra %@",
+      "Next labyrinth": "Siguiente laberinto",
+      "feast plate": "plato del banquete",
+      "letter delivery": "entrega de cartas",
+      "ship lookout": "mirador del barco"
+    }
+  },
+  "ja": {
+    "pack_title": "デニーのクリスマス",
+    "location": "クリスマスの村",
+    "character_names": {
+      "Denny": "デニー",
+      "Twinkle": "トゥインクル",
+      "Maze Exit": "ゴール",
+      "Front Door": "玄関"
+    },
+    "stories": {
+      "74": {
+        "title": "トゥインクルのクリスマスの願い",
+        "task": "クリスマスイブ、デニーは大親友のトゥインクルに会いに行きます。トゥインクルの夢は、大きなクリスマスツリーのてっぺんのお星さまになること！くつしたの迷路を通って、トゥインクルのところへ行こう。",
+        "question": "クリスマスに、どうしてくつしたを飾るのかな？",
+        "answer": "クリスマスイブにくつしたを飾って、小さなプレゼントやお菓子を入れる家族もいるんだよ。",
+        "completion": "デニーがトゥインクルを見つけたよ！クリスマスの冒険の始まりです。"
+      },
+      "75": {
+        "title": "ツリーに飾る鈴",
+        "task": "デニーとトゥインクルは、ツリーの飾りを探しています。ぴかぴかのオーナメントの迷路を通って、鈴を３つ集めよう。",
+        "question": "昔は、クリスマスツリーに何を飾ったのかな？",
+        "answer": "昔は、本物のりんごや木の実をクリスマスツリーに飾る人もいたんだよ。",
+        "completion": "鈴が３つ集まったよ！ツリーからすてきな音が聞こえそうだね。"
+      },
+      "76": {
+        "title": "トゥインクルのあったかマフラー",
+        "task": "地面は雪で真っ白。デニーの足の指は冷たくなってしまいました。トゥインクルが長いしましまのマフラーを貸してくれます。あったかいマフラーの迷路を通っていこう。",
+        "question": "雪の結晶には、ふつう何本の枝があるのかな？",
+        "answer": "雪の結晶には、ふつう６本の枝があるんだよ。小さな氷の結晶が、六角形の形に育つからなんだ。",
+        "completion": "マフラーの端に着いたよ。ぽかぽか、あったかいね！"
+      },
+      "77": {
+        "title": "凍った池を渡ろう",
+        "task": "目の前に、凍った池があります！ひびの入った氷をよけながら、デニーとトゥインクルが迷路の向こう側へ行くのを手伝おう。",
+        "question": "氷は、どうして水に浮くのかな？",
+        "answer": "氷は、同じ量の水よりも場所を広く使うんだ。その分、同じ大きさなら水より軽くなるので、浮くんだよ。",
+        "completion": "デニーとトゥインクルが向こう側に着いたよ！"
+      },
+      "78": {
+        "title": "キャンディケインの道",
+        "task": "キャンディケインの道には、ミントの甘い香りが広がっています。大きな杖の形のキャンディの迷路を通って、みんなで分けるミントキャンディを５つ集めよう。",
+        "question": "キャンディケインは、昔から赤と白だったのかな？",
+        "answer": "いいえ！初めのころのキャンディケインは真っ白だったんだ。赤いしましまは、あとから付けられたんだよ。",
+        "completion": "ミントキャンディが５つ集まったよ！みんなで分けよう。"
+      },
+      "79": {
+        "title": "ジンジャーブレッドの近道",
+        "task": "道にはジンジャーブレッドのおうちが並んでいます。デニーが煙突から入って玄関を見つけるのを手伝おう。ねばねばのピンクの砂糖がけをよけてね！",
+        "question": "ジンジャーブレッドの、ぴりっとした味のもとは何かな？",
+        "answer": "しょうがが、ぴりっとした味を付けているんだよ。食べる部分は、土の中で育つんだ。",
+        "completion": "デニーがべたべたにならずに玄関を見つけたよ！"
+      },
+      "80": {
+        "title": "小さなクリスマスの光",
+        "task": "暗くなってきました。トゥインクルは、お星さまのように輝けるかなと考えています。光る電球の迷路を通って、小さな明かりを６つ集めよう。",
+        "question": "何千年も生きる木はあるのかな？",
+        "answer": "あるんだよ！松の仲間には、何千年も生きるものがあるんだ。人間よりも、ずっと長生きだね。",
+        "completion": "明かりが６つ集まったよ！トゥインクルが輝く準備はできたね。"
+      },
+      "81": {
+        "title": "ツリーのてっぺんのトゥインクル",
+        "task": "大きなクリスマスツリーが、お星さまを待っています！枝の迷路を登って、トゥインクルをてっぺんまで連れていこう。",
+        "question": "夜空の本物のお星さまは、どんなものかな？",
+        "answer": "本物のお星さまは、熱く光るガスでできた、とても大きな球なんだ。宇宙の遠くにあるんだよ。トゥインクルはヒトデ。自分らしく、すてきに輝いているね！",
+        "completion": "トゥインクルがてっぺんに着いたよ！デニーとトゥインクル、メリークリスマス！"
+      }
+    },
+    "ui": {
+      "28 letters": "28文字",
+      "Arabic Letters": "アラビア文字",
+      "Free · 28 letters": "無料 · 28文字",
+      "Trace Arabic Letters": "アラビア文字をなぞろう",
+      "Letter %@": "文字 %@",
+      "Next labyrinth": "次の迷路",
+      "feast plate": "ごちそうのお皿",
+      "letter delivery": "手紙の配達",
+      "ship lookout": "船の見張り台"
+    }
+  },
+  "zh-Hans": {
+    "pack_title": "丹尼的圣诞节",
+    "location": "圣诞村",
+    "character_names": {
+      "Denny": "丹尼",
+      "Twinkle": "闪闪",
+      "Maze Exit": "迷宫出口",
+      "Front Door": "大门"
+    },
+    "stories": {
+      "74": {
+        "title": "闪闪的圣诞愿望",
+        "task": "平安夜，丹尼去看望最好的朋友闪闪。她梦想成为大圣诞树顶端的那颗星星！帮助丹尼穿过圣诞袜迷宫，找到闪闪。",
+        "question": "为什么有人会在圣诞节挂袜子呢？",
+        "answer": "有些家庭会在平安夜挂起袜子，在里面放上小礼物和好吃的东西。",
+        "completion": "丹尼找到闪闪啦！他们的圣诞冒险就要开始了。"
+      },
+      "75": {
+        "title": "给圣诞树的铃铛",
+        "task": "丹尼和闪闪需要装饰圣诞树。帮助他们穿过亮晶晶的圣诞彩球，沿途收集三个小铃铛。",
+        "question": "很久以前，人们会用什么装饰圣诞树呢？",
+        "answer": "很久以前，有些人会把真正的苹果和坚果挂在圣诞树上。",
+        "completion": "三个铃铛！圣诞树一定会发出好听的声音。"
+      },
+      "76": {
+        "title": "闪闪的暖和围巾",
+        "task": "地上盖满了雪，丹尼的脚趾冷冰冰的。闪闪把长长的条纹围巾分给他。帮助丹尼沿着闪闪暖和的围巾找到路。",
+        "question": "一片雪花通常有几个分枝呢？",
+        "answer": "雪花通常有六个分枝。因为小小的冰晶会按照六角形的样子生长。",
+        "completion": "丹尼走到了围巾的另一端。真暖和呀！"
+      },
+      "77": {
+        "title": "穿过冰冻池塘",
+        "task": "前面有一个结冰的池塘！帮助丹尼和闪闪沿着迷宫绕开有裂缝的冰，走到对岸。",
+        "question": "为什么冰会浮在水面上呢？",
+        "answer": "冰比同样多的液态水占的空间更大，所以密度更小，就能浮在水面上。",
+        "completion": "丹尼和闪闪到达对岸啦！"
+      },
+      "78": {
+        "title": "拐杖糖小路",
+        "task": "拐杖糖小路上飘着甜甜的薄荷香。帮助丹尼穿过大大的拐杖糖，收集五颗薄荷糖，到圣诞树下和大家分享。",
+        "question": "拐杖糖一直都是红白相间的吗？",
+        "answer": "不是哦！早期的拐杖糖是纯白色的，后来才加上了红色条纹。",
+        "completion": "五颗薄荷糖，都准备好和大家分享啦！"
+      },
+      "79": {
+        "title": "姜饼屋的近路",
+        "task": "街边排着一座座姜饼屋。帮助丹尼从烟囱进去，找到大门。要绕开黏黏的粉红糖霜哦！",
+        "question": "是什么让姜饼有特别的辛香味呢？",
+        "answer": "是姜给姜饼带来了辛香味。我们食用的部分长在土里。",
+        "completion": "丹尼找到大门了，也没有粘上糖霜！"
+      },
+      "80": {
+        "title": "小小的圣诞光芒",
+        "task": "天渐渐黑了，闪闪想知道自己能不能像星星一样发光。帮助丹尼穿过发亮的灯泡，收集六盏小彩灯送给她。",
+        "question": "有些树能活几千年吗？",
+        "answer": "能呀！有些种类的松树可以活几千年，比人的寿命长得多。",
+        "completion": "六盏小彩灯！闪闪准备好发光啦。"
+      },
+      "81": {
+        "title": "树顶上的闪闪",
+        "task": "大圣诞树正在等它的星星！帮助丹尼穿过树枝迷宫，把闪闪带到最高的树顶。",
+        "question": "夜空中真正的星星是什么呢？",
+        "answer": "真正的星星是由炽热发光的气体组成的巨大球体，离我们非常遥远。闪闪是一只海星，也会用自己特别的方式闪耀！",
+        "completion": "闪闪到达树顶啦！丹尼和闪闪，圣诞快乐！"
+      }
+    },
+    "ui": {
+      "28 letters": "28个字母",
+      "Arabic Letters": "阿拉伯字母",
+      "Free · 28 letters": "免费 · 28个字母",
+      "Trace Arabic Letters": "描摹阿拉伯字母",
+      "Letter %@": "字母 %@",
+      "Next labyrinth": "下一个迷宫",
+      "feast plate": "盛宴餐盘",
+      "letter delivery": "送信",
+      "ship lookout": "船上瞭望台"
+    }
+  },
+  "ko": {
+    "pack_title": "Denny의 크리스마스",
+    "location": "크리스마스 마을",
+    "character_names": {
+      "Denny": "Denny",
+      "Twinkle": "Twinkle",
+      "Maze Exit": "미로 출구",
+      "Front Door": "현관문"
+    },
+    "stories": {
+      "74": {
+        "title": "Twinkle의 크리스마스 소원",
+        "task": "크리스마스이브에 Denny가 가장 친한 친구 Twinkle을 찾아가요. Twinkle은 커다란 크리스마스트리의 별이 되고 싶대요! Denny가 양말 속 길을 따라 Twinkle을 찾도록 도와주세요.",
+        "question": "크리스마스에는 왜 양말을 걸어 둘까요?",
+        "answer": "어떤 가족들은 크리스마스이브에 양말을 걸어 두고 작은 선물과 간식으로 채워요.",
+        "completion": "Denny가 Twinkle을 찾았어요! 이제 크리스마스 모험을 시작할 수 있어요."
+      },
+      "75": {
+        "title": "트리를 위한 방울",
+        "task": "Denny와 Twinkle에게는 트리를 꾸밀 장식이 필요해요. 반짝이는 장식 공 속에서 길을 찾고, 가는 길에 방울 세 개를 모을 수 있도록 도와주세요.",
+        "question": "옛날에는 무엇으로 크리스마스트리를 꾸몄을까요?",
+        "answer": "옛날에는 크리스마스트리에 진짜 사과와 견과류를 매다는 사람들도 있었어요.",
+        "completion": "방울 세 개예요! 트리에서 예쁜 소리가 나겠어요."
+      },
+      "76": {
+        "title": "Twinkle의 포근한 목도리",
+        "task": "땅이 눈으로 덮여 있고 Denny의 발가락이 시려요. Twinkle이 긴 줄무늬 목도리를 나누어 둘러 줘요. Denny가 Twinkle의 포근한 목도리를 따라 길을 찾도록 도와주세요.",
+        "question": "눈송이에는 보통 가지가 몇 개 있을까요?",
+        "answer": "눈송이에는 보통 가지가 여섯 개 있어요. 작은 얼음 결정이 육각형 모양으로 자라기 때문이에요.",
+        "completion": "Denny가 목도리 끝에 도착했어요. 따뜻하고 포근해요!"
+      },
+      "77": {
+        "title": "얼어붙은 연못 건너기",
+        "task": "앞에 얼어붙은 연못이 있어요! Denny와 Twinkle이 미로에서 갈라진 얼음을 피해 반대편으로 가도록 도와주세요.",
+        "question": "얼음은 왜 물에 뜰까요?",
+        "answer": "얼음은 같은 양의 액체 상태 물보다 더 많은 공간을 차지해요. 그래서 밀도가 더 낮아 물에 떠요.",
+        "completion": "Denny와 Twinkle이 반대편에 도착했어요!"
+      },
+      "78": {
+        "title": "사탕 지팡이 길",
+        "task": "사탕 지팡이 길에 달콤한 박하 향이 가득해요. Denny가 커다란 사탕 지팡이를 따라가며 트리에서 나누어 먹을 박하사탕 다섯 개를 모으도록 도와주세요.",
+        "question": "사탕 지팡이는 언제나 빨간색과 흰색이었을까요?",
+        "answer": "아니에요! 처음에는 줄무늬 없이 온통 흰색이었어요. 빨간 줄무늬는 나중에 생겼어요.",
+        "completion": "나누어 먹을 박하사탕 다섯 개가 준비됐어요!"
+      },
+      "79": {
+        "title": "생강 과자 집 지름길",
+        "task": "길가에 생강 과자 집들이 늘어서 있어요. Denny가 굴뚝으로 들어가 현관문을 찾도록 도와주세요. 끈적끈적한 분홍색 아이싱은 피해 가세요!",
+        "question": "생강 과자에 알싸한 맛을 내는 것은 무엇일까요?",
+        "answer": "생강이 생강 과자에 알싸한 맛을 내요. 우리가 사용하는 부분은 땅속에서 자라요.",
+        "completion": "Denny가 끈적해지지 않고 현관문을 찾았어요!"
+      },
+      "80": {
+        "title": "작은 크리스마스 불빛",
+        "task": "날이 어두워지고 Twinkle은 자신도 별처럼 빛날 수 있을지 궁금해해요. Denny가 빛나는 전구를 따라가며 Twinkle을 위한 작은 불빛 여섯 개를 모으도록 도와주세요.",
+        "question": "어떤 나무는 수천 년 동안 살 수 있을까요?",
+        "answer": "네! 어떤 종류의 소나무는 사람보다 훨씬 더 오래, 수천 년 동안 살 수 있어요.",
+        "completion": "작은 불빛 여섯 개예요! Twinkle이 빛날 준비가 됐어요."
+      },
+      "81": {
+        "title": "트리 꼭대기의 Twinkle",
+        "task": "커다란 크리스마스트리가 별을 맞이할 준비를 마쳤어요! Denny가 나뭇가지 사이로 올라가 Twinkle을 맨 꼭대기에 데려다주도록 도와주세요.",
+        "question": "밤하늘의 진짜 별은 무엇일까요?",
+        "answer": "진짜 별은 아주 먼 우주에 있는 뜨겁고 빛나는 거대한 기체 덩어리예요. Twinkle은 불가사리이고, 자신만의 특별한 방식으로 빛나요!",
+        "completion": "Twinkle이 꼭대기에 도착했어요! Denny와 Twinkle, 메리 크리스마스!"
+      }
+    },
+    "ui": {
+      "28 letters": "글자 28개",
+      "Arabic Letters": "아랍 문자",
+      "Free · 28 letters": "무료 · 글자 28개",
+      "Trace Arabic Letters": "아랍 문자 따라 쓰기"
+    }
+  },
+  "ar": {
+    "pack_title": "عيد الميلاد مع Denny",
+    "location": "قرية عيد الميلاد",
+    "character_names": {
+      "Denny": "Denny",
+      "Twinkle": "Twinkle",
+      "Maze Exit": "مخرج المتاهة",
+      "Front Door": "الباب الأمامي"
+    },
+    "stories": {
+      "74": {
+        "title": "أمنية Twinkle لعيد الميلاد",
+        "task": "في ليلة عيد الميلاد، يزور Denny صديقته المفضلة Twinkle. تحلم بأن تكون النجمة فوق شجرة عيد الميلاد الكبيرة! ساعد Denny على إيجاد الطريق عبر الجورب للوصول إلى Twinkle.",
+        "question": "لماذا يعلّق الناس جوارب عيد الميلاد؟",
+        "answer": "تعلّق بعض العائلات الجوارب في ليلة عيد الميلاد وتملؤها بالهدايا الصغيرة والحلوى.",
+        "completion": "وجد Denny صديقته Twinkle! يمكن أن تبدأ مغامرتهما في عيد الميلاد."
+      },
+      "75": {
+        "title": "أجراس للشجرة",
+        "task": "يحتاج Denny وTwinkle إلى زينة للشجرة. ساعدهما على إيجاد الطريق عبر كرة الزينة اللامعة وجمع ثلاثة أجراس صغيرة في الطريق.",
+        "question": "بماذا كان الناس يزيّنون أشجار عيد الميلاد قديماً؟",
+        "answer": "قديماً، كان بعض الناس يعلّقون تفاحاً حقيقياً ومكسرات على أشجار عيد الميلاد.",
+        "completion": "ثلاثة أجراس صغيرة! سيكون صوت الشجرة جميلاً."
+      },
+      "76": {
+        "title": "وشاح Twinkle الدافئ",
+        "task": "يغطي الثلج الأرض، ويشعر Denny بالبرد في أصابع قدميه. تشاركه Twinkle وشاحها الطويل المخطط. ساعد Denny على إيجاد الطريق على طول وشاح Twinkle الدافئ.",
+        "question": "كم ذراعاً تكون لندفة الثلج عادةً؟",
+        "answer": "تكون لندفات الثلج عادةً ست أذرع. تنمو بلوراتها الجليدية الصغيرة في شكل سداسي.",
+        "completion": "وصل Denny إلى نهاية الوشاح. يا له من دفء مريح!"
+      },
+      "77": {
+        "title": "عبور البركة المتجمدة",
+        "task": "أمامهما بركة متجمدة! ساعد Denny وTwinkle على اتباع المتاهة والالتفاف حول الجليد المتشقق للوصول إلى الجانب الآخر.",
+        "question": "لماذا يطفو الجليد على الماء؟",
+        "answer": "يشغل الجليد حيزاً أكبر من الكمية نفسها من الماء السائل. لذلك تكون كثافته أقل، فيطفو.",
+        "completion": "وصل Denny وTwinkle إلى الجانب الآخر!"
+      },
+      "78": {
+        "title": "طريق عصا الحلوى",
+        "task": "تملأ رائحة النعناع الحلوة طريق عصا الحلوى. ساعد Denny على اتباع عصا الحلوى العملاقة وجمع خمس حبات من حلوى النعناع لمشاركتها عند الشجرة.",
+        "question": "هل كانت عصي الحلوى دائماً حمراء وبيضاء؟",
+        "answer": "لا! كانت عصي الحلوى الأولى بيضاء تماماً. أضيفت الخطوط الحمراء لاحقاً.",
+        "completion": "خمس حبات من حلوى النعناع، جاهزة للمشاركة!"
+      },
+      "79": {
+        "title": "الطريق المختصر عبر بيت الزنجبيل",
+        "task": "تصطف بيوت خبز الزنجبيل على طول الشارع. ساعد Denny على الدخول عبر المدخنة وإيجاد الباب الأمامي. التفّ حول كريمة السكر الوردية اللزجة!",
+        "question": "ما الذي يعطي خبز الزنجبيل مذاقه الحار؟",
+        "answer": "يمنح الزنجبيل خبز الزنجبيل مذاقه الحار. وينمو الجزء الذي نستخدمه تحت الأرض.",
+        "completion": "وجد Denny الباب الأمامي من دون أن تلتصق به كريمة السكر!"
+      },
+      "80": {
+        "title": "بريق صغير لعيد الميلاد",
+        "task": "يحلّ الظلام، وتتساءل Twinkle إن كان بإمكانها أن تضيء مثل نجمة. ساعد Denny على اتباع المصباح المتوهج وجمع ستة أضواء صغيرة لها.",
+        "question": "هل يمكن لبعض الأشجار أن تعيش آلاف السنين؟",
+        "answer": "نعم! يمكن لبعض أنواع الصنوبر أن تعيش آلاف السنين، أطول بكثير من عمر الإنسان.",
+        "completion": "ستة أضواء صغيرة! Twinkle مستعدة للتألق."
+      },
+      "81": {
+        "title": "Twinkle على قمة الشجرة",
+        "task": "شجرة عيد الميلاد الكبيرة جاهزة لنجمتها! ساعد Denny على التسلق بين الأغصان وإيصال Twinkle إلى أعلى القمة.",
+        "question": "ما النجوم الحقيقية في سماء الليل؟",
+        "answer": "النجوم الحقيقية كرات هائلة من الغاز الساخن المتوهج، بعيدة جداً في الفضاء. أما Twinkle فهي نجمة بحر، وتتألق بطريقتها الخاصة!",
+        "completion": "وصلت Twinkle إلى القمة! عيد ميلاد مجيد يا Denny وTwinkle!"
+      }
+    }
+  },
+  "sv": {
+    "pack_title": "Dennys jul",
+    "location": "Julbyn",
+    "character_names": {
+      "Denny": "Denny",
+      "Twinkle": "Twinkle",
+      "Maze Exit": "Labyrintens utgång",
+      "Front Door": "Ytterdörren"
+    },
+    "stories": {
+      "74": {
+        "title": "Twinkles julönskan",
+        "task": "På julafton besöker Denny sin bästa vän Twinkle. Hon drömmer om att vara stjärnan i den stora julgranen! Hjälp Denny att hitta vägen genom julstrumpan till Twinkle.",
+        "question": "Varför hänger man upp julstrumpor?",
+        "answer": "En del familjer hänger upp strumpor på julafton och fyller dem med små presenter och godsaker.",
+        "completion": "Denny hittade Twinkle! Deras juläventyr kan börja."
+      },
+      "75": {
+        "title": "Bjällror till granen",
+        "task": "Denny och Twinkle behöver pynt till granen. Hjälp dem att hitta vägen genom den blanka julkulan och samla tre bjällror på vägen.",
+        "question": "Vad använde man för att pynta julgranar förr i tiden?",
+        "answer": "Förr hängde en del människor riktiga äpplen och nötter i sina julgranar.",
+        "completion": "Tre bjällror! Granen kommer att klinga så fint."
+      },
+      "76": {
+        "title": "Twinkles mysiga halsduk",
+        "task": "Snön täcker marken och Denny fryser om tårna. Twinkle delar med sig av sin långa randiga halsduk. Hjälp Denny att hitta vägen längs Twinkles mysiga halsduk.",
+        "question": "Hur många armar har en snöflinga oftast?",
+        "answer": "Snöflingor har oftast sex armar. Deras små iskristaller växer i ett sexkantigt mönster.",
+        "completion": "Denny kom till slutet av halsduken. Varmt och mysigt!"
+      },
+      "77": {
+        "title": "Över den frusna dammen",
+        "task": "Framför dem ligger en frusen damm! Hjälp Denny och Twinkle att följa labyrinten runt den spruckna isen till andra sidan.",
+        "question": "Varför flyter is på vatten?",
+        "answer": "Is tar mer plats än samma mängd flytande vatten. Därför har den lägre densitet och flyter.",
+        "completion": "Denny och Twinkle kom över till andra sidan!"
+      },
+      "78": {
+        "title": "Polkagrisgränden",
+        "task": "En söt doft av pepparmynta fyller Polkagrisgränden. Hjälp Denny att följa den jättestora polkagriskäppen och samla fem pepparmyntskarameller att dela vid granen.",
+        "question": "Har polkagriskäppar alltid varit röda och vita?",
+        "answer": "Nej! De första polkagriskäpparna var helt vita. De röda ränderna kom senare.",
+        "completion": "Fem pepparmyntskarameller, redo att delas!"
+      },
+      "79": {
+        "title": "Genvägen genom pepparkakshuset",
+        "task": "Pepparkakshus kantar gatan. Hjälp Denny att klättra in genom skorstenen och hitta ytterdörren. Gå runt den klibbiga rosa glasyren!",
+        "question": "Vad ger pepparkakor deras kryddiga smak?",
+        "answer": "Ingefära ger pepparkakor deras kryddiga smak. Den del vi använder växer under jorden.",
+        "completion": "Denny hittade ytterdörren utan att bli kladdig!"
+      },
+      "80": {
+        "title": "Lite julglitter",
+        "task": "Det börjar bli mörkt och Twinkle undrar om hon kan lysa som en stjärna. Hjälp Denny att följa den lysande glödlampan och samla sex små ljus åt henne.",
+        "question": "Kan vissa träd leva i tusentals år?",
+        "answer": "Ja! Vissa sorters tallar kan leva i tusentals år, mycket längre än en människa.",
+        "completion": "Sex små ljus! Twinkle är redo att lysa."
+      },
+      "81": {
+        "title": "Twinkle i grantoppen",
+        "task": "Den stora julgranen är redo för sin stjärna! Hjälp Denny att klättra genom grenarna och ta Twinkle ända upp till toppen.",
+        "question": "Vad är de riktiga stjärnorna på natthimlen?",
+        "answer": "Riktiga stjärnor är enorma klot av het, lysande gas, långt ute i rymden. Twinkle är en sjöstjärna och lyser på sitt eget speciella sätt!",
+        "completion": "Twinkle kom upp till toppen! God jul, Denny och Twinkle!"
+      }
+    },
+    "ui": {
+      "28 letters": "28 bokstäver",
+      "Arabic Letters": "Arabiska bokstäver",
+      "Free · 28 letters": "Gratis · 28 bokstäver",
+      "Trace Arabic Letters": "Spåra arabiska bokstäver"
+    }
+  },
+  "fi": {
+    "pack_title": "Dennyn joulu",
+    "location": "Joulukylä",
+    "character_names": {
+      "Denny": "Denny",
+      "Twinkle": "Twinkle",
+      "Maze Exit": "Sokkelon uloskäynti",
+      "Front Door": "Etuovi"
+    },
+    "stories": {
+      "74": {
+        "title": "Twinklen joulutoive",
+        "task": "Jouluaattona Denny vierailee parhaan ystävänsä Twinklen luona. Twinkle haaveilee olevansa suuren joulukuusen tähti! Auta Dennyä löytämään tie joulusukan läpi Twinklen luo.",
+        "question": "Miksi joulusukkia ripustetaan?",
+        "answer": "Jotkut perheet ripustavat jouluaattona sukkia ja täyttävät ne pienillä lahjoilla ja herkuilla.",
+        "completion": "Denny löysi Twinklen! Heidän jouluseikkailunsa voi alkaa."
+      },
+      "75": {
+        "title": "Kulkusia kuuseen",
+        "task": "Denny ja Twinkle tarvitsevat koristeita kuuseen. Auta heitä löytämään tie kiiltävän joulupallon läpi ja keräämään kolme kulkusta matkan varrelta.",
+        "question": "Millä joulukuusia koristeltiin kauan sitten?",
+        "answer": "Kauan sitten jotkut ripustivat joulukuusiinsa oikeita omenoita ja pähkinöitä.",
+        "completion": "Kolme kulkusta! Kuusi tulee kilisemään kauniisti."
+      },
+      "76": {
+        "title": "Twinklen lämmin huivi",
+        "task": "Lumi peittää maan, ja Dennyn varpaita palelee. Twinkle jakaa pitkän raidallisen huivinsa Dennyn kanssa. Auta Dennyä löytämään tie Twinklen pehmeää huivia pitkin.",
+        "question": "Kuinka monta sakaraa lumihiutaleessa yleensä on?",
+        "answer": "Lumihiutaleissa on yleensä kuusi sakaraa. Niiden pienet jääkiteet kasvavat kuusikulmaiseksi kuvioksi.",
+        "completion": "Denny pääsi huivin päähän. Lämmintä ja mukavaa!"
+      },
+      "77": {
+        "title": "Jäätyneen lammen yli",
+        "task": "Edessä on jäätynyt lampi! Auta Dennyä ja Twinkleä kulkemaan sokkelossa haljenneen jään ohi toiselle puolelle.",
+        "question": "Miksi jää kelluu vedessä?",
+        "answer": "Jää vie enemmän tilaa kuin sama määrä nestemäistä vettä. Siksi sen tiheys on pienempi ja se kelluu.",
+        "completion": "Denny ja Twinkle pääsivät toiselle puolelle!"
+      },
+      "78": {
+        "title": "Karkkikeppikuja",
+        "task": "Karkkikeppikujalla tuoksuu makea piparminttu. Auta Dennyä kulkemaan valtavaa karkkikeppiä pitkin ja keräämään viisi piparminttukarkkia jaettavaksi kuusen luona.",
+        "question": "Ovatko karkkikepit aina olleet punavalkoisia?",
+        "answer": "Eivät! Ensimmäiset karkkikepit olivat kokonaan valkoisia. Punaiset raidat tulivat myöhemmin.",
+        "completion": "Viisi piparminttukarkkia valmiina jaettavaksi!"
+      },
+      "79": {
+        "title": "Oikopolku piparkakkutalon läpi",
+        "task": "Kadun varrella on piparkakkutaloja. Auta Dennyä kiipeämään sisään savupiipusta ja löytämään etuovi. Kierrä tahmea vaaleanpunainen kuorrute!",
+        "question": "Mikä antaa piparkakulle sen mausteisen maun?",
+        "answer": "Inkivääri antaa piparkakulle sen mausteisen maun. Käyttämämme osa kasvaa maan alla.",
+        "completion": "Denny löysi etuoven tahmaantumatta!"
+      },
+      "80": {
+        "title": "Pieni joulun loiste",
+        "task": "Alkaa hämärtää, ja Twinkle miettii, voiko hän loistaa kuin tähti. Auta Dennyä kulkemaan hehkuvaa lamppua pitkin ja keräämään hänelle kuusi pientä valoa.",
+        "question": "Voivatko jotkin puut elää tuhansia vuosia?",
+        "answer": "Kyllä! Jotkin mäntylajit voivat elää tuhansia vuosia, paljon ihmistä pidempään.",
+        "completion": "Kuusi pientä valoa! Twinkle on valmis loistamaan."
+      },
+      "81": {
+        "title": "Twinkle kuusen latvassa",
+        "task": "Suuri joulukuusi on valmis tähteään varten! Auta Dennyä kiipeämään oksien läpi ja viemään Twinkle aivan latvaan asti.",
+        "question": "Mitä yötaivaan oikeat tähdet ovat?",
+        "answer": "Oikeat tähdet ovat valtavia kuuman, hehkuvan kaasun palloja kaukana avaruudessa. Twinkle on meritähti, ja hän loistaa omalla erityisellä tavallaan!",
+        "completion": "Twinkle pääsi latvaan! Hyvää joulua, Denny ja Twinkle!"
+      }
+    },
+    "ui": {
+      "28 letters": "28 kirjainta",
+      "Arabic Letters": "Arabialaiset kirjaimet",
+      "Free · 28 letters": "Ilmainen · 28 kirjainta",
+      "Trace Arabic Letters": "Jäljennä arabialaisia kirjaimia"
+    }
+  },
+  "nl": {
+    "pack_title": "Kerstmis met Denny",
+    "location": "Kerstdorp",
+    "character_names": {
+      "Denny": "Denny",
+      "Twinkle": "Twinkle",
+      "Maze Exit": "Uitgang van het doolhof",
+      "Front Door": "Voordeur"
+    },
+    "stories": {
+      "74": {
+        "title": "Twinkles kerstwens",
+        "task": "Op kerstavond bezoekt Denny zijn beste vriendin Twinkle. Ze droomt ervan om de ster in de grote kerstboom te zijn! Help Denny de weg door de kerstsok naar Twinkle te vinden.",
+        "question": "Waarom hangen mensen kerstsokken op?",
+        "answer": "Sommige gezinnen hangen op kerstavond sokken op en vullen ze met kleine cadeautjes en lekkernijen.",
+        "completion": "Denny heeft Twinkle gevonden! Hun kerstavontuur kan beginnen."
+      },
+      "75": {
+        "title": "Belletjes voor de boom",
+        "task": "Denny en Twinkle hebben versieringen voor de boom nodig. Help ze de weg door de glanzende kerstbal te vinden en onderweg drie belletjes te verzamelen.",
+        "question": "Waarmee versierden mensen vroeger kerstbomen?",
+        "answer": "Vroeger hingen sommige mensen echte appels en noten in hun kerstbomen.",
+        "completion": "Drie belletjes! De boom zal prachtig klinken."
+      },
+      "76": {
+        "title": "Twinkles warme sjaal",
+        "task": "De grond is bedekt met sneeuw en Denny heeft koude tenen. Twinkle deelt haar lange gestreepte sjaal met hem. Help Denny de weg langs Twinkles warme sjaal te vinden.",
+        "question": "Hoeveel armen heeft een sneeuwvlok meestal?",
+        "answer": "Sneeuwvlokken hebben meestal zes armen. Hun kleine ijskristallen groeien in een zeshoekig patroon.",
+        "completion": "Denny heeft het einde van de sjaal bereikt. Lekker warm en knus!"
+      },
+      "77": {
+        "title": "Over de bevroren vijver",
+        "task": "Voor hen ligt een bevroren vijver! Help Denny en Twinkle door het doolhof om het gebarsten ijs heen naar de overkant te gaan.",
+        "question": "Waarom drijft ijs op water?",
+        "answer": "IJs neemt meer ruimte in dan dezelfde hoeveelheid vloeibaar water. Daardoor heeft het een lagere dichtheid en blijft het drijven.",
+        "completion": "Denny en Twinkle hebben de overkant bereikt!"
+      },
+      "78": {
+        "title": "Zuurstokkenlaan",
+        "task": "Een zoete pepermuntgeur vult de Zuurstokkenlaan. Help Denny de reusachtige zuurstok te volgen en vijf pepermuntjes te verzamelen om bij de boom te delen.",
+        "question": "Waren zuurstokken altijd rood en wit?",
+        "answer": "Nee! De eerste zuurstokken waren helemaal wit. De rode strepen kwamen later.",
+        "completion": "Vijf pepermuntjes, klaar om te delen!"
+      },
+      "79": {
+        "title": "De kortere weg door het peperkoekhuis",
+        "task": "Langs de straat staan peperkoekhuizen. Help Denny door de schoorsteen naar binnen te klimmen en de voordeur te vinden. Ga om het kleverige roze glazuur heen!",
+        "question": "Wat geeft peperkoek zijn pittige smaak?",
+        "answer": "Gember geeft peperkoek zijn pittige smaak. Het deel dat we gebruiken groeit onder de grond.",
+        "completion": "Denny heeft de voordeur gevonden zonder kleverig te worden!"
+      },
+      "80": {
+        "title": "Een beetje kerstlicht",
+        "task": "Het wordt donker en Twinkle vraagt zich af of ze kan stralen als een ster. Help Denny de lichtgevende lamp te volgen en zes kleine lichtjes voor haar te verzamelen.",
+        "question": "Kunnen sommige bomen duizenden jaren oud worden?",
+        "answer": "Ja! Sommige soorten dennen kunnen duizenden jaren leven, veel langer dan een mens.",
+        "completion": "Zes kleine lichtjes! Twinkle is klaar om te stralen."
+      },
+      "81": {
+        "title": "Twinkle in de boomtop",
+        "task": "De grote kerstboom is klaar voor zijn ster! Help Denny door de takken omhoog te klimmen en Twinkle helemaal naar de top te brengen.",
+        "question": "Wat zijn de echte sterren aan de nachtelijke hemel?",
+        "answer": "Echte sterren zijn enorme bollen heet, gloeiend gas, heel ver weg in de ruimte. Twinkle is een zeester en straalt op haar eigen bijzondere manier!",
+        "completion": "Twinkle heeft de top bereikt! Vrolijk kerstfeest, Denny en Twinkle!"
+      }
+    },
+    "ui": {
+      "28 letters": "28 letters",
+      "Arabic Letters": "Arabische letters",
+      "Free · 28 letters": "Gratis · 28 letters",
+      "Trace Arabic Letters": "Trek Arabische letters over"
+    }
+  }
+}

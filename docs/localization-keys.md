@@ -5,14 +5,17 @@ The current translation inventory is stored in
 Translation handoffs use this saved inventory rather than rebuilding a list
 from old translation sheets or scanning the app on every export.
 
-The registry currently contains 745 active keys for the app's interface,
-accessibility labels, tracing labels, and 67 stories, with references to all
-203 narration tracks. Thanksgiving is included. Christmas remains on its
-separate release branch and is excluded from the current inventory.
+The Christmas-release registry contains 754 active keys for the app's interface,
+accessibility labels, tracing labels, and 68 stories, with references to all
+206 narration tracks. Christmas is included; Fall and Thanksgiving are archived.
+Text and local recording coverage pass for all ten supported languages. The 120
+Christmas recordings for Korean, Arabic, Swedish, Finnish, and Dutch were
+generated with explicit authorization. All nine localized packs have been rebuilt
+and validated locally; their revised contents still need publication.
 
 Each active entry stores its stable `key`, `category`, English `source`,
 `context`, and `audio_filename`. Coverage information includes placeholder
-tokens and story numbers. The Thanksgiving key group supplies the optional
+tokens and story numbers. The current seasonal key group supplies the optional
 seasonal reference sheet. Retired key identities remain in the registry to
 prevent accidental reuse and to preserve IDs if content returns later.
 
@@ -23,7 +26,7 @@ python3 content-generator/export_language_handoff.py
 ```
 
 This reads the saved registry directly and creates the Korean and Arabic
-translation sheets, Thanksgiving reference sheet, guide, coverage report, and
+translation sheets, Christmas reference sheet, guide, coverage report, and
 ZIP under `content-generator/localized-audio/translation-files-ko-ar`.
 It does not scan Swift files, story JSON, or historical CSVs. Existing sheets
 with completed translations are protected from overwriting; use `--output-dir`
@@ -56,18 +59,26 @@ python3 content-generator/import_language_handoff.py --input-dir /path/to/comple
 ```
 
 The directory must contain `translations-ko.csv`, `translations-ar.csv`,
-`thanksgiving-ko.csv`, and `thanksgiving-ar.csv`. Each full sheet must contain
-every active registry key. The Thanksgiving sheets must match their entries in
+`christmas-ko.csv`, and `christmas-ar.csv`. Each full sheet must contain
+every active registry key. The seasonal sheets must match their entries in
 the full sheets. Import rejects missing, duplicate, or unknown keys, changed
 English sources or narration filenames, empty translations, altered format
 placeholders, and translated gameplay rule identifiers.
 
 The importer updates the string catalog, UI fallback dictionary, story
-localizations, and the 203 narration scripts for each new language. It preserves
+localizations, and the 206 narration scripts for each new language. It preserves
 existing languages. Original CSVs are archived unchanged under
 `content/localization/translations/source`; normalized full sheets and an import
 report with input checksums are saved in the parent directory. Running the
 importer without `--input-dir` reuses those saved originals.
+
+The original Thanksgiving sheets describe the previous registry. Current
+Christmas snapshots for the five newer languages are saved separately under
+`content/localization/translations/christmas-2026`. Validate them with:
+
+```sh
+python3 content-generator/import_language_handoff.py --locales ko ar sv fi nl --input-dir content/localization/translations/christmas-2026 --validate-only
+```
 
 The supplied sheets retained 37 internal location identifiers in each language.
 Their display translations are saved in
@@ -80,7 +91,7 @@ Arabic text uses right-to-left layout. Maze coordinates, drawing surfaces,
 tracing glyphs, and game navigation keep their original orientation.
 
 Bookshelf rows recreate their scroll state when the layout direction changes.
-This keeps Ocean and Thanksgiving visible immediately after selecting Arabic
+This keeps Ocean and Christmas visible immediately after selecting Arabic
 in onboarding or Account settings. The regression tests also compare each
 initial view with the shelf after restarting the app.
 
@@ -91,9 +102,9 @@ The app supports Swedish (`sv`, Svenska), Finnish (`fi`, Suomi), and Dutch
 resolve to the corresponding supported language. Their speech locale IDs are
 `sv-SE`, `fi-FI`, and `nl-NL`.
 
-All 745 active entries per language were translated directly by Codex from the
+The original 745 active entries per language were translated directly by Codex from the
 English registry, including the interface, accessibility labels, 67 stories,
-Thanksgiving, and 203 narration scripts. No external translation service was
+Thanksgiving, and 203 narration scripts at that time. No external translation service was
 used. Character names, tracing glyphs, format placeholders, and gameplay rule
 identifiers retain their existing identities. Native language names remain in
 their own languages in the language picker.
@@ -103,8 +114,8 @@ Completed full sheets and matching Thanksgiving sheets are archived under
 parent directory. Validate or reimport these languages with:
 
 ```sh
-python3 content-generator/import_language_handoff.py --locales sv fi nl --validate-only
-python3 content-generator/import_language_handoff.py --locales sv fi nl
+python3 content-generator/import_language_handoff.py --locales sv fi nl --input-dir content/localization/translations/christmas-2026 --validate-only
+python3 content-generator/import_language_handoff.py --locales sv fi nl --input-dir content/localization/translations/christmas-2026
 ```
 
 Fresh handoffs can be exported without overwriting completed translations:
@@ -160,9 +171,9 @@ python3 content-generator/generate_localized_audio.py ar --env-file content-gene
 
 Keep credentials in the ignored local `.env` file. Existing recordings are
 skipped unless `--overwrite` is provided. Use `--dry-run` to inspect the selected
-scripts without contacting the service. Each new pack requires 203 tracks,
+scripts without contacting the service. Each current pack requires 206 tracks,
 including the two onboarding recordings, and uses the existing narration voice
-and model settings. Thanksgiving completion recordings include the question,
+and model settings. Seasonal completion recordings include the question,
 matching the existing seasonal narration format.
 
 The prepared asset pack IDs are `audio-ko` and `audio-ar`. Generate, validate,

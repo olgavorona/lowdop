@@ -415,6 +415,8 @@ final class TracingUITests: XCTestCase {
             let bookshelfTitle = app.staticTexts["bookshelf.title"]
             XCTAssertTrue(bookshelfTitle.waitForExistence(timeout: 10))
             XCTAssertEqual(bookshelfTitle.label, title)
+            XCTAssertTrue(app.buttons["bookshelf.pack.christmas_adventures"].exists)
+            XCTAssertFalse(app.buttons["bookshelf.pack.thanksgiving_adventures"].exists)
             XCTAssertTrue(app.buttons["bookshelf.pack.number_tracing"].exists)
             XCTAssertTrue(app.buttons["bookshelf.pack.letter_tracing"].exists)
             XCTAssertFalse(app.buttons["bookshelf.pack.hiragana_tracing"].exists)
@@ -489,6 +491,7 @@ final class TracingUITests: XCTestCase {
     private var shelfLanguageTestArguments: [String] {
         // Do not override appLanguage: these checks exercise real language changes.
         ["-uiTestDisableAnalytics", "-uiTestOnboardingVariant", "B", "-AppleLanguages", "(de-DE)", "-appLanguageWasSelectedByUser", "YES",
+         "-hasRequestedReviewAfterFirstAccountOpen", "YES",
          "-ttsEnabled", "NO", "-ttsDefaultSet", "YES"]
     }
 
@@ -552,8 +555,8 @@ final class TracingUITests: XCTestCase {
         XCTAssertTrue(app.buttons["bookshelf.account"].isHittable)
         let bounds = app.windows.firstMatch.frame.insetBy(dx: -1, dy: -1)
         let initialOceanVisible = bounds.contains(ocean.frame) && ocean.isHittable
-        let thanksgiving = app.buttons["bookshelf.pack.thanksgiving_adventures"]
-        let initialThanksgivingVisible = bounds.contains(thanksgiving.frame) && thanksgiving.isHittable
+        let christmas = app.buttons["bookshelf.pack.christmas_adventures"]
+        let initialChristmasVisible = bounds.contains(christmas.frame) && christmas.isHittable
         attachScreenshot(app, name: "Arabic shelf immediately after \(source)")
         app.terminate()
         app.launchArguments = shelfLanguageTestArguments + ["-hasCompletedOnboarding", "YES"]
@@ -562,7 +565,7 @@ final class TracingUITests: XCTestCase {
         attachScreenshot(app, name: "Arabic shelf after restart from \(source)")
         XCTAssertTrue(bounds.contains(ocean.frame) && ocean.isHittable, "Ocean must be fully visible after restart")
         XCTAssertTrue(initialOceanVisible, "Ocean must be fully visible immediately after \(source)")
-        XCTAssertTrue(initialThanksgivingVisible, "Thanksgiving must be fully visible immediately after \(source)")
+        XCTAssertTrue(initialChristmasVisible, "Christmas must be fully visible immediately after \(source)")
         app.terminate()
     }
 

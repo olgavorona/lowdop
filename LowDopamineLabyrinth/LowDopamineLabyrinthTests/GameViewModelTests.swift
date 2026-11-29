@@ -594,3 +594,99 @@ final class LabyrinthViewModelItemTests: XCTestCase {
         XCTAssertEqual(vm.itemHUDText, "🐚 1/2")
     }
 }
+
+
+final class ChristmasPackTests: IsolatedPreferencesTestCase {
+    func testSeasonalLevelsUseTheExistingDrawingAndCompletionRules() {
+        let levels = LabyrinthLoader.shared.loadForDifficulty(.easy, packId: "christmas_adventures")
+        XCTAssertEqual(levels.count, 8)
+        for level in levels {
+            let vm = LabyrinthViewModel(labyrinth: level)
+            vm.canvasSize = CGSize(width: level.pathData.canvasWidth, height: level.pathData.canvasHeight)
+            vm.setupValidator(tolerance: 20)
+
+            // As in the existing app, drawing can begin anywhere and reaching
+            // the goal completes a maze without route or collection gates.
+            vm.handleDragPoint(CGPoint(x: 1, y: 1))
+            XCTAssertTrue(vm.hasStartedDrawing, level.id)
+            XCTAssertEqual(vm.currentStroke.count, 1, level.id)
+            vm.handleDragPoint(vm.endPoint)
+            XCTAssertTrue(vm.isCompleted, level.id)
+            if vm.isCollectType { XCTAssertFalse(vm.allItemsCollected, level.id) }
+            XCTAssertFalse(vm.showItemHint, level.id)
+        }
+    }
+
+    func testChristmasResourcesLoadInSourceOrderAtEveryDifficulty() throws {
+        let loader = LabyrinthLoader.shared
+        loader.setLanguage(.english)
+        let pack = try XCTUnwrap(loader.packInfo(packId: "christmas_adventures"))
+        XCTAssertEqual(pack.stories, Array(74...81))
+        XCTAssertEqual(pack.freeStories, 3)
+        XCTAssertTrue(pack.usesFixedDifficulty)
+        for difficulty in [DifficultyLevel.easy, .medium, .hard] {
+            let levels = loader.loadForDifficulty(difficulty, packId: pack.id)
+            XCTAssertEqual(levels.map(\.storyNumber), Array(74...81))
+            let originalCollections = [75: 3, 78: 5, 80: 6]
+            XCTAssertEqual(levels.filter { $0.itemRule == "collect" }.map(\.storyNumber), [75, 78, 80])
+            for level in levels {
+                XCTAssertNotNil(level.pathData.artwork)
+                XCTAssertFalse(level.pathData.segments.isEmpty)
+                XCTAssertEqual(level.pathData.items?.count ?? 0, originalCollections[level.storyNumber] ?? 0)
+                if [74, 76, 81].contains(level.storyNumber) {
+                    XCTAssertNil(level.itemRule)
+                    XCTAssertNil(level.pathData.items)
+                    XCTAssertNil(level.pathData.avoidItems)
+                }
+                for filename in [level.audioInstruction, level.audioCompletion, level.audioAnswer] {
+                    let filename = try XCTUnwrap(filename)
+                    XCTAssertNotNil(Bundle.main.url(forResource: (filename as NSString).deletingPathExtension,
+                                                    withExtension: "mp3", subdirectory: "audio"), filename)
+                }
+            }
+        }
+    }
+
+    func testChristmasPreservesFreeAllowanceAndReturnsAfterEighthLevel() {
+        let subscription = SubscriptionManager()
+        subscription.isPremium = false
+        let vm = GameViewModel(preferences: UserPreferences(defaults: defaults),
+                               subscriptionManager: subscription,
+                               progressTracker: ProgressTracker(defaults: defaults))
+        vm.loadLabyrinths(packId: "christmas_adventures")
+        XCTAssertEqual(vm.labyrinths.count, 8)
+        for number in 74...81 {
+            XCTAssertEqual(vm.isStoryLocked(number), number >= 77)
+        }
+        for index in 0..<8 {
+            vm.currentIndex = index
+            vm.completeCurrentLabyrinth()
+            XCTAssertEqual(vm.shouldReturnToBookshelfAfterCompletion, index == 7)
+        }
+    }
+
+    func testChristmasHasLocalizedCopyInEverySupportedLanguage() {
+        let loader = LabyrinthLoader.shared
+        loader.setLanguage(.english)
+        let english = loader.loadForDifficulty(.easy, packId: "christmas_adventures")
+        defer { loader.setLanguage(.english) }
+        for language in AppLanguage.allCases where language != .english {
+            loader.setLanguage(language)
+            let localized = loader.loadForDifficulty(.easy, packId: "christmas_adventures")
+            XCTAssertEqual(localized.count, 8)
+            for (source, translation) in zip(english, localized) {
+                XCTAssertNotEqual(translation.title, source.title)
+                XCTAssertNotEqual(translation.instruction, source.instruction)
+                XCTAssertEqual(translation.storySetup, translation.instruction)
+                XCTAssertEqual(translation.ttsInstruction, translation.instruction)
+                XCTAssertNotEqual(translation.educationalQuestion, source.educationalQuestion)
+                XCTAssertNotEqual(translation.funFact, source.funFact)
+                XCTAssertNotEqual(translation.completionMessage, source.completionMessage)
+                XCTAssertNotEqual(translation.location, source.location)
+                XCTAssertEqual(translation.pathData.solutionPath, source.pathData.solutionPath)
+                XCTAssertEqual(translation.itemRule, source.itemRule)
+            }
+        }
+        XCTAssertEqual(AppDeepLink.packID(for: URL(string: "dennysmazes://christmas")!), "christmas_adventures")
+    }
+}

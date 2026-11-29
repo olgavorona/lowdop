@@ -158,7 +158,7 @@ final class AdditionalLanguageLocalizationTests: IsolatedPreferencesTestCase {
             loader.setLanguage(language)
             let levels = loader.loadAll()
             XCTAssertEqual(Set(levels.map(\.id)), Set(english.keys))
-            XCTAssertEqual(Set(levels.map(\.storyNumber)).count, 67)
+            XCTAssertEqual(Set(levels.map(\.storyNumber)).count, 68)
             for level in levels {
                 let original = try XCTUnwrap(english[level.id])
                 XCTAssertNotEqual(level.title, original.title, level.id)
@@ -179,13 +179,13 @@ final class AdditionalLanguageLocalizationTests: IsolatedPreferencesTestCase {
         }
     }
 
-    func testCurrentUIAndThanksgivingTitlesAreBundled() throws {
+    func testCurrentUIAndChristmasTitlesAreBundled() throws {
         let url = try XCTUnwrap(Bundle.main.url(forResource: "ui-localizations", withExtension: "json"))
         let data = try Data(contentsOf: url)
         let copy = try JSONDecoder().decode([String: [String: String]].self, from: data)
         for locale in ["ko", "ar", "sv", "fi", "nl"] {
             let localized = try XCTUnwrap(copy[locale])
-            for source in ["Your Adventures", "Trace Letters", "Trace Numbers", "Denny's Thanksgiving", "Choose your language"] {
+            for source in ["Your Adventures", "Trace Letters", "Trace Numbers", "Denny's Christmas", "Choose your language"] {
                 let value = try XCTUnwrap(localized[source])
                 XCTAssertNotEqual(value, source)
                 XCTAssertFalse(value.isEmpty)

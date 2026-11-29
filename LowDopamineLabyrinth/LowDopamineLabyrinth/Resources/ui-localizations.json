@@ -237,7 +237,6 @@
     "Easy": "Einfach",
     "Medium": "Mittel",
     "Hard": "Schwer",
-    "Denny's Thanksgiving": "Dennys Thanksgiving",
     "Trace Numbers": "Zahlen nachspuren",
     "Trace Hiragana": "Hiragana nachspuren",
     "Numbers": "Zahlen",
@@ -251,7 +250,17 @@
     "100+ mazes": "100+ Labyrinthe",
     "Seasonal content every month": "Jeden Monat saisonale Inhalte",
     "100+ levels work offline": "100+ Level funktionieren offline",
-    "Forever access": "Dauerhafter Zugriff"
+    "Forever access": "Dauerhafter Zugriff",
+    "Denny's Christmas": "Dennys Weihnachten",
+    "28 letters": "28 Buchstaben",
+    "Arabic Letters": "Arabische Buchstaben",
+    "Free · 28 letters": "Kostenlos · 28 Buchstaben",
+    "Trace Arabic Letters": "Arabische Buchstaben nachspuren",
+    "Letter %@": "Buchstabe %@",
+    "Next labyrinth": "Nächstes Labyrinth",
+    "feast plate": "Festmahl-Teller",
+    "letter delivery": "Briefzustellung",
+    "ship lookout": "Schiffsausguck"
   },
   "es": {
     "English": "Inglés",
@@ -491,7 +500,6 @@
     "Easy": "Fácil",
     "Medium": "Medio",
     "Hard": "Difícil",
-    "Denny's Thanksgiving": "Acción de Gracias con Denny",
     "Trace Numbers": "Repasar números",
     "Trace Hiragana": "Repasar hiragana",
     "Numbers": "Números",
@@ -505,7 +513,17 @@
     "100+ mazes": "Más de 100 laberintos",
     "Seasonal content every month": "Contenido de temporada cada mes",
     "100+ levels work offline": "Más de 100 niveles funcionan sin conexión",
-    "Forever access": "Acceso para siempre"
+    "Forever access": "Acceso para siempre",
+    "Denny's Christmas": "La Navidad de Denny",
+    "28 letters": "28 letras",
+    "Arabic Letters": "Letras árabes",
+    "Free · 28 letters": "Gratis · 28 letras",
+    "Trace Arabic Letters": "Traza letras árabes",
+    "Letter %@": "Letra %@",
+    "Next labyrinth": "Siguiente laberinto",
+    "feast plate": "plato del banquete",
+    "letter delivery": "entrega de cartas",
+    "ship lookout": "mirador del barco"
   },
   "ja": {
     "English": "英語",
@@ -746,7 +764,6 @@
     "Easy": "簡単",
     "Medium": "ふつう",
     "Hard": "難しい",
-    "Denny's Thanksgiving": "デニーの感謝祭",
     "Trace Numbers": "数字のなぞり書き",
     "Trace Hiragana": "ひらがなのなぞり書き",
     "Numbers": "数字",
@@ -760,7 +777,17 @@
     "100+ mazes": "100以上の迷路",
     "Seasonal content every month": "季節のコンテンツが毎月登場",
     "100+ levels work offline": "100以上のレベルをオフラインで遊べます",
-    "Forever access": "ずっと使える"
+    "Forever access": "ずっと使える",
+    "Denny's Christmas": "デニーのクリスマス",
+    "28 letters": "28文字",
+    "Arabic Letters": "アラビア文字",
+    "Free · 28 letters": "無料 · 28文字",
+    "Trace Arabic Letters": "アラビア文字をなぞろう",
+    "Letter %@": "文字 %@",
+    "Next labyrinth": "次の迷路",
+    "feast plate": "ごちそうのお皿",
+    "letter delivery": "手紙の配達",
+    "ship lookout": "船の見張り台"
   },
   "zh-Hans": {
     "English": "英语",
@@ -1001,7 +1028,6 @@
     "Easy": "简单",
     "Medium": "中等",
     "Hard": "困难",
-    "Denny's Thanksgiving": "丹尼的感恩节",
     "Trace Numbers": "数字描摹",
     "Trace Hiragana": "平假名描摹",
     "Numbers": "数字",
@@ -1015,7 +1041,17 @@
     "100+ mazes": "100多个迷宫",
     "Seasonal content every month": "每月都有季节主题内容",
     "100+ levels work offline": "100多个关卡可离线游玩",
-    "Forever access": "永久使用"
+    "Forever access": "永久使用",
+    "Denny's Christmas": "丹尼的圣诞节",
+    "28 letters": "28个字母",
+    "Arabic Letters": "阿拉伯字母",
+    "Free · 28 letters": "免费 · 28个字母",
+    "Trace Arabic Letters": "描摹阿拉伯字母",
+    "Letter %@": "字母 %@",
+    "Next labyrinth": "下一个迷宫",
+    "feast plate": "盛宴餐盘",
+    "letter delivery": "送信",
+    "ship lookout": "船上瞭望台"
   },
   "ko": {
     "%lld / %lld": "%lld / %lld",
@@ -1060,7 +1096,6 @@
     "Denny is ready to show how tracing works.": "데니가 선 따라 그리기를 알려 줄 거예요.",
     "Denny the crab at the start": "출발점에 있는 아기 게 데니",
     "Denny welcomes you to choose a language": "데니가 반갑게 맞으며 언어를 골라 달라고 해요",
-    "Denny's Thanksgiving": "데니의 추수감사절",
     "Description of Service": "서비스 설명",
     "Deutsch": "Deutsch",
     "Develop pre-writing skills": "글쓰기 준비 능력을 길러요",
@@ -1232,7 +1267,12 @@
     "100+ mazes": "100개 이상의 미로",
     "Seasonal content every month": "매달 새로운 시즌 콘텐츠",
     "100+ levels work offline": "100개 이상의 레벨을 오프라인으로 즐겨요",
-    "Forever access": "평생 이용"
+    "Forever access": "평생 이용",
+    "Denny's Christmas": "Denny의 크리스마스",
+    "28 letters": "글자 28개",
+    "Arabic Letters": "아랍 문자",
+    "Free · 28 letters": "무료 · 글자 28개",
+    "Trace Arabic Letters": "아랍 문자 따라 쓰기"
   },
   "ar": {
     "%lld / %lld": "%lld / %lld",
@@ -1277,7 +1317,6 @@
     "Denny is ready to show how tracing works.": "ديني مستعد ليُريك كيف تتتبّع المسار.",
     "Denny the crab at the start": "ديني السلطعون عند البداية",
     "Denny welcomes you to choose a language": "ديني يرحّب بك ويدعوك لاختيار لغة",
-    "Denny's Thanksgiving": "عيد الشكر مع ديني",
     "Description of Service": "وصف الخدمة",
     "Deutsch": "Deutsch",
     "Develop pre-writing skills": "تنمية مهارات ما قبل الكتابة",
@@ -1453,7 +1492,8 @@
     "Arabic Letters": "الحروف العربية",
     "Trace Arabic Letters": "تتبّع الحروف العربية",
     "28 letters": "٢٨ حرفًا",
-    "Free · 28 letters": "مجانًا · ٢٨ حرفًا"
+    "Free · 28 letters": "مجانًا · ٢٨ حرفًا",
+    "Denny's Christmas": "عيد الميلاد مع Denny"
   },
   "sv": {
     "%lld / %lld": "%lld / %lld",
@@ -1498,7 +1538,6 @@
     "Denny is ready to show how tracing works.": "Denny är redo att visa hur du följer en bana.",
     "Denny the crab at the start": "Krabban Denny vid starten",
     "Denny welcomes you to choose a language": "Denny välkomnar dig att välja ett språk",
-    "Denny's Thanksgiving": "Dennys Thanksgiving",
     "Description of Service": "Beskrivning av tjänsten",
     "Deutsch": "Deutsch",
     "Develop pre-writing skills": "Utveckla färdigheter inför skrivandet",
@@ -1673,7 +1712,12 @@
     "100+ mazes": "Över 100 labyrinter",
     "Seasonal content every month": "Säsongsinnehåll varje månad",
     "100+ levels work offline": "Över 100 nivåer fungerar offline",
-    "Forever access": "Tillgång för alltid"
+    "Forever access": "Tillgång för alltid",
+    "Denny's Christmas": "Dennys jul",
+    "28 letters": "28 bokstäver",
+    "Arabic Letters": "Arabiska bokstäver",
+    "Free · 28 letters": "Gratis · 28 bokstäver",
+    "Trace Arabic Letters": "Spåra arabiska bokstäver"
   },
   "fi": {
     "%lld / %lld": "%lld / %lld",
@@ -1718,7 +1762,6 @@
     "Denny is ready to show how tracing works.": "Denny on valmis näyttämään, miten reittiä piirretään.",
     "Denny the crab at the start": "Denny-rapu lähtöpaikalla",
     "Denny welcomes you to choose a language": "Denny toivottaa sinut tervetulleeksi valitsemaan kielen",
-    "Denny's Thanksgiving": "Dennyn kiitospäivä",
     "Description of Service": "Palvelun kuvaus",
     "Deutsch": "Deutsch",
     "Develop pre-writing skills": "Kehitä kirjoittamisen esivalmiuksia",
@@ -1893,7 +1936,12 @@
     "100+ mazes": "Yli 100 sokkeloa",
     "Seasonal content every month": "Kausisisältöä joka kuukausi",
     "100+ levels work offline": "Yli 100 tasoa toimii ilman verkkoyhteyttä",
-    "Forever access": "Pysyvä käyttöoikeus"
+    "Forever access": "Pysyvä käyttöoikeus",
+    "Denny's Christmas": "Dennyn joulu",
+    "28 letters": "28 kirjainta",
+    "Arabic Letters": "Arabialaiset kirjaimet",
+    "Free · 28 letters": "Ilmainen · 28 kirjainta",
+    "Trace Arabic Letters": "Jäljennä arabialaisia kirjaimia"
   },
   "nl": {
     "%lld / %lld": "%lld / %lld",
@@ -1938,7 +1986,6 @@
     "Denny is ready to show how tracing works.": "Denny laat je zien hoe je een pad overtrekt.",
     "Denny the crab at the start": "Krab Denny bij de start",
     "Denny welcomes you to choose a language": "Denny verwelkomt je om een taal te kiezen",
-    "Denny's Thanksgiving": "Denny viert Thanksgiving",
     "Description of Service": "Beschrijving van de dienst",
     "Deutsch": "Deutsch",
     "Develop pre-writing skills": "Ontwikkel voorbereidende schrijfvaardigheden",
@@ -2113,6 +2160,11 @@
     "100+ mazes": "Meer dan 100 doolhoven",
     "Seasonal content every month": "Elke maand seizoenscontent",
     "100+ levels work offline": "Meer dan 100 levels werken offline",
-    "Forever access": "Voor altijd toegang"
+    "Forever access": "Voor altijd toegang",
+    "Denny's Christmas": "Kerstmis met Denny",
+    "28 letters": "28 letters",
+    "Arabic Letters": "Arabische letters",
+    "Free · 28 letters": "Gratis · 28 letters",
+    "Trace Arabic Letters": "Trek Arabische letters over"
   }
 }

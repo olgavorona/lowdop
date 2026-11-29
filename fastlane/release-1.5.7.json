@@ -1,0 +1,62 @@
+{
+  "version": "1.5.7",
+  "build_number": "11",
+  "localizations": {
+    "en-US": {
+      "whatsNew": "Celebrate Christmas with Denny and Twinkle!\n\n- Explore 8 Christmas mazes, from a cozy stocking to the top of the Christmas tree.\n- Enjoy Christmas stories and narration in all 10 supported languages.\n- Play the first 3 Christmas mazes for free.\n\nThe Christmas collection replaces Thanksgiving. Your saved progress is preserved.",
+      "promotionalText": "Denny's Christmas adventure is here! Explore 8 festive mazes with Twinkle, with stories and narration in 10 languages. The first 3 mazes are free."
+    },
+    "en-AU": {
+      "whatsNew": "Celebrate Christmas with Denny and Twinkle!\n\n- Explore 8 Christmas mazes, from a cozy stocking to the top of the Christmas tree.\n- Enjoy Christmas stories and narration in all 10 supported languages.\n- Play the first 3 Christmas mazes for free.\n\nThe Christmas collection replaces Thanksgiving. Your saved progress is preserved.",
+      "promotionalText": "Denny's Christmas adventure is here! Explore 8 festive mazes with Twinkle, with stories and narration in 10 languages. The first 3 mazes are free."
+    },
+    "en-GB": {
+      "whatsNew": "Celebrate Christmas with Denny and Twinkle!\n\n- Explore 8 Christmas mazes, from a cozy stocking to the top of the Christmas tree.\n- Enjoy Christmas stories and narration in all 10 supported languages.\n- Play the first 3 Christmas mazes for free.\n\nThe Christmas collection replaces Thanksgiving. Your saved progress is preserved.",
+      "promotionalText": "Denny's Christmas adventure is here! Explore 8 festive mazes with Twinkle, with stories and narration in 10 languages. The first 3 mazes are free."
+    },
+    "de-DE": {
+      "whatsNew": "Feiere Weihnachten mit Denny und Twinkle!\n\n- Entdecke 8 Weihnachtslabyrinthe, vom gemütlichen Weihnachtsstrumpf bis zur Spitze des Weihnachtsbaums.\n- Erlebe Weihnachtsgeschichten und Erzählung in allen 10 unterstützten Sprachen.\n- Spiele die ersten 3 Weihnachtslabyrinthe kostenlos.\n\nDie Weihnachtssammlung ersetzt Thanksgiving. Dein gespeicherter Fortschritt bleibt erhalten.",
+      "promotionalText": "Dennys Weihnachtsabenteuer ist da! Entdecke mit Twinkle 8 festliche Labyrinthe mit Geschichten und Erzählung in 10 Sprachen. Die ersten 3 Labyrinthe sind kostenlos."
+    },
+    "es-ES": {
+      "whatsNew": "¡Celebra la Navidad con Denny y Twinkle!\n\n- Explora 8 laberintos navideños, desde un acogedor calcetín hasta la punta del árbol de Navidad.\n- Disfruta de historias y narración navideñas en los 10 idiomas disponibles.\n- Juega gratis los primeros 3 laberintos navideños.\n\nLa colección de Navidad sustituye a la de Acción de Gracias. Se conserva tu progreso guardado.",
+      "promotionalText": "¡Llega la Navidad de Denny! Explora 8 laberintos festivos con Twinkle, con historias y narración en 10 idiomas. Los primeros 3 laberintos son gratis."
+    },
+    "es-MX": {
+      "whatsNew": "¡Celebra la Navidad con Denny y Twinkle!\n\n- Explora 8 laberintos navideños, desde un acogedor calcetín hasta la punta del árbol de Navidad.\n- Disfruta de historias y narración navideñas en los 10 idiomas disponibles.\n- Juega gratis los primeros 3 laberintos navideños.\n\nLa colección de Navidad sustituye a la de Acción de Gracias. Se conserva tu progreso guardado.",
+      "promotionalText": "¡Llega la Navidad de Denny! Explora 8 laberintos festivos con Twinkle, con historias y narración en 10 idiomas. Los primeros 3 laberintos son gratis."
+    },
+    "ja": {
+      "whatsNew": "DennyとTwinkleと一緒にクリスマスをお祝いしよう！\n\n- あたたかなクリスマスの靴下からクリスマスツリーのてっぺんまで、8つのクリスマス迷路を探検。\n- 対応する全10言語でクリスマスの物語とナレーションを楽しめます。\n- 最初の3つのクリスマス迷路は無料で遊べます。\n\nクリスマスのコレクションが感謝祭のコレクションに代わります。保存済みの進行状況は引き継がれます。",
+      "promotionalText": "Dennyのクリスマスの冒険が登場！Twinkleと8つのお祝い迷路を探検しよう。物語とナレーションは10言語に対応。最初の3つの迷路は無料です。"
+    },
+    "zh-Hans": {
+      "whatsNew": "和Denny、Twinkle一起庆祝圣诞节！\n\n- 探索8个圣诞迷宫，从温暖的圣诞袜一路走到圣诞树顶。\n- 圣诞故事和旁白支持全部10种应用语言。\n- 前3个圣诞迷宫免费游玩。\n\n圣诞合集将替换感恩节合集。已保存的游戏进度会保留。",
+      "promotionalText": "Denny的圣诞冒险来啦！和Twinkle一起探索8个节日迷宫，故事和旁白支持10种语言。前3个迷宫免费游玩。"
+    },
+    "ko": {
+      "whatsNew": "Denny, Twinkle과 함께 크리스마스를 즐겨요!\n\n- 포근한 크리스마스 양말부터 크리스마스트리 꼭대기까지, 크리스마스 미로 8개를 탐험해요.\n- 지원하는 10개 언어 모두로 크리스마스 이야기와 음성을 즐겨요.\n- 처음 3개의 크리스마스 미로는 무료로 플레이할 수 있어요.\n\n크리스마스 모음이 추수감사절 모음을 대신해요. 저장된 진행 상황은 그대로 유지돼요.",
+      "promotionalText": "Denny의 크리스마스 모험이 찾아왔어요! Twinkle과 축제 분위기의 미로 8개를 탐험해요. 이야기와 음성을 10개 언어로 즐길 수 있어요. 처음 3개 미로는 무료예요."
+    },
+    "ar-SA": {
+      "whatsNew": "احتفل بعيد الميلاد مع Denny وTwinkle!\n\n- استكشف 8 متاهات لعيد الميلاد، من جورب دافئ إلى قمة شجرة عيد الميلاد.\n- استمتع بقصص عيد الميلاد والسرد الصوتي بجميع اللغات العشر المدعومة.\n- العب متاهات عيد الميلاد الثلاث الأولى مجاناً.\n\nتحل مجموعة عيد الميلاد محل مجموعة عيد الشكر. يبقى تقدمك المحفوظ كما هو.",
+      "promotionalText": "وصلت مغامرة Denny لعيد الميلاد! استكشف 8 متاهات احتفالية مع Twinkle، مع قصص وسرد صوتي بعشر لغات. المتاهات الثلاث الأولى مجانية."
+    },
+    "sv": {
+      "whatsNew": "Fira jul med Denny och Twinkle!\n\n- Utforska 8 jullabyrinter, från en mysig julstrumpa till julgranens topp.\n- Njut av julberättelser och uppläsning på alla 10 språk som stöds.\n- Spela de första 3 jullabyrinterna gratis.\n\nJulsamlingen ersätter Thanksgiving. Dina sparade framsteg finns kvar.",
+      "promotionalText": "Dennys juläventyr är här! Utforska 8 festliga labyrinter med Twinkle, med berättelser och uppläsning på 10 språk. De första 3 labyrinterna är gratis."
+    },
+    "fi": {
+      "whatsNew": "Vietä joulua Dennyn ja Twinklen kanssa!\n\n- Tutki 8 joulusokkeloa pehmeästä joulusukasta joulukuusen latvaan.\n- Nauti joulutarinoista ja kerronnasta kaikilla 10 tuetulla kielellä.\n- Pelaa ensimmäiset 3 joulusokkeloa ilmaiseksi.\n\nJoulukokoelma korvaa kiitospäiväkokoelman. Tallennettu edistymisesi säilyy.",
+      "promotionalText": "Dennyn jouluseikkailu on täällä! Tutki Twinklen kanssa 8 jouluista sokkeloa, joissa on tarinoita ja kerrontaa 10 kielellä. Ensimmäiset 3 sokkeloa ovat ilmaisia."
+    },
+    "nl-NL": {
+      "whatsNew": "Vier Kerstmis met Denny en Twinkle!\n\n- Verken 8 kerstdoolhoven, van een warme kerstsok tot de top van de kerstboom.\n- Geniet van kerstverhalen en vertelling in alle 10 ondersteunde talen.\n- Speel de eerste 3 kerstdoolhoven gratis.\n\nDe kerstcollectie vervangt Thanksgiving. Je opgeslagen voortgang blijft behouden.",
+      "promotionalText": "Dennys kerstavontuur is er! Verken met Twinkle 8 feestelijke doolhoven, met verhalen en vertelling in 10 talen. De eerste 3 doolhoven zijn gratis."
+    },
+    "fr-CA": {
+      "whatsNew": "Fêtez Noël avec Denny et Twinkle!\n\n- Explorez 8 labyrinthes de Noël, d’un bas douillet jusqu’au sommet du sapin.\n- Profitez des histoires et de la narration de Noël dans les 10 langues prises en charge.\n- Jouez gratuitement aux 3 premiers labyrinthes de Noël.\n\nLa collection de Noël remplace celle de l’Action de grâce. Votre progression sauvegardée est conservée.",
+      "promotionalText": "L’aventure de Noël de Denny est là! Explorez 8 labyrinthes festifs avec Twinkle, avec des histoires et une narration en 10 langues. Les 3 premiers sont gratuits."
+    }
+  }
+}

@@ -1,0 +1,227 @@
+{
+  "id": "denny_076_medium",
+  "age_range": "2-6",
+  "difficulty": "medium",
+  "theme": "christmas",
+  "location": "christmas_village",
+  "title": "Twinkle's Cozy Scarf",
+  "story_setup": "Snow covers the ground, and Denny's toes feel chilly. Twinkle shares her long striped scarf. Help Denny find the way along Twinkle's cozy scarf.",
+  "instruction": "Snow covers the ground, and Denny's toes feel chilly. Twinkle shares her long striped scarf. Help Denny find the way along Twinkle's cozy scarf.",
+  "tts_instruction": "Snow covers the ground, and Denny's toes feel chilly. Twinkle shares her long striped scarf. Help Denny find the way along Twinkle's cozy scarf.",
+  "character_start": {
+    "type": "baby crab explorer",
+    "description": "Denny",
+    "position": "bottom_left",
+    "name": "Denny",
+    "image_asset": "denny_christmas"
+  },
+  "character_end": {
+    "type": "starfish",
+    "description": "Twinkle",
+    "position": "top_right",
+    "name": "Twinkle",
+    "image_asset": "twinkle_christmas"
+  },
+  "educational_question": "How many arms does a snowflake usually have?",
+  "fun_fact": "Snowflakes usually have six arms. Their tiny ice crystals grow in a six-sided pattern.",
+  "completion_message": "Denny reached the end of the scarf. Warm and cozy!",
+  "audio_instruction": "denny_076_instruction.mp3",
+  "audio_completion": "denny_076_completion.mp3",
+  "audio_answer": "denny_076_answer.mp3",
+  "path_data": {
+    "svg_path": "",
+    "solution_path": "M 66.79 164.56 L 66.79 129.18 L 482.81 129.18 L 482.81 249.27 L 478.52 249.27 L 478.52 309.31 L 418.48 309.31 L 418.48 372.57 L 422.77 372.57 L 422.77 369.36 L 482.81 369.36 L 482.81 549.49 L 478.52 549.49 L 478.52 609.53 L 482.81 609.53 L 482.81 645.99 L 436.71 645.99",
+    "width": 20,
+    "complexity": "medium",
+    "maze_type": "printable",
+    "artwork": {
+      "image": "christmas_maze_03",
+      "frame": {
+        "x": -56.51,
+        "y": -233.58,
+        "width": 714.81,
+        "height": 1072.21
+      },
+      "clip_path": "M 58.22 68.06 L 543.93 68.06 L 543.93 70.21 L 545.0 70.21 L 545.0 674.94 L 478.52 674.94 L 478.52 671.72 L 424.91 671.72 L 424.91 674.94 L 358.44 674.94 L 358.44 671.72 L 357.36 671.72 L 357.36 254.63 L 58.22 254.63 L 58.22 251.41 L 57.14 251.41 L 57.14 244.98 L 55.0 244.98 L 55.0 243.91 L 57.14 243.91 L 57.14 231.04 L 55.0 231.04 L 55.0 229.97 L 57.14 229.97 L 57.14 203.16 L 56.07 203.16 L 56.07 202.09 L 57.14 202.09 L 57.14 191.37 L 58.22 191.37 L 58.22 188.15 L 61.43 188.15 L 61.43 134.54 L 58.22 134.54 L 58.22 131.32 L 57.14 131.32 L 57.14 124.89 L 55.0 124.89 L 55.0 123.82 L 57.14 123.82 L 57.14 110.95 L 55.0 110.95 L 55.0 109.88 L 57.14 109.88 L 57.14 83.08 L 56.07 83.08 L 56.07 82.0 L 57.14 82.0 L 57.14 71.28 L 58.22 71.28 Z",
+      "patches": []
+    },
+    "start_point": {
+      "x": 66.79,
+      "y": 164.56
+    },
+    "end_point": {
+      "x": 436.71,
+      "y": 645.99
+    },
+    "segments": [
+      {
+        "start": {
+          "x": 66.79,
+          "y": 164.56
+        },
+        "end": {
+          "x": 66.79,
+          "y": 129.18
+        }
+      },
+      {
+        "start": {
+          "x": 66.79,
+          "y": 129.18
+        },
+        "end": {
+          "x": 482.81,
+          "y": 129.18
+        }
+      },
+      {
+        "start": {
+          "x": 482.81,
+          "y": 129.18
+        },
+        "end": {
+          "x": 482.81,
+          "y": 249.27
+        }
+      },
+      {
+        "start": {
+          "x": 482.81,
+          "y": 249.27
+        },
+        "end": {
+          "x": 478.52,
+          "y": 249.27
+        }
+      },
+      {
+        "start": {
+          "x": 478.52,
+          "y": 249.27
+        },
+        "end": {
+          "x": 478.52,
+          "y": 309.31
+        }
+      },
+      {
+        "start": {
+          "x": 478.52,
+          "y": 309.31
+        },
+        "end": {
+          "x": 418.48,
+          "y": 309.31
+        }
+      },
+      {
+        "start": {
+          "x": 418.48,
+          "y": 309.31
+        },
+        "end": {
+          "x": 418.48,
+          "y": 372.57
+        }
+      },
+      {
+        "start": {
+          "x": 418.48,
+          "y": 372.57
+        },
+        "end": {
+          "x": 422.77,
+          "y": 372.57
+        }
+      },
+      {
+        "start": {
+          "x": 422.77,
+          "y": 372.57
+        },
+        "end": {
+          "x": 422.77,
+          "y": 369.36
+        }
+      },
+      {
+        "start": {
+          "x": 422.77,
+          "y": 369.36
+        },
+        "end": {
+          "x": 482.81,
+          "y": 369.36
+        }
+      },
+      {
+        "start": {
+          "x": 482.81,
+          "y": 369.36
+        },
+        "end": {
+          "x": 482.81,
+          "y": 549.49
+        }
+      },
+      {
+        "start": {
+          "x": 482.81,
+          "y": 549.49
+        },
+        "end": {
+          "x": 478.52,
+          "y": 549.49
+        }
+      },
+      {
+        "start": {
+          "x": 478.52,
+          "y": 549.49
+        },
+        "end": {
+          "x": 478.52,
+          "y": 609.53
+        }
+      },
+      {
+        "start": {
+          "x": 478.52,
+          "y": 609.53
+        },
+        "end": {
+          "x": 482.81,
+          "y": 609.53
+        }
+      },
+      {
+        "start": {
+          "x": 482.81,
+          "y": 609.53
+        },
+        "end": {
+          "x": 482.81,
+          "y": 645.99
+        }
+      },
+      {
+        "start": {
+          "x": 482.81,
+          "y": 645.99
+        },
+        "end": {
+          "x": 436.71,
+          "y": 645.99
+        }
+      }
+    ],
+    "canvas_width": 600,
+    "canvas_height": 743
+  },
+  "visual_theme": {
+    "background_color": "#496D70",
+    "decorative_elements": [
+      "stars"
+    ]
+  }
+}

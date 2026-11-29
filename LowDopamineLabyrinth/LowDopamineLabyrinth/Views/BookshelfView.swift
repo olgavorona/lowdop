@@ -62,13 +62,13 @@ struct BookshelfView: View {
             alwaysShow: true
         ),
         PackConfig(
-            id: "thanksgiving_adventures",
-            title: "Denny's Thanksgiving",
-            gradientColors: [Color(hex: "#60432F") ?? .brown, Color(hex: "#A76439") ?? .orange, Color(hex: "#D39454") ?? .orange],
-            progressBarColor: Color(hex: "#A76439") ?? .orange,
+            id: "christmas_adventures",
+            title: "Denny's Christmas",
+            gradientColors: [Color(hex: "#234D47") ?? .green, Color(hex: "#7E3945") ?? .red, Color(hex: "#B86C57") ?? .orange],
+            progressBarColor: Color(hex: "#D5AD65") ?? .yellow,
             unlockText: "",
-            icon: .image("denny_tilly_thanksgiving"),
-            decoration: .leaves,
+            icon: .image("denny_christmas"),
+            decoration: .stars,
             alwaysShow: true
         ),
         PackConfig(

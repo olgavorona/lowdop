@@ -239,13 +239,6 @@
 		D30000000000000000000005 /* ui-localizations.json in Resources */ = {isa = PBXBuildFile; fileRef = D30000000000000000000006 /* ui-localizations.json */; };
 		D30000000000000000000007 /* AppLocalization.swift in Sources */ = {isa = PBXBuildFile; fileRef = D30000000000000000000008 /* AppLocalization.swift */; };
 		E00000000000000000000001 /* LetterTracingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000001 /* LetterTracingView.swift */; };
-		E0000000000000000000671 /* denny_067_easy.json in Resources */ = {isa = PBXBuildFile; fileRef = F0000000000000000000671 /* denny_067_easy.json */; };
-		E0000000000000000000681 /* denny_068_easy.json in Resources */ = {isa = PBXBuildFile; fileRef = F0000000000000000000681 /* denny_068_easy.json */; };
-		E0000000000000000000692 /* denny_069_medium.json in Resources */ = {isa = PBXBuildFile; fileRef = F0000000000000000000692 /* denny_069_medium.json */; };
-		E0000000000000000000702 /* denny_070_medium.json in Resources */ = {isa = PBXBuildFile; fileRef = F0000000000000000000702 /* denny_070_medium.json */; };
-		E0000000000000000000713 /* denny_071_hard.json in Resources */ = {isa = PBXBuildFile; fileRef = F0000000000000000000713 /* denny_071_hard.json */; };
-		E0000000000000000000723 /* denny_072_hard.json in Resources */ = {isa = PBXBuildFile; fileRef = F0000000000000000000723 /* denny_072_hard.json */; };
-		E0000000000000000000733 /* denny_073_hard.json in Resources */ = {isa = PBXBuildFile; fileRef = F0000000000000000000733 /* denny_073_hard.json */; };
 		E41000000000000000000001 /* TracingContent.swift in Sources */ = {isa = PBXBuildFile; fileRef = F41000000000000000000001 /* TracingContent.swift */; };
 		E41000000000000000000002 /* StrokeTracingGlyph.swift in Sources */ = {isa = PBXBuildFile; fileRef = F41000000000000000000002 /* StrokeTracingGlyph.swift */; };
 		E41000000000000000000003 /* hiragana-strokes.json in Resources */ = {isa = PBXBuildFile; fileRef = F41000000000000000000003 /* hiragana-strokes.json */; };
@@ -255,6 +248,14 @@
 		E41000000000000000000009 /* arabic-strokes.json in Resources */ = {isa = PBXBuildFile; fileRef = F41000000000000000000009 /* arabic-strokes.json */; };
 		E41000000000000000000007 /* TracingAnalytics.swift in Sources */ = {isa = PBXBuildFile; fileRef = F41000000000000000000007 /* TracingAnalytics.swift */; };
 		E41000000000000000000008 /* TracingAnalyticsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F41000000000000000000008 /* TracingAnalyticsTests.swift */; };
+		C726B0000000000000000074 /* denny_074_easy.json in Resources */ = {isa = PBXBuildFile; fileRef = C726F0000000000000000074 /* denny_074_easy.json */; };
+		C726B0000000000000000075 /* denny_075_easy.json in Resources */ = {isa = PBXBuildFile; fileRef = C726F0000000000000000075 /* denny_075_easy.json */; };
+		C726B0000000000000000076 /* denny_076_medium.json in Resources */ = {isa = PBXBuildFile; fileRef = C726F0000000000000000076 /* denny_076_medium.json */; };
+		C726B0000000000000000077 /* denny_077_medium.json in Resources */ = {isa = PBXBuildFile; fileRef = C726F0000000000000000077 /* denny_077_medium.json */; };
+		C726B0000000000000000078 /* denny_078_hard.json in Resources */ = {isa = PBXBuildFile; fileRef = C726F0000000000000000078 /* denny_078_hard.json */; };
+		C726B0000000000000000079 /* denny_079_hard.json in Resources */ = {isa = PBXBuildFile; fileRef = C726F0000000000000000079 /* denny_079_hard.json */; };
+		C726B0000000000000000080 /* denny_080_hard.json in Resources */ = {isa = PBXBuildFile; fileRef = C726F0000000000000000080 /* denny_080_hard.json */; };
+		C726B0000000000000000081 /* denny_081_hard.json in Resources */ = {isa = PBXBuildFile; fileRef = C726F0000000000000000081 /* denny_081_hard.json */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -533,13 +534,6 @@
 		D30000000000000000000006 /* ui-localizations.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "ui-localizations.json"; sourceTree = "<group>"; };
 		D30000000000000000000008 /* AppLocalization.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppLocalization.swift; sourceTree = "<group>"; };
 		F00000000000000000000001 /* LetterTracingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LetterTracingView.swift; sourceTree = "<group>"; };
-		F0000000000000000000671 /* denny_067_easy.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = denny_067_easy.json; sourceTree = "<group>"; };
-		F0000000000000000000681 /* denny_068_easy.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = denny_068_easy.json; sourceTree = "<group>"; };
-		F0000000000000000000692 /* denny_069_medium.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = denny_069_medium.json; sourceTree = "<group>"; };
-		F0000000000000000000702 /* denny_070_medium.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = denny_070_medium.json; sourceTree = "<group>"; };
-		F0000000000000000000713 /* denny_071_hard.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = denny_071_hard.json; sourceTree = "<group>"; };
-		F0000000000000000000723 /* denny_072_hard.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = denny_072_hard.json; sourceTree = "<group>"; };
-		F0000000000000000000733 /* denny_073_hard.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = denny_073_hard.json; sourceTree = "<group>"; };
 		F41000000000000000000001 /* TracingContent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TracingContent.swift; sourceTree = "<group>"; };
 		F41000000000000000000002 /* StrokeTracingGlyph.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StrokeTracingGlyph.swift; sourceTree = "<group>"; };
 		F41000000000000000000003 /* hiragana-strokes.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "hiragana-strokes.json"; sourceTree = "<group>"; };
@@ -549,6 +543,14 @@
 		F41000000000000000000009 /* arabic-strokes.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "arabic-strokes.json"; sourceTree = "<group>"; };
 		F41000000000000000000007 /* TracingAnalytics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TracingAnalytics.swift; sourceTree = "<group>"; };
 		F41000000000000000000008 /* TracingAnalyticsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TracingAnalyticsTests.swift; sourceTree = "<group>"; };
+		C726F0000000000000000074 /* denny_074_easy.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = denny_074_easy.json; sourceTree = "<group>"; };
+		C726F0000000000000000075 /* denny_075_easy.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = denny_075_easy.json; sourceTree = "<group>"; };
+		C726F0000000000000000076 /* denny_076_medium.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = denny_076_medium.json; sourceTree = "<group>"; };
+		C726F0000000000000000077 /* denny_077_medium.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = denny_077_medium.json; sourceTree = "<group>"; };
+		C726F0000000000000000078 /* denny_078_hard.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = denny_078_hard.json; sourceTree = "<group>"; };
+		C726F0000000000000000079 /* denny_079_hard.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = denny_079_hard.json; sourceTree = "<group>"; };
+		C726F0000000000000000080 /* denny_080_hard.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = denny_080_hard.json; sourceTree = "<group>"; };
+		C726F0000000000000000081 /* denny_081_hard.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = denny_081_hard.json; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -882,13 +884,14 @@
 				AC206001 /* denny_060_medium.json */,
 				AC206011 /* denny_060_easy.json */,
 				AC206012 /* denny_060_hard.json */,
-				F0000000000000000000671 /* denny_067_easy.json */,
-				F0000000000000000000681 /* denny_068_easy.json */,
-				F0000000000000000000692 /* denny_069_medium.json */,
-				F0000000000000000000702 /* denny_070_medium.json */,
-				F0000000000000000000713 /* denny_071_hard.json */,
-				F0000000000000000000723 /* denny_072_hard.json */,
-				F0000000000000000000733 /* denny_073_hard.json */,
+				C726F0000000000000000081 /* denny_081_hard.json */,
+				C726F0000000000000000080 /* denny_080_hard.json */,
+				C726F0000000000000000079 /* denny_079_hard.json */,
+				C726F0000000000000000078 /* denny_078_hard.json */,
+				C726F0000000000000000077 /* denny_077_medium.json */,
+				C726F0000000000000000076 /* denny_076_medium.json */,
+				C726F0000000000000000075 /* denny_075_easy.json */,
+				C726F0000000000000000074 /* denny_074_easy.json */,
 				AC201100 /* difficulty_samples.json */,
 				AC100031 /* manifest.json */,
 			);
@@ -1274,13 +1277,14 @@
 				AA206001 /* denny_060_medium.json in Resources */,
 				AA206011 /* denny_060_easy.json in Resources */,
 				AA206012 /* denny_060_hard.json in Resources */,
-				E0000000000000000000671 /* denny_067_easy.json in Resources */,
-				E0000000000000000000681 /* denny_068_easy.json in Resources */,
-				E0000000000000000000692 /* denny_069_medium.json in Resources */,
-				E0000000000000000000702 /* denny_070_medium.json in Resources */,
-				E0000000000000000000713 /* denny_071_hard.json in Resources */,
-				E0000000000000000000723 /* denny_072_hard.json in Resources */,
-				E0000000000000000000733 /* denny_073_hard.json in Resources */,
+				C726B0000000000000000081 /* denny_081_hard.json in Resources */,
+				C726B0000000000000000080 /* denny_080_hard.json in Resources */,
+				C726B0000000000000000079 /* denny_079_hard.json in Resources */,
+				C726B0000000000000000078 /* denny_078_hard.json in Resources */,
+				C726B0000000000000000077 /* denny_077_medium.json in Resources */,
+				C726B0000000000000000076 /* denny_076_medium.json in Resources */,
+				C726B0000000000000000075 /* denny_075_easy.json in Resources */,
+				C726B0000000000000000074 /* denny_074_easy.json in Resources */,
 				AA201100 /* difficulty_samples.json in Resources */,
 				AA100031 /* manifest.json in Resources */,
 				038B80AD2F5990EB00FD9E1C /* StoreKitConfig.storekit in Resources */,
@@ -1407,7 +1411,7 @@
 				CODE_SIGN_ENTITLEMENTS = LowDopamineLabyrinth/LowDopamineLabyrinth.entitlements;
 				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 10;
+				CURRENT_PROJECT_VERSION = 11;
 				DEVELOPMENT_TEAM = SC8JJ92TL6;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = LowDopamineLabyrinth/Info.plist;
@@ -1423,7 +1427,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.5.6;
+				MARKETING_VERSION = 1.5.7;
 				PRODUCT_BUNDLE_IDENTIFIER = com.lowdopamine.labyrinth;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = "";
@@ -1443,7 +1447,7 @@
 				CODE_SIGN_ENTITLEMENTS = LowDopamineLabyrinth/LowDopamineLabyrinth.entitlements;
 				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 10;
+				CURRENT_PROJECT_VERSION = 11;
 				DEVELOPMENT_TEAM = SC8JJ92TL6;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = LowDopamineLabyrinth/Info.plist;
@@ -1459,7 +1463,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.5.6;
+				MARKETING_VERSION = 1.5.7;
 				PRODUCT_BUNDLE_IDENTIFIER = com.lowdopamine.labyrinth;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = "";
@@ -1678,12 +1682,12 @@
 				APPLICATION_EXTENSION_API_ONLY = YES;
 				CODE_SIGN_ENTITLEMENTS = BackgroundAssetsExtension/BackgroundAssetsExtension.entitlements;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 10;
+				CURRENT_PROJECT_VERSION = 11;
 				DEVELOPMENT_TEAM = SC8JJ92TL6;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = BackgroundAssetsExtension/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
-				MARKETING_VERSION = 1.5.6;
+				MARKETING_VERSION = 1.5.7;
 				PRODUCT_BUNDLE_IDENTIFIER = com.lowdopamine.labyrinth.BackgroundAssetsExtension;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SKIP_INSTALL = YES;
@@ -1698,12 +1702,12 @@
 				APPLICATION_EXTENSION_API_ONLY = YES;
 				CODE_SIGN_ENTITLEMENTS = BackgroundAssetsExtension/BackgroundAssetsExtension.entitlements;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 10;
+				CURRENT_PROJECT_VERSION = 11;
 				DEVELOPMENT_TEAM = SC8JJ92TL6;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = BackgroundAssetsExtension/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
-				MARKETING_VERSION = 1.5.6;
+				MARKETING_VERSION = 1.5.7;
 				PRODUCT_BUNDLE_IDENTIFIER = com.lowdopamine.labyrinth.BackgroundAssetsExtension;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SKIP_INSTALL = YES;
