@@ -74,18 +74,43 @@ def all_rows(api: AppStoreConnect, path: str) -> list:
     return rows
 
 
-def update_metadata(api: AppStoreConnect, app: str, metadata: dict, output: Path) -> str:
+def editable_version(api: AppStoreConnect, app: str, version_string: str, allow_create: bool = False) -> dict:
     versions = all_rows(api, f"/apps/{app}/appStoreVersions?filter[platform]=IOS&limit=200")
-    version = next(v for v in versions if v["attributes"]["versionString"] == metadata["version"])
+    version = next((v for v in versions if v["attributes"]["versionString"] == version_string), None)
+    if version is None:
+        if not allow_create:
+            raise ValueError("The requested App Store version does not exist; creation is not authorized by the release plan")
+        if not versions or versions[0]["attributes"]["appStoreState"] != "READY_FOR_SALE":
+            raise ValueError("A previous App Store version is still in progress; no new version created")
+        requested = tuple(int(part) for part in version_string.split("."))
+        if requested <= max(tuple(int(part) for part in row["attributes"]["versionString"].split(".")) for row in versions):
+            raise ValueError("A new App Store version must be newer than every existing version")
+        version = api.request("POST", "/appStoreVersions", {"data": {
+            "type": "appStoreVersions",
+            "attributes": {"platform": "IOS", "versionString": version_string, "releaseType": "MANUAL"},
+            "relationships": {"app": {"data": {"type": "apps", "id": app}}}
+        }})["data"]
     if version["attributes"]["appStoreState"] != "PREPARE_FOR_SUBMISSION":
         raise ValueError("The requested App Store version is no longer editable; no listing changes made")
+    return version
+
+
+def update_metadata(api: AppStoreConnect, app: str, metadata: dict, output: Path, allow_create: bool = False) -> str:
+    version = editable_version(api, app, metadata["version"], allow_create)
     version_id = version["id"]
     path = f"/appStoreVersions/{version_id}/appStoreVersionLocalizations?limit=200"
     original = {r["attributes"]["locale"]: r for r in all_rows(api, path)}
     if not set(original) <= set(metadata["localizations"]):
         raise ValueError("An existing storefront locale is missing translated release text")
+    if not set(metadata["localizations"]) - set(original) <= set(metadata.get("new_localizations", {})):
+        raise ValueError("The new version has not inherited every existing storefront; no listing changes made")
     infos = all_rows(api, f"/apps/{app}/appInfos?limit=200")
-    info = next(i for i in infos if i["attributes"]["appStoreState"] == "PREPARE_FOR_SUBMISSION")
+    info = next((i for i in infos if i["attributes"]["appStoreState"] == "PREPARE_FOR_SUBMISSION"), None)
+    if info is None and metadata.get("new_localizations"):
+        raise ValueError("An editable app-info record is required to add storefronts")
+    # This release only updates version text; live app information can be read
+    # for preservation checks when Apple has not created a separate draft yet.
+    info = info or infos[0]
     info_path = f"/appInfos/{info['id']}/appInfoLocalizations?limit=200"
     original_info = {r["attributes"]["locale"]: r for r in all_rows(api, info_path)}
     output.mkdir(parents=True, exist_ok=True)
@@ -151,12 +176,14 @@ def main() -> None:
     parser.add_argument("--wait-seconds", type=int, default=1800)
     args = parser.parse_args()
     plan, metadata, ipa = validate_package(args.package)
+    if os.environ.get("GITHUB_SHA") and plan["source_commit"] != os.environ["GITHUB_SHA"]:
+        raise ValueError("The staged package was prepared for a different source commit")
     print(f"Verified version {plan['version']} build {plan['build_number']} and {len(metadata['localizations'])} localized listings", flush=True)
     if args.validate_only:
         return
     api = client()
     app = api.app_id()
-    version_id = update_metadata(api, app, metadata, args.output)
+    version_id = update_metadata(api, app, metadata, args.output, plan.get("create_app_store_version", False))
     build = find_build(api, app, plan)
     if build is None:
         # Upload only through the GitHub Actions runner; signing credentials stay on the build Mac.

@@ -1,5 +1,115 @@
 import XCTest
+import AVFoundation
 @testable import LowDopamineLabyrinth
+
+private final class NarrationTestPlayer: AVAudioPlayer, @unchecked Sendable {
+    var canPlay = true
+    var stopped = false
+    override func play() -> Bool { canPlay }
+    override func stop() { stopped = true }
+}
+
+@MainActor
+final class NarrationTests: XCTestCase {
+    func testRealCompletionAndQuestionPlaybackFinishesInSequence() async {
+        let service = TTSService()
+        let finished = expectation(description: "Completion followed by question")
+        XCTAssertTrue(service.playAudio("denny_041_completion.mp3", then: {
+            XCTAssertTrue(service.playAudio("denny_041_question.mp3", then: { finished.fulfill() }))
+        }))
+        await fulfillment(of: [finished], timeout: 30)
+        service.stop()
+    }
+
+    private func player() throws -> NarrationTestPlayer {
+        let url = try XCTUnwrap(Bundle.main.url(forResource: "denny_041_completion", withExtension: "mp3", subdirectory: "audio"))
+        return try NarrationTestPlayer(contentsOf: url)
+    }
+
+    func testAllForestQuestionsAreBundledAndDecodable() throws {
+        for story in 41...60 {
+            let url = try XCTUnwrap(Bundle.main.url(forResource: String(format: "denny_%03d_question", story), withExtension: "mp3", subdirectory: "audio"))
+            let audio = try AVAudioPlayer(contentsOf: url)
+            XCTAssertGreaterThan(audio.duration, 0.2)
+        }
+    }
+
+    func testSuccessfulPlaybackRunsQuestionOnce() async throws {
+        let audio = try player()
+        let service = TTSService(makeAudioPlayer: { _ in audio })
+        var count = 0
+        XCTAssertTrue(service.playAudio("denny_041_completion.mp3", then: { count += 1 }))
+        service.audioPlayerDidFinishPlaying(audio, successfully: true)
+        try await Task.sleep(for: .milliseconds(30))
+        service.audioPlayerDidFinishPlaying(audio, successfully: true)
+        try await Task.sleep(for: .milliseconds(30))
+        XCTAssertEqual(count, 1)
+        service.stop()
+    }
+
+    func testStoppedPlaybackCannotStartQuestion() async throws {
+        let audio = try player()
+        let service = TTSService(makeAudioPlayer: { _ in audio })
+        var count = 0
+        XCTAssertTrue(service.playAudio("denny_041_completion.mp3", then: { count += 1 }))
+        service.stop()
+        service.audioPlayerDidFinishPlaying(audio, successfully: true)
+        try await Task.sleep(for: .milliseconds(30))
+        XCTAssertEqual(count, 0)
+        XCTAssertTrue(audio.stopped)
+    }
+
+    func testReplacedPlayerCannotStartNewPlayersQuestion() async throws {
+        let old = try player()
+        let current = try player()
+        var players: [AVAudioPlayer] = [old, current]
+        let service = TTSService(makeAudioPlayer: { _ in players.removeFirst() })
+        var oldCount = 0
+        var currentCount = 0
+        XCTAssertTrue(service.playAudio("denny_041_completion.mp3", then: { oldCount += 1 }))
+        XCTAssertTrue(service.playAudio("denny_042_completion.mp3", then: { currentCount += 1 }))
+        service.audioPlayerDidFinishPlaying(old, successfully: true)
+        try await Task.sleep(for: .milliseconds(30))
+        XCTAssertEqual(oldCount, 0)
+        XCTAssertEqual(currentCount, 0)
+        service.audioPlayerDidFinishPlaying(current, successfully: true)
+        try await Task.sleep(for: .milliseconds(30))
+        XCTAssertEqual(currentCount, 1)
+        service.stop()
+    }
+
+    func testFailedPlaybackDoesNotRunQuestion() async throws {
+        let audio = try player()
+        let service = TTSService(makeAudioPlayer: { _ in audio })
+        var count = 0
+        XCTAssertTrue(service.playAudio("denny_041_completion.mp3", then: { count += 1 }))
+        service.audioPlayerDidFinishPlaying(audio, successfully: false)
+        try await Task.sleep(for: .milliseconds(30))
+        service.audioPlayerDidFinishPlaying(audio, successfully: true)
+        try await Task.sleep(for: .milliseconds(30))
+        XCTAssertEqual(count, 0)
+        service.stop()
+    }
+
+    func testPlayFailureIsReportedAndCannotRunQuestion() async throws {
+        let audio = try player()
+        audio.canPlay = false
+        let service = TTSService(makeAudioPlayer: { _ in audio })
+        var count = 0
+        XCTAssertFalse(service.playAudio("denny_041_completion.mp3", then: { count += 1 }))
+        service.audioPlayerDidFinishPlaying(audio, successfully: true)
+        try await Task.sleep(for: .milliseconds(30))
+        XCTAssertEqual(count, 0)
+    }
+
+    func testSeparateQuestionEligibilityFollowsSelectedLanguage() {
+        let service = TTSService()
+        for language in AppLanguage.allCases {
+            service.setLanguage(language)
+            XCTAssertEqual(service.isEnglish, language == .english)
+        }
+    }
+}
 
 final class StoryInfoTests: XCTestCase {
 

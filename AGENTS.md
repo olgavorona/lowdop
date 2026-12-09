@@ -16,7 +16,7 @@
 - When app UI, story text, or narration sources change, run `python3 content-generator/export_language_handoff.py --sync-registry`, then `python3 content-generator/export_language_handoff.py --check-registry`. Include the registry update with the content change.
 - Preserve existing key IDs and retired key identities. Do not renumber unchanged keys or reuse an old key for different source text.
 - Export translation sheets with `python3 content-generator/export_language_handoff.py`; normal exports read the saved registry without scanning app content.
-- Keep unreleased seasonal content on its separate branch. The current main-app registry includes Thanksgiving and excludes Christmas until its inclusion is requested.
+- Keep unreleased seasonal content on its separate branch. The current Christmas-release registry includes Christmas and excludes archived Fall and Thanksgiving content.
 
 ## Behavior
 
@@ -29,6 +29,7 @@
 ## Planning
 
 - Use a plan for multi-step tasks.
+- When the user says "prepare release", follow `docs/prepare-release.md`. This shortcut includes verification, build/version preparation, localized release text, the release commit/push, and GitHub CI/CD upload. App Review submission and public release require separate explicit instructions.
 - If the user explicitly asks for delegation or parallel agent work, use sub-agents only for bounded non-overlapping tasks.
 
 ## Security

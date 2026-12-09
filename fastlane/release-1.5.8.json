@@ -1,0 +1,62 @@
+{
+  "version": "1.5.8",
+  "build_number": "12",
+  "localizations": {
+    "en-US": {
+      "whatsNew": "Listen and learn in the forest!\n\n- Questions are now read aloud in English after completing each of the 20 forest stories.\n- Improved narration playback when stopping or switching activities.\n\nDenny's Christmas collection is still here, with the first 3 mazes free.",
+      "promotionalText": "Explore 20 forest stories with questions read aloud in English, plus 8 Christmas mazes with Denny and Twinkle. The first 3 Christmas mazes are free."
+    },
+    "de-DE": {
+      "whatsNew": "Im Wald zuhören und lernen!\n\n- Nach Abschluss jeder der 20 Waldgeschichten werden die Fragen jetzt auf Englisch vorgelesen.\n- Verbesserte Wiedergabe der Erzählung beim Stoppen oder Wechseln von Aktivitäten.\n\nDennys Weihnachtssammlung ist weiterhin da. Die ersten 3 Labyrinthe sind kostenlos.",
+      "promotionalText": "Entdecke 20 Waldgeschichten mit englisch vorgelesenen Fragen und 8 Weihnachtslabyrinthe mit Denny und Twinkle. Die ersten 3 Weihnachtslabyrinthe sind gratis."
+    },
+    "es-ES": {
+      "whatsNew": "¡Escucha y aprende en el bosque!\n\n- Ahora las preguntas se leen en voz alta en inglés al completar cada una de las 20 historias del bosque.\n- Mejoramos la narración al detenerla o cambiar de actividad.\n\nLa colección navideña de Denny sigue disponible, con los primeros 3 laberintos gratis.",
+      "promotionalText": "Explora 20 historias del bosque con preguntas narradas en inglés y 8 laberintos navideños con Denny y Twinkle. Los primeros 3 navideños son gratis."
+    },
+    "ja": {
+      "whatsNew": "森で聞いて学ぼう！\n\n- 森の全20話で、クリア後に質問が英語で読み上げられるようになりました。\n- 音声の停止時やアクティビティの切り替え時のナレーション再生を改善しました。\n\nDennyのクリスマスコレクションも引き続き楽しめます。最初の3つの迷路は無料です。",
+      "promotionalText": "英語で質問を読み上げる森の20話と、DennyやTwinkleと楽しむ8つのクリスマス迷路を探検しよう。最初の3つのクリスマス迷路は無料です。"
+    },
+    "zh-Hans": {
+      "whatsNew": "在森林里边听边学！\n\n- 现在，完成20个森林故事中的任意一个后，都会用英语朗读问题。\n- 改善了停止播放或切换活动时的旁白播放。\n\nDenny的圣诞合集仍然开放，前3个迷宫免费。",
+      "promotionalText": "探索20个森林故事，聆听英语问题朗读，再和Denny、Twinkle一起挑战8个圣诞迷宫。前3个圣诞迷宫免费。"
+    },
+    "ko": {
+      "whatsNew": "숲에서 듣고 배워요!\n\n- 이제 숲 이야기 20개를 각각 완료하면 질문을 영어로 읽어 줘요.\n- 음성을 멈추거나 활동을 바꿀 때의 내레이션 재생을 개선했어요.\n\nDenny의 크리스마스 모음도 계속 즐길 수 있어요. 처음 3개 미로는 무료예요.",
+      "promotionalText": "질문을 영어로 읽어 주는 숲 이야기 20개와 Denny, Twinkle과 함께하는 크리스마스 미로 8개를 탐험해요. 처음 3개 크리스마스 미로는 무료예요."
+    },
+    "ar-SA": {
+      "whatsNew": "استمع وتعلّم في الغابة!\n\n- تُقرأ الأسئلة الآن بصوت عالٍ باللغة الإنجليزية بعد إكمال كل قصة من قصص الغابة العشرين.\n- تحسين تشغيل السرد الصوتي عند إيقافه أو تبديل الأنشطة.\n\nما زالت مجموعة Denny لعيد الميلاد متاحة، مع أول 3 متاهات مجاناً.",
+      "promotionalText": "استكشف 20 قصة في الغابة بأسئلة تُقرأ بالإنجليزية و8 متاهات لعيد الميلاد مع Denny وTwinkle. أول 3 متاهات لعيد الميلاد مجانية."
+    },
+    "sv": {
+      "whatsNew": "Lyssna och lär i skogen!\n\n- Frågorna läses nu upp på engelska när du har klarat var och en av de 20 skogsberättelserna.\n- Förbättrad uppläsning när du stoppar ljudet eller byter aktivitet.\n\nDennys julsamling finns kvar, med de första 3 labyrinterna gratis.",
+      "promotionalText": "Utforska 20 skogsberättelser med frågor upplästa på engelska och 8 jullabyrinter med Denny och Twinkle. De första 3 jullabyrinterna är gratis."
+    },
+    "fi": {
+      "whatsNew": "Kuuntele ja opi metsässä!\n\n- Kysymykset luetaan nyt ääneen englanniksi, kun suoritat kunkin 20 metsätarinasta.\n- Kerronnan toistoa on parannettu, kun ääni pysäytetään tai tehtävää vaihdetaan.\n\nDennyn joulukokoelma on yhä saatavilla. Ensimmäiset 3 sokkeloa ovat ilmaisia.",
+      "promotionalText": "Tutki 20 metsätarinaa, joiden kysymykset luetaan englanniksi, ja 8 joulusokkeloa Dennyn ja Twinklen kanssa. Ensimmäiset 3 joulusokkeloa ovat ilmaisia."
+    },
+    "nl-NL": {
+      "whatsNew": "Luister en leer in het bos!\n\n- De vragen worden nu in het Engels voorgelezen na het voltooien van elk van de 20 bosverhalen.\n- Verbeterde vertelling bij het stoppen of wisselen van activiteiten.\n\nDennys kerstcollectie is er nog steeds, met de eerste 3 doolhoven gratis.",
+      "promotionalText": "Ontdek 20 bosverhalen met Engels voorgelezen vragen en 8 kerstdoolhoven met Denny en Twinkle. De eerste 3 kerstdoolhoven zijn gratis."
+    },
+    "fr-CA": {
+      "whatsNew": "Écoutez et apprenez dans la forêt!\n\n- Les questions sont maintenant lues à voix haute en anglais après chacune des 20 histoires de la forêt.\n- Lecture de la narration améliorée lors de l’arrêt ou du changement d’activité.\n\nLa collection de Noël de Denny est toujours là, avec les 3 premiers labyrinthes gratuits.",
+      "promotionalText": "Explorez 20 récits de forêt avec des questions lues en anglais et 8 labyrinthes de Noël avec Denny et Twinkle. Les 3 premiers de Noël sont gratuits."
+    },
+    "en-AU": {
+      "whatsNew": "Listen and learn in the forest!\n\n- Questions are now read aloud in English after completing each of the 20 forest stories.\n- Improved narration playback when stopping or switching activities.\n\nDenny's Christmas collection is still here, with the first 3 mazes free.",
+      "promotionalText": "Explore 20 forest stories with questions read aloud in English, plus 8 Christmas mazes with Denny and Twinkle. The first 3 Christmas mazes are free."
+    },
+    "en-GB": {
+      "whatsNew": "Listen and learn in the forest!\n\n- Questions are now read aloud in English after completing each of the 20 forest stories.\n- Improved narration playback when stopping or switching activities.\n\nDenny's Christmas collection is still here, with the first 3 mazes free.",
+      "promotionalText": "Explore 20 forest stories with questions read aloud in English, plus 8 Christmas mazes with Denny and Twinkle. The first 3 Christmas mazes are free."
+    },
+    "es-MX": {
+      "whatsNew": "¡Escucha y aprende en el bosque!\n\n- Ahora las preguntas se leen en voz alta en inglés al completar cada una de las 20 historias del bosque.\n- Mejoramos la narración al detenerla o cambiar de actividad.\n\nLa colección navideña de Denny sigue disponible, con los primeros 3 laberintos gratis.",
+      "promotionalText": "Explora 20 historias del bosque con preguntas narradas en inglés y 8 laberintos navideños con Denny y Twinkle. Los primeros 3 navideños son gratis."
+    }
+  }
+}

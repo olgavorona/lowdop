@@ -1,17 +1,28 @@
 import AVFoundation
 
 @MainActor
-class TTSService: ObservableObject {
+class TTSService: NSObject, ObservableObject {
     private var audioPlayer: AVAudioPlayer?
     private let speechSynthesizer = AVSpeechSynthesizer()
     private var language: AppLanguage = .english
+    private var onFinished: (() -> Void)?
+    private let makeAudioPlayer: (URL) throws -> AVAudioPlayer
+
+    init(makeAudioPlayer: @escaping (URL) throws -> AVAudioPlayer = { try AVAudioPlayer(contentsOf: $0) }) {
+        self.makeAudioPlayer = makeAudioPlayer
+        super.init()
+    }
+
+    /// Narration audio only exists in English for some content (e.g. the
+    /// completion question), so callers gate those extras on this flag.
+    var isEnglish: Bool { language == .english }
 
     func setLanguage(_ language: AppLanguage) {
         self.language = language
     }
 
     @discardableResult
-    func playAudio(_ filename: String?) -> Bool {
+    func playAudio(_ filename: String?, localizedText: String? = nil, then next: (() -> Void)? = nil) -> Bool {
         guard let filename = filename, !filename.isEmpty else { return false }
 
         let name = (filename as NSString).deletingPathExtension
@@ -19,9 +30,15 @@ class TTSService: ObservableObject {
 
         if language != .english,
            let localizedURL = LanguageAudioPackManager.shared.audioURL(for: filename, language: language) {
-            if playURL(localizedURL) { return true }
+            if playURL(localizedURL, then: next) { return true }
         }
-        if playBundledAudio(named: name, ext: ext, subdirectory: "audio") { return true }
+        if language != .english,
+           language.audioPackID == nil,
+           let localizedText = localizedText?.trimmingCharacters(in: .whitespacesAndNewlines),
+           !localizedText.isEmpty {
+            return speak(localizedText)
+        }
+        if playBundledAudio(named: name, ext: ext, subdirectory: "audio", then: next) { return true }
 
         guard filename == "onboarding_trace_intro.mp3" else { return false }
         let instruction = LabyrinthLoader.shared.localizedNarration(
@@ -31,11 +48,11 @@ class TTSService: ObservableObject {
     }
 
     @discardableResult
-    func playBundledAudio(named name: String, ext: String = "mp3", subdirectory: String? = "audio") -> Bool {
+    func playBundledAudio(named name: String, ext: String = "mp3", subdirectory: String? = "audio", then next: (() -> Void)? = nil) -> Bool {
         guard let url = Bundle.main.url(forResource: name, withExtension: ext, subdirectory: subdirectory) else {
             return false
         }
-        return playURL(url)
+        return playURL(url, then: next)
     }
 
     func prepareAudio(for labyrinth: Labyrinth) {
@@ -44,6 +61,8 @@ class TTSService: ObservableObject {
     }
 
     func stop() {
+        onFinished = nil
+        audioPlayer?.delegate = nil
         audioPlayer?.stop()
         audioPlayer = nil
         speechSynthesizer.stopSpeaking(at: .immediate)
@@ -51,12 +70,19 @@ class TTSService: ObservableObject {
 
     // MARK: - Private
 
-    private func playURL(_ url: URL) -> Bool {
+    private func playURL(_ url: URL, then next: (() -> Void)? = nil) -> Bool {
         do {
             try AVAudioSession.sharedInstance().setCategory(.playback, mode: .default)
             try AVAudioSession.sharedInstance().setActive(true)
-            audioPlayer = try AVAudioPlayer(contentsOf: url)
-            audioPlayer?.play()
+            let player = try makeAudioPlayer(url)
+            stop()
+            audioPlayer = player
+            onFinished = next
+            player.delegate = self
+            guard player.play() else {
+                stop()
+                return false
+            }
             return true
         } catch {
             print("[TTSService] Failed to play \(url.lastPathComponent): \(error)")
@@ -73,8 +99,20 @@ class TTSService: ObservableObject {
             return false
         }
         let utterance = AVSpeechUtterance(string: text)
-        utterance.voice = AVSpeechSynthesisVoice(language: language.rawValue)
+        utterance.voice = AVSpeechSynthesisVoice(language: language.speechLanguageIdentifier)
         speechSynthesizer.speak(utterance)
         return true
+    }
+}
+
+extension TTSService: AVAudioPlayerDelegate {
+    nonisolated func audioPlayerDidFinishPlaying(_ player: AVAudioPlayer, successfully flag: Bool) {
+        Task { @MainActor in
+            // A stopped or replaced player may already have queued its delegate call.
+            guard self.audioPlayer === player else { return }
+            let callback = self.onFinished
+            self.onFinished = nil
+            if flag { callback?() }
+        }
     }
 }

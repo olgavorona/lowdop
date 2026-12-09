@@ -1,4 +1,5 @@
 import XCTest
+import AVFoundation
 @testable import LowDopamineLabyrinth
 
 final class LabyrinthViewModelTests: XCTestCase {
@@ -204,5 +205,23 @@ final class LabyrinthViewModelTests: XCTestCase {
         XCTAssertEqual(vm.startPoint.y, 10, accuracy: 1)
         XCTAssertEqual(vm.endPoint.x, 290, accuracy: 1)
         XCTAssertEqual(vm.endPoint.y, 290, accuracy: 1)
+    }
+}
+
+final class ArchivedSeasonalContentTests: IsolatedPreferencesTestCase {
+    func testArchivedFallContentIsExcludedFromTheApp() throws {
+        let manifest = try XCTUnwrap(LabyrinthLoader.shared.loadManifest())
+        XCTAssertNil(LabyrinthLoader.shared.packInfo(packId: "fall_adventures"))
+        XCTAssertNil(LabyrinthLoader.shared.packInfo(packId: "thanksgiving_adventures"))
+        XCTAssertNil(AppDeepLink.packID(for: URL(string: "dennysmazes://thanksgiving")!))
+        XCTAssertFalse(manifest.labyrinths.contains { (61...73).contains($0.story ?? 0) })
+        for story in 61...73 {
+            for difficulty in ["easy", "medium", "hard"] {
+                XCTAssertNil(Bundle.main.url(forResource: String(format: "denny_%03d_%@", story, difficulty), withExtension: "json"))
+            }
+            for track in ["instruction", "completion", "answer"] {
+                XCTAssertNil(Bundle.main.url(forResource: String(format: "denny_%03d_%@", story, track), withExtension: "mp3", subdirectory: "audio"))
+            }
+        }
     }
 }

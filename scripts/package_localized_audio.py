@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
-"""Build the German and Spanish Apple-hosted narration pack archives."""
+"""Build Apple-hosted narration pack archives for supported locales."""
 
 import subprocess
 import json
 import argparse
+import tempfile
 from pathlib import Path
 
 
@@ -16,17 +17,27 @@ ENGLISH_AUDIO = ROOT / "LowDopamineLabyrinth" / "LowDopamineLabyrinth" / "Resour
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument(
+        "languages",
+        nargs="*",
+        choices=("de", "es", "ja", "zh-Hans", "ko", "ar", "sv", "fi", "nl"),
+        help="Locales to package (defaults to all supported locales).",
+    )
+    parser.add_argument(
         "--use-existing",
         action="store_true",
-        help="Use already packaged audio-de.aar/audio-es.aar files in build/appstore.",
+        help="Use already packaged locale archives in build/appstore.",
     )
     args = parser.parse_args()
     OUTPUT.mkdir(parents=True, exist_ok=True)
-    for language in ("de", "es"):
+    for language in args.languages or ("de", "es", "ja", "zh-Hans", "ko", "ar", "sv", "fi", "nl"):
         manifest = SOURCE / f"Manifest-{language}.json"
         localized_audio = SOURCE / language / "audio"
         archive = OUTPUT / f"audio-{language}.aar"
-        expected = {path.name for path in ENGLISH_AUDIO.glob("*.mp3")}
+        registry = json.loads((ROOT / "content/localization/keys.json").read_text())
+        expected = {row["audio_filename"] for row in registry["keys"] if row["audio_filename"]}
+        english_only = {row["filename"] for row in registry.get("english_only_audio", [])}
+        if {path.name for path in ENGLISH_AUDIO.glob("*.mp3")} != expected | english_only:
+            raise SystemExit("English narration inventory differs from the saved key registry")
         actual = {path.name for path in localized_audio.glob("*.mp3")}
         missing, extra = sorted(expected - actual), sorted(actual - expected)
         if missing or extra:
@@ -43,11 +54,14 @@ def main() -> int:
                 raise SystemExit(f"Prebuilt archive is missing: {archive}")
             print(f"Using existing {archive}")
             continue
-        subprocess.run(
-            ["xcrun", "ba-package", manifest.name, "--output-path", str(archive)],
-            cwd=SOURCE,
-            check=True,
-        )
+        with tempfile.TemporaryDirectory(prefix=f"audio-{language}-", dir=OUTPUT) as staging:
+            staged_archive = Path(staging) / archive.name
+            subprocess.run(
+                ["xcrun", "ba-package", "package", str(manifest), "--output-path", str(staged_archive)],
+                cwd=SOURCE,
+                check=True,
+            )
+            staged_archive.replace(archive)
         print(f"Created {archive}")
     return 0
 

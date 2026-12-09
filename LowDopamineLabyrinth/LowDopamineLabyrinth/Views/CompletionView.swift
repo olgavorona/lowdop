@@ -86,7 +86,7 @@ struct CompletionView: View {
 
                     HStack(spacing: 8) {
                         Button {
-                            ttsService.playAudio(labyrinth.answerAudioFilename)
+                            ttsService.playAudio(labyrinth.answerAudioFilename, localizedText: labyrinth.funFact)
                         } label: {
                             Image(systemName: "speaker.wave.2.fill")
                                 .font(.system(size: isCompact ? 16 : 20, weight: .semibold))
@@ -148,15 +148,25 @@ struct CompletionView: View {
         .cornerRadius(isCompact ? 16 : 24)
         .shadow(color: .black.opacity(0.15), radius: 20, y: 10)
         .padding(isCompact ? 6 : 20)
-        .onAppear {
-            // Stop any instruction audio that may still be playing
+        .task(id: labyrinth.id) {
             ttsService.stop()
-            // Play completion narration after a brief pause
-            if preferences.ttsEnabled {
-                DispatchQueue.main.asyncAfter(deadline: .now() + 0.5) {
-                    ttsService.playAudio(labyrinth.audioCompletion)
-                }
+            guard preferences.ttsEnabled else { return }
+            do {
+                try await Task.sleep(for: .milliseconds(500))
+            } catch {
+                return
             }
+            guard !Task.isCancelled, preferences.ttsEnabled else { return }
+            // Separate question recordings are available for English forest stories.
+            let playQuestion: (() -> Void)? = ttsService.isEnglish ? {
+                ttsService.playAudio(labyrinth.questionAudioFilename)
+            } : nil
+            ttsService.playAudio(
+                labyrinth.audioCompletion,
+                localizedText: labyrinth.completionMessage,
+                then: playQuestion
+            )
         }
+        .onDisappear { ttsService.stop() }
     }
 }
