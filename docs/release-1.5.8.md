@@ -83,3 +83,13 @@ selects the build. App Review submission is disabled and public release is manua
 The nine translated narration packs are unchanged and need no new upload.
 The repeatable workflow is documented in [prepare-release.md](prepare-release.md)
 and linked from `AGENTS.md`.
+
+## Upload runner recovery
+
+The [initial CI run](https://github.com/olgavorona/lowdop/actions/runs/48334055715)
+never acquired a hosted runner. GitHub canceled the job after 15 minutes with
+an ARM capacity-constraint notice; no upload step ran, and independent Apple
+status checks found neither version 1.5.8 nor build 12. The upload job now uses
+the supported standard `macos-15-intel` runner. This changes the upload host,
+preserving the signed IPA and its SHA-256 checksum. The release plan's source
+commit is updated to include this workflow repair before retrying.

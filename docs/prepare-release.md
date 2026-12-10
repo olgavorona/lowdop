@@ -95,6 +95,10 @@ Write `fastlane/release-VERSION.json`, mirroring each locale's text in
    commit using its `release_tag` input. An isolated `ci/appstore-*` branch may
    also trigger the upload when its workflow file changes; stage the package
    before pushing a branch that auto-triggers it.
+   The upload job uses the standard `macos-15-intel` runner because ARM runner
+   allocation failed during the December 2026 release. It uploads an existing
+   signed IPA, so it does not require the build Mac's architecture. Recheck the
+   supported labels before changing this runner when GitHub retires an image.
 6. CI validates the package, checks release/review guards, uploads the binary
    and localized release text, waits for Apple's `VALID` processing state, and
    selects the build for the editable App Store version. It compares unrelated
