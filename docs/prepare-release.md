@@ -2,8 +2,8 @@
 
 When Olga says **prepare release**, perform the workflow below through completion.
 This shortcut authorizes the verification, version/build changes, localized release
-text, signed packaging, release commit and push, private GitHub staging release,
-and GitHub Actions upload described here. Do not ask again for those actions.
+text, signed packaging, release commit and push, and Fastlane upload described
+here. Do not ask again for those actions.
 The original request establishing this workflow was made on December 9, 2026.
 Tool-enforced sandbox approvals still apply.
 
@@ -16,7 +16,7 @@ outside this shortcut.
 ## Review the actual change
 
 1. Inspect `AGENTS.md`, Git status, branch history, the last release report, and
-   the existing GitHub release workflows. Make a short plan.
+   the existing Fastlane release lanes. Make a short plan.
 2. Compare app source with the last uploaded release, using its source commit or
    a saved source fingerprint. A dirty master checkout may contain months of
    previously released work; do not describe all of it as new in this release.
@@ -61,7 +61,7 @@ latest uploaded build. Keep the app and Background Assets extension versions
 and build numbers identical in both Debug and Release configurations.
 
 If the existing marketing version is still editable, keep it and increment the
-build. If it is already live, increment the patch version and let CI create the
+build. If it is already live, increment the patch version and let Fastlane create the
 new editable version with manual release. Refuse to replace a version already
 submitted for review, and do not create competing pending versions.
 
@@ -75,41 +75,54 @@ Write `fastlane/release-VERSION.json`, mirroring each locale's text in
 - Never modify keywords. Preserve descriptions, names, subtitles, screenshots,
   URLs, privacy information, and pricing during this workflow.
 
-## Package and upload through CI/CD
+## Build and upload with Fastlane
 
-1. Archive a signed Release build locally with Xcode. Export with
-   `method: app-store-connect`, `destination: export`, and
-   `manageAppVersionAndBuildNumber: false`. A local archive/export is preparation;
-   the actual App Store upload runs in GitHub Actions.
-2. Verify signatures, app/extension versions, bundle ID, localization coverage,
-   required resources, and that the archived source matches the tested source.
-3. Commit the reviewed app source, tests, registry/tooling updates, metadata, and
-   release documentation. Push the requested release changes to the app repo.
-4. Stage the IPA, `release-VERSION.json`, and `release-plan.json` in a **private
-   draft** GitHub release named `appstore-VERSION-build-NUMBER`. The plan binds
-   SHA-256 checksums for the IPA and metadata, the exact source commit, bundle
-   ID, versions, all storefront locales, and explicit review/public-release
-   settings. Set `create_app_store_version: true` only when a new version is
-   needed and authorized by this workflow.
-5. Run `.github/workflows/publish-appstore-build.yml` at the exact pushed source
-   commit using its `release_tag` input. An isolated `ci/appstore-*` branch may
-   also trigger the upload when its workflow file changes; stage the package
-   before pushing a branch that auto-triggers it.
-   The upload job uses the standard `macos-15-intel` runner because ARM runner
-   allocation failed during the December 2026 release. It uploads an existing
-   signed IPA, so it does not require the build Mac's architecture. Recheck the
-   supported labels before changing this runner when GitHub retires an image.
-6. CI validates the package, checks release/review guards, uploads the binary
-   and localized release text, waits for Apple's `VALID` processing state, and
-   selects the build for the editable App Store version. It compares unrelated
-   listing fields before and after. Do not use the legacy direct-upload Fastlane
-   lanes to bypass this workflow.
-7. Download the CI receipt and independently read back the selected build and
-   all release text. Check keywords and other listing fields against the saved
-   baseline. Handle retries by checking existing builds first.
-8. Update the release report with the commit, CI run link, Apple processing and
-   submission states, selected build, and count of verified localized fields.
-   Push the report and give a concise final status with the runbook link.
+Use Fastlane for all App Store release actions. GitHub is for source control and
+pushes; do not use GitHub Actions or GitHub release assets for app uploads unless
+the user explicitly requests that workflow. This is the user's December 10,
+2026 clarification and takes precedence over earlier GitHub upload notes.
+
+1. Use Fastlane's version/build actions to update the project, then verify the
+   app and Background Assets extension have identical values in Debug/Release.
+2. Build a signed Release archive and exported IPA with `fastlane ios
+   build_release output:/absolute/path/to/export`. Export uses
+   `app-store-connect` and disables automatic version/build-number management.
+   Reuse an already verified signed IPA when resuming a release with unchanged
+   app source; do not rebuild only because an upload needs retrying.
+3. Verify signatures, versions, bundle ID, all app languages, required
+   resources, and correspondence between the archive and tested source.
+4. Prepare a local package directory containing the IPA, `release-VERSION.json`,
+   and `release-plan.json`. The plan records exact filenames, IPA/metadata
+   SHA-256 checksums, bundle ID, versions, source commit, all storefront locales,
+   `submit_for_review: false`, and `release_type: MANUAL`. These are local files,
+   not GitHub release assets.
+5. Run `fastlane ios validate_release package:/absolute/path/to/package`.
+   Validation must pass before any upload.
+6. Run `fastlane ios prepare_release package:/absolute/path/to/package
+   output:/absolute/path/to/receipt`. Existing App Store credentials are read
+   from the ignored `fastlane/.env` and local private-key file. Never print or
+   commit credentials.
+7. The lane checks the existing version and storefront scope, uses Deliver to
+   create the editable version and upload only the supplied What's New and
+   promotional text, and uses Pilot to upload the verified IPA and wait for
+   Apple processing. It reuses an existing valid build instead of uploading a
+   duplicate. No external TestFlight distribution or App Review is requested.
+8. The lane selects the exact valid build through Fastlane Spaceship, verifies
+   all localized release fields, confirms unchanged keywords/descriptions/URLs,
+   and checks manual release and `PREPARE_FOR_SUBMISSION`. It saves a release
+   receipt and before/after listing snapshots under the output directory.
+9. Independently read back the selected build and all release text. Compare
+   names, subtitles, privacy information, and unrelated listing fields with
+   the saved baseline. Do not claim upload success before Apple reports `VALID`.
+10. Commit and push the explicit app/release changes and completed release
+    report. Record the Fastlane invocation, receipt path, build/version IDs,
+    processing/submission states, and localized-field count. Preserve unrelated
+    checkout changes.
+
+The existing `upload_build`, `upload_store_listing`, and `upload_localized_audio`
+lanes remain available for their established tasks. Do not run the legacy
+listing lane with a stale hard-coded version or pass the full metadata folder
+when the request is limited to release notes and promotional text.
 
 Re-upload narration packs only when their translated contents changed and that
 upload is within the user's request. English question tracks are bundled with

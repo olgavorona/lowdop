@@ -1,42 +1,80 @@
-# App Store release workflow
+fastlane documentation
+----
 
-This release setup uses an App Store Connect API key for uploads and does not
-depend on Xcode's interactive account cache.
+# Installation
 
-## One-time local setup
+Make sure you have the latest version of the Xcode command line tools installed:
 
-1. In App Store Connect, create an API key with **App Manager** access for the
-   app. Save the downloaded `.p8` file outside this repository, preferably in
-   `~/.appstoreconnect/private_keys/`.
-2. Copy `.env.example` to `.env` and set `ASC_KEY_ID`, `ASC_ISSUER_ID`, and
-   `ASC_PRIVATE_KEY_PATH`. The `.env` and `.p8` files are ignored by Git.
-3. Never send the private key or its contents in chat.
+```sh
+xcode-select --install
+```
 
-## Upload narration packs
+For _fastlane_ installation instructions, see [Installing _fastlane_](https://docs.fastlane.tools/#installing-fastlane)
 
-`fastlane upload_localized_audio` packages the current German and Spanish
-tracks and uploads each archive through Apple's Background Assets API. If
-`build/appstore/audio-de.aar` and `build/appstore/audio-es.aar` already exist,
-the lane uploads those archives directly. This is useful when recovering an
-upload or when Xcode's packaging tool is unavailable. The
-script creates or reuses the `audio-de` and `audio-es` asset pack records,
-creates a version, uploads every reserved file part, and commits the upload.
-App Store Connect processes each pack asynchronously after the command returns.
+# Available Actions
 
-The current Xcode 27 installation on this Mac reports a valid `.json` manifest
-path as having the wrong extension. Until Apple fixes that packaging command,
-the current archives are available at `/tmp/audio-de.aar` and
-`/tmp/audio-es.aar`; copy them into `build/appstore/` before running the lane.
+## iOS
 
-## Build, screenshots, and store listing
+### ios validate_release
 
-- `fastlane upload_build` builds and uploads the iOS app without submitting it.
-- `fastlane capture_screenshots` runs the UI screenshot suite described by
-  `Snapfile`; screenshot UI tests must call Fastlane Snapshot's `snapshot()`
-  helper for each screen to capture.
-- `fastlane upload_store_listing` uploads the localized metadata files and
-  screenshots prepared under `fastlane/metadata` and `fastlane/screenshots`.
+```sh
+[bundle exec] fastlane ios validate_release
+```
 
-Review remains a separate App Store Connect action. Add the processed versions
-of both packs to the same review submission as any app version that requires
-them.
+Validate a prepared release package without contacting Apple
+
+### ios build_release
+
+```sh
+[bundle exec] fastlane ios build_release
+```
+
+Archive and export a signed App Store build locally
+
+### ios prepare_release
+
+```sh
+[bundle exec] fastlane ios prepare_release
+```
+
+Upload a verified IPA and only release notes/promotional text; hold App Review
+
+### ios upload_build
+
+```sh
+[bundle exec] fastlane ios upload_build
+```
+
+Build and upload the app binary without submitting it for review
+
+### ios upload_store_listing
+
+```sh
+[bundle exec] fastlane ios upload_store_listing
+```
+
+Upload prepared App Store promotional text and What's New text
+
+### ios capture_screenshots
+
+```sh
+[bundle exec] fastlane ios capture_screenshots
+```
+
+Run the UI screenshot suite configured in Snapfile
+
+### ios upload_localized_audio
+
+```sh
+[bundle exec] fastlane ios upload_localized_audio
+```
+
+Package and upload all nine Apple-hosted narration packs
+
+----
+
+This README.md is auto-generated and will be re-generated every time [_fastlane_](https://fastlane.tools) is run.
+
+More information about _fastlane_ can be found on [fastlane.tools](https://fastlane.tools).
+
+The documentation of _fastlane_ can be found on [docs.fastlane.tools](https://docs.fastlane.tools).

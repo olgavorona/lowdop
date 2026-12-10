@@ -24,12 +24,13 @@
 - Ask the user before changing app behavior, controls, popups, drawing rules, collection requirements, or completion flow. Preserve existing behavior during visual and content changes unless the user explicitly approves a behavior change.
 - Tests that change preferences or progress must use isolated storage and preserve the installed app's saved state.
 - Ask questions as plain chat messages when needed.
-- Use GitHub CI/CD for deployments. Do not use direct server access, container restarts, or similar operational actions except for emergency debugging of broken production.
+- Use Fastlane for all iOS/App Store release actions: version/build preparation, archive/export, binary upload, App Store metadata, and review submission when explicitly requested. Do not use GitHub Actions or GitHub release assets for app releases unless the user explicitly asks for that workflow.
+- Use GitHub for app source control, commits, and pushes. Use GitHub CI/CD for website/server deployments. Do not use direct server access, container restarts, or similar operational actions except for emergency debugging of broken production.
 
 ## Planning
 
 - Use a plan for multi-step tasks.
-- When the user says "prepare release", follow `docs/prepare-release.md`. This shortcut includes verification, build/version preparation, localized release text, the release commit/push, and GitHub CI/CD upload. App Review submission and public release require separate explicit instructions.
+- When the user says "prepare release", follow `docs/prepare-release.md` using Fastlane. This shortcut includes verification, build/version preparation, localized release text, the release commit/push, and Fastlane upload. App Review submission and public release require separate explicit instructions. If the runbook conflicts with this Fastlane requirement, update the runbook rather than switching to GitHub Actions.
 - If the user explicitly asks for delegation or parallel agent work, use sub-agents only for bounded non-overlapping tasks.
 
 ## Security

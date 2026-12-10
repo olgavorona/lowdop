@@ -1,5 +1,11 @@
 default_platform(:ios)
 
+require "json"
+require "fileutils"
+
+ENV["FASTLANE_SKIP_UPDATE_CHECK"] = "1"
+ENV["FASTLANE_OPT_OUT_USAGE"] = "1"
+
 def app_store_connect_key
   app_store_connect_api_key(
     key_id: ENV.fetch("ASC_KEY_ID"),
@@ -11,6 +17,107 @@ def app_store_connect_key
 end
 
 platform :ios do
+  desc "Validate a prepared release package without contacting Apple"
+  lane :validate_release do |options|
+    package = File.expand_path(options.fetch(:package))
+    root = File.expand_path("..", __dir__)
+    sh("python3", File.join(root, "scripts/publish_app_store_build.py"),
+       "--package", package, "--output", File.join(package, "validation"), "--validate-only")
+  end
+
+  desc "Archive and export a signed App Store build locally"
+  lane :build_release do |options|
+    root = File.expand_path("..", __dir__)
+    build_app(
+      project: File.join(root, "LowDopamineLabyrinth/LowDopamineLabyrinth.xcodeproj"),
+      scheme: "LowDopamineLabyrinth", configuration: "Release",
+      export_method: "app-store-connect",
+      output_directory: File.expand_path(options.fetch(:output)),
+      export_options: { manageAppVersionAndBuildNumber: false, signingStyle: "automatic" }
+    )
+  end
+
+  desc "Upload a verified IPA and only release notes/promotional text; hold App Review"
+  lane :prepare_release do |options|
+    package = File.expand_path(options.fetch(:package))
+    validate_release(package: package)
+    plan = JSON.parse(File.read(File.join(package, "release-plan.json")))
+    metadata = JSON.parse(File.read(File.join(package, plan.fetch("metadata"))))
+    output = File.expand_path(options.fetch(:output))
+    FileUtils.mkdir_p(output)
+    UI.user_error!("This lane does not submit App Review") if plan["submit_for_review"]
+    key = app_store_connect_key
+    app = Spaceship::ConnectAPI::App.find(plan.fetch("bundle_id"))
+    UI.user_error!("App not found") unless app
+    versions = app.get_app_store_versions(filter: { platform: "IOS" })
+    draft = app.get_edit_app_store_version(platform: "IOS")
+    if draft && (draft.version_string != plan["version"] || draft.app_store_state != "PREPARE_FOR_SUBMISSION")
+      UI.user_error!("A different or submitted App Store version must not be changed")
+    end
+    existing = versions.find { |version| version.version_string == plan["version"] }
+    UI.user_error!("This version is already released or submitted") if existing && existing.app_store_state != "PREPARE_FOR_SUBMISSION"
+    live = app.get_live_app_store_version(platform: "IOS")
+    UI.user_error!("No existing listing to preserve") unless draft || live
+    reference = draft || live
+    snapshot = lambda do |version|
+      version.get_app_store_version_localizations.each_with_object({}) do |row, result|
+        result[row.locale] = %w[description keywords marketing_url support_url whats_new promotional_text].to_h { |field| [field, row.public_send(field)] }
+      end
+    end
+    before = snapshot.call(reference)
+    texts = metadata.fetch("localizations")
+    UI.user_error!("Release locales differ from the existing listing") unless before.keys.sort == texts.keys.sort
+    File.write(File.join(output, "metadata-before.json"), JSON.pretty_generate(before) + "\n")
+    # No listing files are read from the general metadata directory: only these
+    # two explicit localized fields are supplied to deliver.
+    empty_metadata = File.join(output, "release-text-only")
+    FileUtils.mkdir_p(empty_metadata)
+    deliver(
+      api_key: key, app_identifier: plan["bundle_id"], app_version: plan["version"],
+      metadata_path: empty_metadata,
+      release_notes: texts.transform_values { |text| text.fetch("whatsNew") },
+      promotional_text: texts.transform_values { |text| text.fetch("promotionalText") },
+      skip_binary_upload: true, skip_screenshots: true, skip_app_version_update: false,
+      force: true, run_precheck_before_submit: false,
+      submit_for_review: false, automatic_release: false
+    )
+    builds = Spaceship::ConnectAPI::Build.all(app_id: app.id, version: plan["version"], build_number: plan["build_number"])
+    if builds.empty?
+      upload_to_testflight(
+        api_key: key, app_identifier: plan["bundle_id"], ipa: File.join(package, plan["ipa"]),
+        skip_submission: true, distribute_external: false,
+        skip_waiting_for_build_processing: false,
+        wait_processing_interval: 15, wait_processing_timeout_duration: 1800
+      )
+    end
+    builds = Spaceship::ConnectAPI::Build.all(app_id: app.id, version: plan["version"], build_number: plan["build_number"])
+    UI.user_error!("Expected one processed VALID build") unless builds.size == 1 && builds.first.processing_state == "VALID"
+    build = builds.first
+    build.update(attributes: { usesNonExemptEncryption: false }) if build.uses_non_exempt_encryption.nil?
+    version = app.get_edit_app_store_version(platform: "IOS")
+    version.select_build(build_id: build.id)
+    after = snapshot.call(version)
+    UI.user_error!("Storefront coverage changed") unless after.keys.sort == before.keys.sort
+    texts.each do |locale, text|
+      UI.user_error!("Release text mismatch: #{locale}") unless after[locale]["whats_new"] == text["whatsNew"] && after[locale]["promotional_text"] == text["promotionalText"]
+      %w[description keywords marketing_url support_url].each do |field|
+        UI.user_error!("Unrelated listing field changed: #{locale}/#{field}") unless after[locale][field] == before[locale][field]
+      end
+    end
+    final = app.get_edit_app_store_version(platform: "IOS")
+    UI.user_error!("Unexpected final release state") unless final.version_string == plan["version"] && final.app_store_state == "PREPARE_FOR_SUBMISSION" && final.release_type == "MANUAL" && final.get_build.id == build.id
+    File.write(File.join(output, "metadata-after.json"), JSON.pretty_generate(after) + "\n")
+    receipt = {
+      app_id: app.id, version: plan["version"], build_number: plan["build_number"],
+      version_id: version.id, build_id: build.id, processing_state: "VALID",
+      app_store_state: final.app_store_state, release_type: final.release_type,
+      localized_fields_verified: texts.size * 2, tool: "fastlane",
+      ipa_sha256: plan["sha256"], metadata_sha256: plan["metadata_sha256"]
+    }
+    File.write(File.join(output, "release-receipt.json"), JSON.pretty_generate(receipt) + "\n")
+    UI.success("Verified build #{plan['version']} (#{plan['build_number']}) and #{texts.size * 2} localized fields. App Review is not submitted.")
+  end
+
   desc "Build and upload the app binary without submitting it for review"
   lane :upload_build do
     build_app(
@@ -27,12 +134,16 @@ platform :ios do
     )
   end
 
-  desc "Upload prepared App Store descriptions, What's New text, and screenshots"
+  desc "Upload prepared App Store promotional text and What's New text"
   lane :upload_store_listing do
     deliver(
       api_key: app_store_connect_key,
+      app_version: "1.5.4",
       skip_binary_upload: true,
+      skip_screenshots: true,
       skip_app_version_update: true,
+      force: true,
+      run_precheck_before_submit: false,
       submit_for_review: false
     )
   end
@@ -42,13 +153,14 @@ platform :ios do
     snapshot
   end
 
-  desc "Package and upload German and Spanish Apple-hosted narration packs"
-  lane :upload_localized_audio do
-    if File.file?("build/appstore/audio-de.aar") && File.file?("build/appstore/audio-es.aar")
-      sh("python3 scripts/package_localized_audio.py --use-existing")
-    else
-      sh("python3 scripts/package_localized_audio.py")
-    end
-    sh("python3 scripts/upload_background_assets.py build/appstore/audio-de.aar build/appstore/audio-es.aar")
+  desc "Package and upload all nine Apple-hosted narration packs"
+  lane :upload_localized_audio do |options|
+    locales = %w[de es ja zh-Hans ko ar sv fi nl]
+    package_args = locales.join(" ")
+    package_args += " --use-existing" if options[:use_existing]
+    sh("python3 scripts/package_localized_audio.py #{package_args}")
+    upload_args = locales.map { |locale| "build/appstore/audio-#{locale}.aar" }.join(" ")
+    upload_args += " --expected-version #{Integer(options[:version])}" if options[:version]
+    sh("python3 scripts/upload_background_assets.py #{upload_args}")
   end
 end
