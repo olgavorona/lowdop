@@ -83,10 +83,31 @@ The nine translated narration packs are unchanged and need no new upload.
 The repeatable workflow is documented in [prepare-release.md](prepare-release.md)
 and linked from `AGENTS.md`.
 
-## Upload method
+## Fastlane upload verification
 
-The initial GitHub upload attempt never acquired a hosted runner; no upload
-step ran, and Apple confirmed that neither version 1.5.8 nor build 12 existed.
-The user clarified that App Store release actions must use Fastlane. The saved
-workflow and `AGENTS.md` now specify Fastlane, with GitHub used for source
-control. The release continues using the same verified signed IPA.
+Fastlane 2.227.1 completed the release upload using the verified signed IPA.
+Deliver created the editable version and updated only the 28 release-text
+fields. Pilot uploaded the binary and waited for processing. Fastlane Spaceship
+then selected the exact valid build and read back the listing fields.
+
+| Field | Verified value |
+| --- | --- |
+| Version/build | 1.5.8 (12) |
+| Apple processing | `VALID` |
+| App Store state | `PREPARE_FOR_SUBMISSION` |
+| Public release | `MANUAL` |
+| Release-text fields | 28 across 14 storefront locales |
+| Build ID | `918c6512-9feb-478f-aa9a-3c36c82010e4` |
+| App Store version ID | `20229ba1-7f11-48f9-9e4d-95ca326f9d0e` |
+
+The receipt and before/after snapshots are saved under
+`build/appstore/1.5.8-build-12/fastlane-receipt`. A separate read-only verification
+of Apple's current state is saved in
+`build/release-2026-12-09/upload-verification.json`. It confirms the selected
+build, all release text, and unchanged keywords, descriptions, URLs, names,
+subtitles, and privacy information. App Review has not been submitted.
+
+`AGENTS.md` and the saved workflow require Fastlane for future app releases.
+GitHub is used for source control. The app changes, release metadata, workflow,
+and this report are committed and pushed; unrelated pre-existing local changes
+remain intact.
