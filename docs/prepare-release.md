@@ -70,6 +70,7 @@ Write `fastlane/release-VERSION.json`, mirroring each locale's text in
 
 - Cover every existing storefront locale (14 as of version 1.5.8).
 - Base What's New on verified changes; state English-only feature scope clearly.
+- Preserve the approved promotional text across routine releases unless the user explicitly requests a change. The approved general copy is the "200+ levels" text and its existing translations; do not replace it with release-specific copy by default.
 - Translate the English message faithfully. Keep promotional text within 170
   characters and What's New within 4,000.
 - Never modify keywords. Preserve descriptions, names, subtitles, screenshots,

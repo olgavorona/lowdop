@@ -17,6 +17,49 @@ def app_store_connect_key
 end
 
 platform :ios do
+  desc "Update only promotional text and verify every other listing field is preserved"
+  lane :update_promotional_text do |options|
+    metadata = JSON.parse(File.read(File.expand_path(options.fetch(:metadata))))
+    texts = metadata.fetch("localizations")
+    texts.each do |locale, fields|
+      UI.user_error!("Invalid promotional text: #{locale}") unless (1..170).cover?(fields.fetch("promotionalText").length)
+    end
+    output = File.expand_path(options.fetch(:output))
+    FileUtils.mkdir_p(output)
+    app_store_connect_key
+    app = Spaceship::ConnectAPI::App.find("com.lowdopamine.labyrinth")
+    version = app.get_app_store_versions(filter: { platform: "IOS" }).find { |row| row.version_string == metadata.fetch("version") }
+    UI.user_error!("Requested version not found") unless version
+    fields = %w[locale description keywords marketing_url support_url whats_new promotional_text]
+    snapshot = lambda do |rows|
+      rows.to_h { |row| [row.locale, fields.to_h { |field| [field, row.public_send(field)] }] }
+    end
+    rows = version.get_app_store_version_localizations
+    before = snapshot.call(rows)
+    UI.user_error!("Storefront coverage differs from the prepared text") unless before.keys.sort == texts.keys.sort
+    original_state = [version.app_store_state, version.release_type, version.get_build&.id]
+    File.write(File.join(output, "metadata-before.json"), JSON.pretty_generate(before) + "\n")
+    rows.each do |row|
+      text = texts.fetch(row.locale).fetch("promotionalText")
+      row.update(attributes: { "promotional_text" => text }) unless row.promotional_text == text
+      UI.message("#{row.locale}: promotional text restored")
+    end
+    after = snapshot.call(version.get_app_store_version_localizations)
+    UI.user_error!("Storefront coverage changed") unless before.keys.sort == after.keys.sort
+    before.each do |locale, values|
+      UI.user_error!("Promotional text mismatch: #{locale}") unless after[locale]["promotional_text"] == texts[locale]["promotionalText"]
+      values.each do |field, value|
+        next if field == "promotional_text"
+        UI.user_error!("Unrelated listing field changed: #{locale}/#{field}") unless after[locale][field] == value
+      end
+    end
+    final = app.get_app_store_versions(filter: { platform: "IOS" }).find { |row| row.id == version.id }
+    UI.user_error!("Version state or selected build changed") unless [final.app_store_state, final.release_type, final.get_build&.id] == original_state
+    File.write(File.join(output, "metadata-after.json"), JSON.pretty_generate(after) + "\n")
+    File.write(File.join(output, "receipt.json"), JSON.pretty_generate({ tool: "fastlane", version: version.version_string, version_id: version.id, promotional_fields_verified: texts.size, unrelated_fields_unchanged: true, selected_build_unchanged: true }) + "\n")
+    UI.success("Verified #{texts.size} promotional texts; What's New, keywords, descriptions, and selected build are unchanged.")
+  end
+
   desc "Validate a prepared release package without contacting Apple"
   lane :validate_release do |options|
     package = File.expand_path(options.fetch(:package))

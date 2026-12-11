@@ -15,6 +15,14 @@ For _fastlane_ installation instructions, see [Installing _fastlane_](https://do
 
 ## iOS
 
+### ios update_promotional_text
+
+```sh
+[bundle exec] fastlane ios update_promotional_text
+```
+
+Update only promotional text and verify every other listing field is preserved
+
 ### ios validate_release
 
 ```sh

@@ -70,8 +70,9 @@ onboarding, and tracing checks.
 
 `fastlane/release-1.5.8.json` contains What's New and promotional text for all 14
 existing storefront locales, mirrored in `fastlane/metadata`. Promotional text
-ranges from 55 to 157 characters. The copy states that the new spoken questions
-are in English and retains the current Christmas offer. Keywords, descriptions,
+ranges from 46 to 150 characters and uses the approved "200+ levels" general
+copy. What's New states that the new spoken questions are in English and
+retains the current Christmas offer. Keywords, descriptions,
 names, subtitles, screenshots, privacy information, URLs, and pricing are
 preserved.
 
@@ -111,3 +112,18 @@ subtitles, and privacy information. App Review has not been submitted.
 GitHub is used for source control. The app changes, release metadata, workflow,
 and this report are committed and pushed; unrelated pre-existing local changes
 remain intact.
+
+## Promotional text restoration
+
+The approved general promotional text was restored for version 1.5.8 in all
+14 existing storefront locales through `fastlane ios update_promotional_text`:
+
+> 200+ levels, letter and number tracing, and seasonal adventures for ages 3–6. Play offline, with no ads or subscriptions.
+
+The wording and translations match the earlier 1.5.6 release copy exactly.
+Only `promotionalText` was updated. Fastlane read back every locale and
+confirmed unchanged What's New, keywords, descriptions, URLs, version state,
+release type, and selected build. No build was uploaded or review submitted.
+The receipt and before/after snapshots are under
+`build/appstore/1.5.8-promo-restore`. The saved preparation workflow preserves
+this approved promotional text by default for future releases.
